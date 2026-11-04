@@ -9098,5 +9098,47 @@ var AnimeCatalog_2026 = [
       "url": "https://youtu.be/Sr1w-prNbH0?si=1b2B1klVNXwCKbdS"
     }
   ]
+},
+{
+  "id": 59217,
+  "title": "GROTESQQQUE -그로테스크-",
+  "year": 2026,
+  "quarter": [
+    "4분기"
+  ],
+  "thumbnail": "image/cinema/2026/GROTESQQQUE 그로테스크.webp",
+  "day": "Cinema",
+  "episodes": 3,
+  "studio": [
+    "CloverWorks"
+  ],
+  "staff": {
+    "director": [
+      "니시고리 아츠시",
+      "미우라 타카히로",
+      "니시고리 아츠시"
+    ],
+    "scriptwriter": [
+      "니시고리 아츠시"
+    ]
+  },
+  "pv": [
+    {
+      "title": "본예고",
+      "url": "https://youtu.be/s4dAQP5MlCs?si=nMYsxxpA_28o_WuV"
+    },
+    {
+      "title": "엘리언즈 예고",
+      "url": "https://youtu.be/FZE7Znobr1I?si=VpYcUmZhj89vfaf0"
+    },
+    {
+      "title": "4649★소녀 예고",
+      "url": "https://youtu.be/YpWptN-jwzk?si=ab2HXm4Zdcee3WhO"
+    },
+    {
+      "title": "녹턴 ~이 그로테스크한 밤에~ 예고",
+      "url": "https://youtu.be/6yOCpx1XKxU?si=Jv8wnZ4RL_AaPgMw"
+    }
+  ]
 }
 ];

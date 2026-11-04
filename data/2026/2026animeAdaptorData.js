@@ -288,7 +288,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Thursdays",
     "thumbnail": "image/animeimg/2026/Q1/에리스의 성배.webp",
     "studio": [
-      "아시 프로덕션"
+      "아사히 프로덕션"
     ],
     "adaptor": [
       "야마시타 켄이치"
@@ -526,7 +526,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Sundays",
     "thumbnail": "image/animeimg/2026/Q1/타몬 군 지금 어느 쪽.webp",
     "studio": [
-      "J.C.Staff"
+      "J.C.STAFF"
     ],
     "adaptor": [
       "나가이 치아키"
@@ -750,7 +750,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Anomaly",
     "thumbnail": "image/animeimg/2026/Q1/최애 의붓형을 사랑하기 위해, 오래 살겠습니다.webp",
     "studio": [
-      "Imagica Infos"
+      "이매지카인포스"
     ],
     "adaptor": [
       "테즈카 이즈미"
@@ -778,7 +778,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Anomaly",
     "thumbnail": "image/animeimg/2026/Q1/너는 아직 군마를 모른다.webp",
     "studio": [
-      "Imagica Infos"
+      "이매지카인포스"
     ],
     "adaptor": [
       "타타미타니 테츠야"
@@ -792,7 +792,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Anomaly",
     "thumbnail": "image/animeimg/2026/Q1/천수의 사쿠나히메 코코로와 농사 일지.webp",
     "studio": [
-      "P.A. Works"
+      "P.A.WORKS"
     ],
     "adaptor": [
       "코야나기 케이고"
@@ -806,7 +806,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Web",
     "thumbnail": "image/animeimg/2026/Q1/듀얼마스터즈 LOST ~망각의 태양~.webp",
     "studio": [
-      "J.C.Staff"
+      "J.C.STAFF"
     ],
     "adaptor": [
       "카토 요이치"
@@ -832,7 +832,8 @@ var AnimeAdaptorData_2026 = [
     "title": "스틸 볼 런: 죠죠의 기묘한 모험",
     "quarter": [
       "1분기",
-      "3분기"
+      "3분기",
+      "4분기"
     ],
     "day": "Web",
     "thumbnail": "image/animeimg/2026/Q1/스틸 볼 런.webp",
@@ -893,7 +894,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Mondays",
     "thumbnail": "image/animeimg/2026/Q2/자칭 악역 영애인 약혼자 관찰기록.webp",
     "studio": [
-      "아시 프로덕션"
+      "아사히 프로덕션"
     ],
     "adaptor": [
       "이노우에 아키코"
@@ -1939,7 +1940,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Mondays",
     "thumbnail": "image/animeimg/2026/Q3/전학 간 학교의 청순가련한 미소녀가 옛날에 남자라고 생각해서 같이 놀던 소꿉친구였던 일.webp",
     "studio": [
-      "project No.9"
+      "Project No.9"
     ],
     "adaptor": [
       "아카오 데코"
@@ -2035,7 +2036,10 @@ var AnimeAdaptorData_2026 = [
     "id": 63489,
     "year": 2026,
     "title": "하늘은 붉은 강가",
-    "quarter": "3분기",
+    "quarter": [
+      "3분기",
+      "4분기"
+    ],
     "day": "Wednesdays",
     "thumbnail": "image/animeimg/2026/Q3/하늘은 붉은 강가.webp",
     "studio": [
@@ -2679,8 +2683,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Anomaly",
     "thumbnail": "image/animeimg/2026/Q3/뒤에 있는 카무이 씨.webp",
     "studio": [
-      "Zero-G",
-      "ZG-R"
+      "Zero-G"
     ],
     "adaptor": [
       "나카죠 모토시"
@@ -3202,7 +3205,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Fridays",
     "thumbnail": "image/animeimg/2026/Q4/반딧불이의 혼례.webp",
     "studio": [
-      "david production"
+      "David Production"
     ],
     "adaptor": [
       "카키하라 유코"
@@ -3250,7 +3253,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Saturdays",
     "thumbnail": "image/animeimg/2026/Q4/도쿄 리벤저스 삼천전쟁편.webp",
     "studio": [
-      "LIDENFILMS"
+      "라이덴 필름"
     ],
     "adaptor": [
       "무토 야스유키"
@@ -3314,7 +3317,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Saturdays",
     "thumbnail": "image/animeimg/2026/Q4/전생한 대성녀는 성녀임을 숨긴다.webp",
     "studio": [
-      "FelixFilm"
+      "Felix Film"
     ],
     "adaptor": [
       "아카오 데코"
@@ -3619,7 +3622,7 @@ var AnimeAdaptorData_2026 = [
     "day": "Anomaly",
     "thumbnail": "image/animeimg/2026/Q4/낯가림 심한 미망인 설녀와 저주의 반지.webp",
     "studio": [
-      "Studio Houkiboshi"
+      "Studio Hokiboshi"
     ],
     "adaptor": [
       "쿠로사키 에요"

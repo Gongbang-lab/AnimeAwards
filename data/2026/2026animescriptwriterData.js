@@ -96,7 +96,7 @@ var scriptwriterData_2026 = [
     ]
   },
   {
-    "id": 63047,
+    "id": 61830,
     "year": 2026,
     "quarter": "3분기",
     "title": "개진전 사무라이 트루퍼",
@@ -315,6 +315,21 @@ var scriptwriterData_2026 = [
     ],
     "scriptwriter": [
       "우로부치 겐"
+    ]
+  },
+  {
+    "id": 59217,
+    "year": 2026,
+    "quarter": [
+      "4분기"
+    ],
+    "title": "GROTESQQQUE -그로테스크-",
+    "thumbnail": "image/cinema/2026/GROTESQQQUE 그로테스크.webp",
+    "studio": [
+      "CloverWorks"
+    ],
+    "scriptwriter": [
+      "니시고리 아츠시"
     ]
   }
 ];

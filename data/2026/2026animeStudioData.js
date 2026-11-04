@@ -1907,6 +1907,15 @@ var AnimeStudioData_2026 = [
         "director": "야마자키 유타",
         "quarter": "3분기",
         "year": 2026
+      },
+      {
+        "title": "GROTESQQQUE -그로테스크-",
+        "thumbnail": "image/cinema/2026/GROTESQQQUE 그로테스크.webp",
+        "director": "니시고리 아츠시",
+        "quarter": [
+          "4분기"
+        ],
+        "year": 2026
       }
     ]
   },
