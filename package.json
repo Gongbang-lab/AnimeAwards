@@ -7,5 +7,8 @@
     "validate": "node dataCollector/dataValidator.js",
     "validate:relationships": "node dataCollector/dataValidator.js --relationships-only",
     "test:validator": "node --test dataCollector/dataValidator.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
   }
 }
