@@ -1557,7 +1557,10 @@ var AnimeStudioData_2026 = [
         "title": "하늘은 붉은 강가",
         "thumbnail": "image/animeimg/2026/Q3/하늘은 붉은 강가.webp",
         "director": "코바야시 코스케",
-        "quarter": "3분기",
+        "quarter": [
+          "3분기",
+          "4분기"
+        ],
         "year": 2026
       }
     ]
@@ -1980,7 +1983,7 @@ var AnimeStudioData_2026 = [
   },
   {
     "studio": "David Production",
-    "studio_img": "image/studio/david production.avif",
+    "studio_img": "image/studio/David Production.avif",
     "works": [
       {
         "title": "불꽃 소방대 3장",
@@ -1995,7 +1998,8 @@ var AnimeStudioData_2026 = [
         "director": "타카하시 히데야",
         "quarter": [
           "1분기",
-          "3분기"
+          "3분기",
+          "4분기"
         ],
         "year": 2026
       },
@@ -2185,6 +2189,21 @@ var AnimeStudioData_2026 = [
         "title": "전생한 대성녀는 성녀임을 숨긴다",
         "thumbnail": "image/animeimg/2026/Q4/전생한 대성녀는 성녀임을 숨긴다.webp",
         "director": "마키노 토모에",
+        "quarter": [
+          "4분기"
+        ],
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "studio": "GeyeG Pictures",
+    "studio_img": "image/studio/GeyeG Pictures.avif",
+    "works": [
+      {
+        "title": "전생귀족, 감정 스킬로 성공하다 제3기",
+        "thumbnail": "image/animeimg/2026/Q4/전생귀족 감정 스킬로 성공하다 제3기.webp",
+        "director": "카토 타카오",
         "quarter": [
           "4분기"
         ],
@@ -2832,7 +2851,7 @@ var AnimeStudioData_2026 = [
   },
   {
     "studio": "SIGNAL.MD",
-    "studio_img": "image/studio/SignalMD.avif",
+    "studio_img": "image/studio/SIGNALMD.avif",
     "works": [
       {
         "title": "아름다운 그대에게",

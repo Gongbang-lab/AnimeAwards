@@ -39,6 +39,7 @@
     <p class="desc">
         <b>CharacterData_2026</b>의 <b>cvId</b>를 기준으로 CV 데이터를 생성합니다.<br>
         <b>CV 이름은 CharacterData의 한글 cv 필드</b>를 사용하며, AniList Staff에서는 <b>gender만 직접 조회</b>합니다.<br>
+        기존 CharacterVoiceData가 있으면 보존하고, 새 cvId만 추가한 전체 데이터를 출력합니다.<br>
         CVData에는 캐릭터 상세 정보나 <b>characterIds</b>를 저장하지 않습니다.<br>담당 캐릭터는 CharacterData의 <b>cvId</b>로 역조회합니다.
     </p>
 
@@ -74,6 +75,7 @@
 </div>
 
 <script type="text/plain" data-collector-data="animeCharacterData"></script>
+<script type="text/plain" data-collector-data="animeCVData"></script>
 <script type="text/plain" data-collector-code>
 
 const API_URL = 'https://graphql.anilist.co';
@@ -88,7 +90,17 @@ function normalizeName(value) {
 function sanitizeFileName(name) {
     return normalizeName(name)
         .replace(/[\\/:*?"<>|]/g, '_')
-        .replace(/\s+/g, '_');
+        .replace(/\s+/g, ' ');
+}
+
+function normalizeCVImagePath(path) {
+    const value = normalizeName(path);
+    const separatorIndex = value.lastIndexOf('/');
+    if (separatorIndex < 0) return value.replace(/_/g, ' ');
+
+    const directory = value.slice(0, separatorIndex + 1);
+    const filename = value.slice(separatorIndex + 1).replace(/_/g, ' ');
+    return directory + filename;
 }
 
 function normalizeGender(value) {
@@ -117,6 +129,8 @@ function updateStats(stats) {
     box.style.display = 'block';
     box.innerHTML = `
         <div>성우 수: <b>${stats.cvCount.toLocaleString()}</b></div>
+        <div>기존 데이터 보존: <b>${stats.existingCVCount.toLocaleString()}</b></div>
+        <div>신규 성우 추가: <b>${stats.newCVCount.toLocaleString()}</b></div>
         <div>성우 연결 캐릭터 레코드 수: <b>${stats.characterCount.toLocaleString()}</b></div>
         <div>중복 캐릭터 레코드: <b>${stats.duplicateCharacterRefs.toLocaleString()}</b></div>
         <div>cvId 누락으로 제외: <b>${stats.missingCvId.toLocaleString()}</b></div>
@@ -282,13 +296,13 @@ async function fetchStaffGenderMap(cvIds, statusDiv, stats) {
 async function extractCVData() {
     const statusDiv = document.getElementById('status');
     const previewContainer = document.getElementById('preview-container');
-    const previewArea = document.getElementById('json-preview');
     const copyBtn = document.getElementById('copy-btn');
-    const charCount = document.getElementById('char-count');
     const extractBtn = document.getElementById('extract-btn');
 
     const stats = {
         cvCount: 0,
+        existingCVCount: 0,
+        newCVCount: 0,
         characterCount: 0,
         duplicateCharacterRefs: 0,
         missingCvId: 0,
@@ -365,7 +379,7 @@ async function extractCVData() {
         statusDiv.innerText = `⏳ 총 ${cvMap.size.toLocaleString()}명의 성우 성별을 조회합니다...`;
         const staffGenderMap = await fetchStaffGenderMap([...allCvIds], statusDiv, stats);
 
-        const output = Array.from(cvMap.values())
+        const extractedRecords = Array.from(cvMap.values())
             .sort((a, b) => a.name.localeCompare(b.name, 'ko'))
             .map(cv => {
                 const gender = staffGenderMap.get(cv.id) || 'unknown';
@@ -379,21 +393,41 @@ async function extractCVData() {
                 };
             });
 
-        stats.cvCount = output.length;
-        currentOutput = output;
-        currentStats = stats;
-        generatedCode = 'var CharacterVoiceData_' + CollectorYear.year + ' = ' + JSON.stringify(output, null, 2) + ';';
+        const existingRecords = CollectorYear.data.CharacterVoiceData;
+        if (!Array.isArray(existingRecords)) {
+            throw new Error(`CharacterVoiceData_${CollectorYear.year} 형식이 배열이 아닙니다.`);
+        }
 
-        previewArea.textContent = generatedCode;
+        // 기존 레코드는 유지하고 cvId가 없는 항목만 추가합니다.
+        // cvimg 파일명은 실제 파일명처럼 밑줄 대신 공백으로 표기합니다.
+        const preservedRecords = existingRecords.map(record => {
+            if (!record || typeof record !== 'object' || typeof record.cvimg !== 'string') return record;
+            return { ...record, cvimg: normalizeCVImagePath(record.cvimg) };
+        });
+        const existingIds = new Set(
+            preservedRecords
+                .map(record => Number(record?.id))
+                .filter(id => Number.isFinite(id) && id > 0)
+        );
+        const newRecords = extractedRecords.filter(record => !existingIds.has(record.id));
+        const mergedOutput = [...preservedRecords, ...newRecords];
+
+        stats.existingCVCount = existingRecords.length;
+        stats.newCVCount = newRecords.length;
+        stats.cvCount = mergedOutput.length;
+        currentOutput = mergedOutput;
+        currentStats = stats;
+        regenerateOutput();
+
         previewContainer.style.display = 'block';
         copyBtn.style.display = 'inline-block';
-        charCount.textContent = `Total length: ${generatedCode.length.toLocaleString()} chars`;
         updateStats(stats);
         renderUnknownGenderList();
 
         statusDiv.className = '';
         statusDiv.innerText =
-            `✅ 분석 완료! ${output.length.toLocaleString()}명의 성우를 생성했습니다.\n` +
+            `✅ 분석 완료! 총 ${mergedOutput.length.toLocaleString()}명 ` +
+            `(기존 ${existingRecords.length.toLocaleString()}명 보존 + 신규 ${newRecords.length.toLocaleString()}명 추가)\n` +
             `✅ CV 이름은 CharacterData의 한글 cv 필드를 사용했습니다.\n` +
             `✅ 성우 gender는 AniList Staff.gender를 사용했습니다.\n` +
             `✅ CVData에는 characterIds를 저장하지 않습니다.` +

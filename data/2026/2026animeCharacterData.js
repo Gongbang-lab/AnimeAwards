@@ -20135,6 +20135,14 @@ var CharacterData_2026 = [
       "cvId": 122595,
       "cv": "하마 켄토",
       "img": "image/charimg/2026/Q2/Diamond_no_Ace_act_II_Second_Season/Kouji_Nara.webp"
+    },
+    {
+      "characterId": 89377,
+      "name": "카타오카 텟신",
+      "gender": "male",
+      "cvId": 95236,
+      "cv": "토치 히로키",
+      "img": "image/charimg/2026/Q2/Diamond_no_Ace_act_II_Second_Season/Tesshin_Kataoka.jpg"
     }
   ]
 },
@@ -20223,6 +20231,22 @@ var CharacterData_2026 = [
       "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Rui_Nonoyama.webp"
     },
     {
+      "characterId": 377808,
+      "name": "우구이스",
+      "gender": "unknown",
+      "cvId": 151342,
+      "cv": "나나미 히로키",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Uguisu.jpg"
+    },
+    {
+      "characterId": 377809,
+      "name": "아즈키",
+      "gender": "female",
+      "cvId": 105765,
+      "cv": "카야노 아이",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Azuki.jpg"
+    },
+    {
       "characterId": 377810,
       "name": "칸다치 토코",
       "gender": "female",
@@ -20239,12 +20263,76 @@ var CharacterData_2026 = [
       "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Sena_Aozono.webp"
     },
     {
+      "characterId": 388146,
+      "name": "미타",
+      "gender": "unknown",
+      "cvId": 388147,
+      "cv": "야오토메 히카루",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Meeter.jpg"
+    },
+    {
+      "characterId": 388148,
+      "name": "세오 쇼타",
+      "gender": "male",
+      "cvId": 119871,
+      "cv": "아마사키 코헤이",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Shouta_Seo.jpg"
+    },
+    {
+      "characterId": 388149,
+      "name": "카도야 히사시",
+      "gender": "male",
+      "cvId": 137436,
+      "cv": "타치바나 타츠마루",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Hisashi_Kadoya.jpg"
+    },
+    {
+      "characterId": 388150,
+      "name": "칸다치 야스오",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Yasuou_Kandachi.jpg"
+    },
+    {
+      "characterId": 393273,
+      "name": "히노우라 마리",
+      "gender": "female",
+      "cvId": 95054,
+      "cv": "엔도 아야",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Mari_Hinoura.jpg"
+    },
+    {
+      "characterId": 393274,
+      "name": "노노야마 시오",
+      "gender": "female",
+      "cvId": 111907,
+      "cv": "오오하라 메구미",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Shio_Nonoyama.jpg"
+    },
+    {
+      "characterId": 393275,
+      "name": "노노야마 케이이치",
+      "gender": "male",
+      "cvId": 135537,
+      "cv": "카사마 쥰",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Keiichi_Nonoyama.jpg"
+    },
+    {
       "characterId": 402012,
       "name": "아라키 아사히",
       "gender": "female",
       "cvId": 238272,
       "cv": "네모토 미야리",
       "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Asahi_Araki.webp"
+    },
+    {
+      "characterId": 402013,
+      "name": "오린즈",
+      "gender": "male",
+      "cvId": 120129,
+      "cv": "히로세 유우야",
+      "img": "image/charimg/2026/Q2/Mahou_no_Shimai_LuluttoLilly_Part_2/Oleans.jpg"
     }
   ]
 },
@@ -23368,7 +23456,7 @@ var CharacterData_2026 = [
     },
     {
       "characterId": 18034,
-      "name": "ウセル・ラムセス",
+      "name": "우세르 람세스",
       "gender": "male",
       "cvId": 113227,
       "cv": "사이토 소마",
@@ -23416,7 +23504,7 @@ var CharacterData_2026 = [
     },
     {
       "characterId": 51107,
-      "name": "ウルスラ",
+      "name": "우르슬라",
       "gender": "female",
       "cvId": 95081,
       "cv": "미즈키 나나",
@@ -31083,6 +31171,6960 @@ var CharacterData_2026 = [
       "cvId": 103730,
       "cv": "모가미 츠구오",
       "img": "image/charimg/2026/Q3/Chiikawa_Ningyo_no_Shima_no_Himitsu/Shimajirou.webp"
+    }
+  ]
+},
+{
+  "id": 63753,
+  "title": "Kanata Kara",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 16571,
+      "name": "이자크 키어 타지",
+      "gender": "male",
+      "cvId": 124759,
+      "cv": "쿠마가이 켄타로",
+      "img": "image/charimg/2026/Q4/Kanata_Kara/Izark_Kia_Tarj.jpg"
+    },
+    {
+      "characterId": 19250,
+      "name": "타치키 노리코",
+      "gender": "female",
+      "cvId": 106661,
+      "cv": "쿠로사와 토모요",
+      "img": "image/charimg/2026/Q4/Kanata_Kara/Noriko_Tachiki.jpg"
+    },
+    {
+      "characterId": 19929,
+      "name": "가야 일 비스카",
+      "gender": "female",
+      "cvId": 95294,
+      "cv": "사이토 키미코",
+      "img": "image/charimg/2026/Q4/Kanata_Kara/Gaya_Il_Biska.jpg"
+    },
+    {
+      "characterId": 21028,
+      "name": "다이모스 리 고더",
+      "gender": "male",
+      "cvId": 117419,
+      "cv": "타케우치 에이지",
+      "img": "image/charimg/2026/Q4/Kanata_Kara/Keimos_Lee_Goda.jpg"
+    },
+    {
+      "characterId": 21976,
+      "name": "라체프",
+      "gender": "male",
+      "cvId": 118908,
+      "cv": "우메하라 유이치로",
+      "img": "image/charimg/2026/Q4/Kanata_Kara/Rachef.jpg"
+    }
+  ]
+},
+{
+  "id": 63409,
+  "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 333958,
+      "name": "로제",
+      "gender": "female",
+      "cvId": 105071,
+      "cv": "코마츠 미카코",
+      "img": "image/charimg/2026/Q4/Doumo,_Suki_na_Hito_ni_Horegusuri_wo_Irai_Sareta_Majo_desu./Rose.jpg"
+    },
+    {
+      "characterId": 333959,
+      "name": "하리주 아즈무",
+      "gender": "male",
+      "cvId": 109155,
+      "cv": "아자카미 요헤이",
+      "img": "image/charimg/2026/Q4/Doumo,_Suki_na_Hito_ni_Horegusuri_wo_Irai_Sareta_Majo_desu./Hariju_Azumu.jpg"
+    },
+    {
+      "characterId": 408757,
+      "name": "비라우라",
+      "gender": "female",
+      "cvId": 119155,
+      "cv": "세키네 아키라",
+      "img": "image/charimg/2026/Q4/Doumo,_Suki_na_Hito_ni_Horegusuri_wo_Irai_Sareta_Majo_desu./Billaura.jpg"
+    },
+    {
+      "characterId": 408758,
+      "name": "티엔 콘",
+      "gender": "male",
+      "cvId": 95356,
+      "cv": "시모노 히로",
+      "img": "image/charimg/2026/Q4/Doumo,_Suki_na_Hito_ni_Horegusuri_wo_Irai_Sareta_Majo_desu./Tien.jpg"
+    },
+    {
+      "characterId": 411602,
+      "name": "로제의 어머니",
+      "gender": "female",
+      "cvId": 105765,
+      "cv": "카야노 아이",
+      "img": "image/charimg/2026/Q4/Doumo,_Suki_na_Hito_ni_Horegusuri_wo_Irai_Sareta_Majo_desu./Rose_Haha.jpg"
+    }
+  ]
+},
+{
+  "id": 63712,
+  "title": "Tensei Goblin Dakedo Shitsumon Aru?",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 393614,
+      "name": "아키라",
+      "gender": "male",
+      "cvId": 284463,
+      "cv": "토야 키쿠노스케",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Akira.jpg"
+    },
+    {
+      "characterId": 393613,
+      "name": "카렌",
+      "gender": "female",
+      "cvId": 102263,
+      "cv": "히카사 요코",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Karen.jpg"
+    },
+    {
+      "characterId": 393612,
+      "name": "클로에",
+      "gender": "female",
+      "cvId": 337852,
+      "cv": "타치바나 아즈사",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Chloe.jpg"
+    },
+    {
+      "characterId": 399124,
+      "name": "시몬",
+      "gender": "male",
+      "cvId": 95330,
+      "cv": "긴가 반조",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Simon.jpg"
+    },
+    {
+      "characterId": 399125,
+      "name": "에이레네",
+      "gender": "female",
+      "cvId": 126963,
+      "cv": "스즈시로 사유미",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Eirene.jpg"
+    },
+    {
+      "characterId": 399126,
+      "name": "에우노미야",
+      "gender": "female",
+      "cvId": 224605,
+      "cv": "쿠라모치 와카나",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Eunomia.jpg"
+    },
+    {
+      "characterId": 399127,
+      "name": "디케",
+      "gender": "female",
+      "cvId": 118510,
+      "cv": "M·A·O",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Dike.jpg"
+    },
+    {
+      "characterId": 404678,
+      "name": "알버트",
+      "gender": "male",
+      "cvId": 111635,
+      "cv": "하나에 나츠키",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Albert.jpg"
+    },
+    {
+      "characterId": 404679,
+      "name": "천지개벽",
+      "gender": "female",
+      "cvId": 95027,
+      "cv": "타무라 유카리",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Tenchi_Kaibyaku.jpg"
+    },
+    {
+      "characterId": 404680,
+      "name": "흑천의 주인",
+      "gender": "male",
+      "cvId": 95356,
+      "cv": "시모노 히로",
+      "img": "image/charimg/2026/Q4/Tensei_Goblin_Dakedo_Shitsumon_Aru/Izyz.jpg"
+    }
+  ]
+},
+{
+  "id": 63098,
+  "title": "PSYЯEN",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 10478,
+      "name": "요시나 아게하",
+      "gender": "male",
+      "cvId": 126963,
+      "cv": "야스다 리쿠야",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Ageha_Yoshina.jpg"
+    },
+    {
+      "characterId": 10479,
+      "name": "아마미야 사쿠라코",
+      "gender": "female",
+      "cvId": 175810,
+      "cv": "카자마 마유코",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Sakurako_Amamiya.jpg"
+    },
+    {
+      "characterId": 10480,
+      "name": "아사가 히류",
+      "gender": "male",
+      "cvId": 119185,
+      "cv": "타케우치 슌스케",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Asaga_Hiryuu.jpg"
+    },
+    {
+      "characterId": 13808,
+      "name": "모치즈키 오보로",
+      "gender": "male",
+      "cvId": 113227,
+      "cv": "사이토 소마",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Oboro_Mochizuki.jpg"
+    },
+    {
+      "characterId": 20296,
+      "name": "키리사키 카부토",
+      "gender": "male",
+      "cvId": 163689,
+      "cv": "노즈야마 유키히로",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Kabuto_Kirisaki.jpg"
+    },
+    {
+      "characterId": 13807,
+      "name": "후부키",
+      "gender": "female",
+      "cvId": 125475,
+      "cv": "스기야마 리호",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Fubuki_Yoshina.jpg"
+    },
+    {
+      "characterId": 13809,
+      "name": "야쿠모 마츠리",
+      "gender": "female",
+      "cvId": 95428,
+      "cv": "카이다 유코",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Matsuri_Yakumo.jpg"
+    },
+    {
+      "characterId": 13810,
+      "name": "마나 타츠오",
+      "gender": "male",
+      "cvId": 123286,
+      "cv": "카지와라 가쿠토",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Tatsuo_Mana.jpg"
+    },
+    {
+      "characterId": 17693,
+      "name": "효우도 카게토라",
+      "gender": "male",
+      "cvId": 96122,
+      "cv": "쿠로다 타카야",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Kagetora_Hyoudou.jpg"
+    },
+    {
+      "characterId": 19854,
+      "name": "텐쥬인 프레데리카",
+      "gender": "female",
+      "cvId": 101996,
+      "cv": "타케타츠 아야나",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Frederica_Tenjuin.jpg"
+    },
+    {
+      "characterId": 19855,
+      "name": "텐쥬인 마리",
+      "gender": "female",
+      "cvId": 124390,
+      "cv": "이치노세 카나",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Marie_Tenjuin.jpg"
+    },
+    {
+      "characterId": 21092,
+      "name": "텐쥬인 카일",
+      "gender": "male",
+      "cvId": 105013,
+      "cv": "타무라 무츠미",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Kyle_Tenjuin.jpg"
+    },
+    {
+      "characterId": 21307,
+      "name": "텐쥬인 반",
+      "gender": "male",
+      "cvId": 110919,
+      "cv": "무라세 아유무",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Van_Tenjuin.jpg"
+    },
+    {
+      "characterId": 23987,
+      "name": "도르키",
+      "gender": "male",
+      "cvId": 95257,
+      "cv": "히야마 노부유키",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Dholaki.jpg"
+    },
+    {
+      "characterId": 24035,
+      "name": "텐쥬인 샤오",
+      "gender": "male",
+      "cvId": 95197,
+      "cv": "사이가 미츠키",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Shao_Tenjuin.jpg"
+    },
+    {
+      "characterId": 40646,
+      "name": "텐쥬인 엘모어",
+      "gender": "female",
+      "cvId": 101504,
+      "cv": "스즈키 레이코",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Elmore_Tenjuin.jpg"
+    },
+    {
+      "characterId": 40647,
+      "name": "이안",
+      "gender": "unknown",
+      "cvId": 126934,
+      "cv": "코마다 와타루",
+      "img": "image/charimg/2026/Q4/PSYЯEN/Ian.jpg"
+    }
+  ]
+},
+{
+  "id": 59787,
+  "title": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 344617,
+      "name": "로멜리아 폰 그레이엄",
+      "gender": "female",
+      "cvId": 243272,
+      "cv": "네모토 유나",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Romélia_von_Graham.jpg"
+    },
+    {
+      "characterId": 391551,
+      "name": "알",
+      "gender": "male",
+      "cvId": 158184,
+      "cv": "오가사와라 진",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Al.jpg"
+    },
+    {
+      "characterId": 391552,
+      "name": "레이",
+      "gender": "male",
+      "cvId": 167563,
+      "cv": "오오노 토모히로",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Ray.jpg"
+    },
+    {
+      "characterId": 403959,
+      "name": "앙리 레우스 라이오넬",
+      "gender": "male",
+      "cvId": 120129,
+      "cv": "히로세 유우야",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Henri_Lleus_Lionel.jpg"
+    },
+    {
+      "characterId": 403960,
+      "name": "엘리자벳",
+      "gender": "female",
+      "cvId": 119616,
+      "cv": "센본기 사야카",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Elizabeth.jpg"
+    },
+    {
+      "characterId": 403961,
+      "name": "에카테리나",
+      "gender": "female",
+      "cvId": 95655,
+      "cv": "이세 마리야",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Ekaterina.jpg"
+    },
+    {
+      "characterId": 403962,
+      "name": "료키",
+      "gender": "female",
+      "cvId": 120412,
+      "cv": "아사카",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Ryoki.jpg"
+    },
+    {
+      "characterId": 405846,
+      "name": "그란",
+      "gender": "male",
+      "cvId": 119672,
+      "cv": "치바 쇼야",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Gran.jpg"
+    },
+    {
+      "characterId": 405849,
+      "name": "라근",
+      "gender": "male",
+      "cvId": 123286,
+      "cv": "카지와라 가쿠토",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Ragn.jpg"
+    },
+    {
+      "characterId": 405847,
+      "name": "오토",
+      "gender": "male",
+      "cvId": 131578,
+      "cv": "와타누키 류노스케",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Otto.jpg"
+    },
+    {
+      "characterId": 405848,
+      "name": "카일",
+      "gender": "male",
+      "cvId": 119869,
+      "cv": "호리에 슌",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Kyle.jpg"
+    },
+    {
+      "characterId": 409321,
+      "name": "한스",
+      "gender": "male",
+      "cvId": 119724,
+      "cv": "테즈카 히로미치",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Hans.jpg"
+    },
+    {
+      "characterId": 409322,
+      "name": "브라이",
+      "gender": "male",
+      "cvId": 119048,
+      "cv": "마츠카와 히로키",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Bray.jpg"
+    },
+    {
+      "characterId": 409323,
+      "name": "세이",
+      "gender": "male",
+      "cvId": 236528,
+      "cv": "카이토 타스쿠",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Say.jpg"
+    },
+    {
+      "characterId": 409324,
+      "name": "렛트",
+      "gender": "male",
+      "cvId": 403895,
+      "cv": "사쿠라이 나오키",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Rhett.jpg"
+    },
+    {
+      "characterId": 409325,
+      "name": "슈로",
+      "gender": "male",
+      "cvId": 303856,
+      "cv": "이시이 미즈키",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Shuro.jpg"
+    },
+    {
+      "characterId": 409326,
+      "name": "미차",
+      "gender": "male",
+      "cvId": 161538,
+      "cv": "미네타 히로무",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Miitya.jpg"
+    },
+    {
+      "characterId": 409327,
+      "name": "보렐",
+      "gender": "male",
+      "cvId": 374835,
+      "cv": "하라 슌타로",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Borel.jpg"
+    },
+    {
+      "characterId": 409328,
+      "name": "제제",
+      "gender": "male",
+      "cvId": 128786,
+      "cv": "야스다 리쿠야",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Zeze.jpg"
+    },
+    {
+      "characterId": 409329,
+      "name": "타스",
+      "gender": "male",
+      "cvId": 314632,
+      "cv": "호소다 켄타",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Tarth.jpg"
+    },
+    {
+      "characterId": 409330,
+      "name": "글레인",
+      "gender": "male",
+      "cvId": 131120,
+      "cv": "야마구치 토모히로",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Glein.jpg"
+    },
+    {
+      "characterId": 409331,
+      "name": "벤",
+      "gender": "male",
+      "cvId": 236982,
+      "cv": "야마시타 타이키",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Ben.jpg"
+    },
+    {
+      "characterId": 409332,
+      "name": "지니",
+      "gender": "male",
+      "cvId": 293668,
+      "cv": "히로세 류이치",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Jinni.jpg"
+    },
+    {
+      "characterId": 409333,
+      "name": "가트",
+      "gender": "male",
+      "cvId": 303348,
+      "cv": "호리카네 소헤이",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Gatt.jpg"
+    },
+    {
+      "characterId": 410426,
+      "name": "메릴",
+      "gender": "male",
+      "cvId": 410427,
+      "cv": "키무라 하야토",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Merrill.jpg"
+    },
+    {
+      "characterId": 410428,
+      "name": "자리아",
+      "gender": "male",
+      "cvId": 95371,
+      "cv": "하마다 켄지",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Zarya.jpg"
+    },
+    {
+      "characterId": 410429,
+      "name": "카이로",
+      "gender": "female",
+      "cvId": 102383,
+      "cv": "칸다 미카",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Cairo.jpg"
+    },
+    {
+      "characterId": 410430,
+      "name": "파마인 추기경",
+      "gender": "male",
+      "cvId": 95926,
+      "cv": "우에다 요지",
+      "img": "image/charimg/2026/Q4/Romelia_Senki_Maou_wo_Taoshita_nochi_mo_Jinrui_Yabasou_dakara_Guntai_Soshiki_Shita/Pharmine.jpg"
+    }
+  ]
+},
+{
+  "id": 54344,
+  "title": "Mahou Shoujo Ikusei Keikaku: restart",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 135102,
+      "name": "프흐레",
+      "gender": "female",
+      "cvId": 96592,
+      "cv": "난죠 요시노",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Kanoe_Hitokouji.jpg"
+    },
+    {
+      "characterId": 140894,
+      "name": "섀도 게일",
+      "gender": "female",
+      "cvId": 124747,
+      "cv": "콘도 레이나",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Mamori_Totoyama.jpg"
+    },
+    {
+      "characterId": 122100,
+      "name": "스노우화이트",
+      "gender": "female",
+      "cvId": 106184,
+      "cv": "토야마 나오",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Koyuki_Himekawa.jpg"
+    },
+    {
+      "characterId": 219129,
+      "name": "놋코짱",
+      "gender": "female",
+      "cvId": 288078,
+      "cv": "사와다 히메",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Noriko_Nonohara.jpg"
+    },
+    {
+      "characterId": 220538,
+      "name": "유메노시마 제노사이코",
+      "gender": "unknown",
+      "cvId": 126963,
+      "cv": "스즈시로 사유미",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Karin_Sonoda.jpg"
+    },
+    {
+      "characterId": 220539,
+      "name": "페치카",
+      "gender": "female",
+      "cvId": 129363,
+      "cv": "이노우에 호노카",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Chika_Tatehara.jpg"
+    },
+    {
+      "characterId": 256507,
+      "name": "크랑테일",
+      "gender": "female",
+      "cvId": 95655,
+      "cv": "이세 마리야",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Nene_Ono.jpg"
+    },
+    {
+      "characterId": 256508,
+      "name": "미요카타노 나코",
+      "gender": "female",
+      "cvId": 104673,
+      "cv": "제냐",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Anna_Sarizae.jpg"
+    },
+    {
+      "characterId": 256509,
+      "name": "디티크 벨",
+      "gender": "female",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Shinobu_Hioka.jpg"
+    },
+    {
+      "characterId": 256510,
+      "name": "매지컬 데이지",
+      "gender": "female",
+      "cvId": 108639,
+      "cv": "우치다 마아야",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Kiku_Yakumo.jpg"
+    },
+    {
+      "characterId": 256511,
+      "name": "라피스 라즐리느",
+      "gender": "female",
+      "cvId": 101686,
+      "cv": "유우키 아오이",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Lapis_Lazuline.jpg"
+    },
+    {
+      "characterId": 256512,
+      "name": "키크",
+      "gender": "female",
+      "cvId": 107961,
+      "cv": "한 메구미",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Keek.jpg"
+    },
+    {
+      "characterId": 256513,
+      "name": "파르",
+      "gender": "unknown",
+      "cvId": 95029,
+      "cv": "카나이 미카",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Fal.jpg"
+    },
+    {
+      "characterId": 256515,
+      "name": "마스크드 원더",
+      "gender": "female",
+      "cvId": 133625,
+      "cv": "파이루즈 아이",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Konomi_Mita.jpg"
+    },
+    {
+      "characterId": 256516,
+      "name": "첼너 마우스",
+      "gender": "female",
+      "cvId": 118923,
+      "cv": "나가나와 마리아",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Cherna_Mouse.jpg"
+    },
+    {
+      "characterId": 256517,
+      "name": "아카네",
+      "gender": "female",
+      "cvId": 95070,
+      "cv": "코시미즈 아미",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Akane_Fuwa.jpg"
+    },
+    {
+      "characterId": 256518,
+      "name": "@냥냥",
+      "gender": "female",
+      "cvId": 119722,
+      "cv": "키토 아카리",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Himari_Tanahashi.jpg"
+    },
+    {
+      "characterId": 256519,
+      "name": "멜빌",
+      "gender": "female",
+      "cvId": 106236,
+      "cv": "미카미 시오리",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Mashiro_Kuji.jpg"
+    },
+    {
+      "characterId": 256520,
+      "name": "리오네타",
+      "gender": "female",
+      "cvId": 118510,
+      "cv": "M·A·O",
+      "img": "image/charimg/2026/Q4/Mahou_Shoujo_Ikusei_Keikaku_restart/Rio_Kujou.jpg"
+    }
+  ]
+},
+{
+  "id": 63754,
+  "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 322347,
+      "name": "사토 코하루",
+      "gender": "female",
+      "cvId": 118581,
+      "cv": "이토 미쿠",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Koharu_Satou.jpg"
+    },
+    {
+      "characterId": 394143,
+      "name": "오시오 소타",
+      "gender": "male",
+      "cvId": 136188,
+      "cv": "이시바시 히이로",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Souta_Oshio.jpg"
+    },
+    {
+      "characterId": 402528,
+      "name": "스도 린카",
+      "gender": "female",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Rinka_Sudou.jpg"
+    },
+    {
+      "characterId": 402529,
+      "name": "미소노 렌",
+      "gender": "male",
+      "cvId": 133507,
+      "cv": "코바야시 치아키",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Ren_Misono.jpg"
+    },
+    {
+      "characterId": 402530,
+      "name": "미소노 시즈쿠",
+      "gender": "female",
+      "cvId": 118475,
+      "cv": "아오야마 요시노",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Shizuku_Misono.jpg"
+    },
+    {
+      "characterId": 402531,
+      "name": "네즈 마요",
+      "gender": "female",
+      "cvId": 103555,
+      "cv": "카네모토 히사코",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Mayo_Nezu.jpg"
+    },
+    {
+      "characterId": 402532,
+      "name": "무라사키 마도카",
+      "gender": "female",
+      "cvId": 122697,
+      "cv": "와카이 유우키",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Madoka_Murasaki.jpg"
+    },
+    {
+      "characterId": 402533,
+      "name": "오시오 세이자에몬",
+      "gender": "male",
+      "cvId": 95310,
+      "cv": "마츠모토 야스노리",
+      "img": "image/charimg/2026/Q4/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai/Seizaemon_Oshio.jpg"
+    }
+  ]
+},
+{
+  "id": 63382,
+  "title": "Kyouran Reijou Nia Liston",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 325674,
+      "name": "니아 리스톤",
+      "gender": "female",
+      "cvId": 129363,
+      "cv": "이노우에 호노카",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Nia_Liston.jpg"
+    },
+    {
+      "characterId": 325675,
+      "name": "닐 리스톤",
+      "gender": "male",
+      "cvId": 122320,
+      "cv": "타카야나기 토모요",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Neil_Liston.jpg"
+    },
+    {
+      "characterId": 325676,
+      "name": "리노키스 팬크",
+      "gender": "female",
+      "cvId": 164145,
+      "cv": "이즈미 후카",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Lynokis_Funk.jpg"
+    },
+    {
+      "characterId": 325677,
+      "name": "리넷 블랑",
+      "gender": "female",
+      "cvId": 213989,
+      "cv": "우루시야마 유우키",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Lynette_Blanc.jpg"
+    },
+    {
+      "characterId": 405063,
+      "name": "힐데트라 알투아르",
+      "gender": "female",
+      "cvId": 125577,
+      "cv": "혼이즈미 리나",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Hildetaura_Altoire.jpg"
+    },
+    {
+      "characterId": 405064,
+      "name": "레리아렛 실버",
+      "gender": "female",
+      "cvId": 100250,
+      "cv": "히다카 리나",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Reliared_Silver.jpg"
+    },
+    {
+      "characterId": 408993,
+      "name": "벤델리오",
+      "gender": "male",
+      "cvId": 96145,
+      "cv": "사카구치 코이치",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Bendelio.jpg"
+    },
+    {
+      "characterId": 408994,
+      "name": "안젤",
+      "gender": "male",
+      "cvId": 119833,
+      "cv": "야시로 타쿠",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Anzel.jpg"
+    },
+    {
+      "characterId": 408995,
+      "name": "샬로 화이트",
+      "gender": "female",
+      "cvId": 108639,
+      "cv": "우치다 마아야",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Sharro_White.jpg"
+    },
+    {
+      "characterId": 408996,
+      "name": "프레사",
+      "gender": "female",
+      "cvId": 102263,
+      "cv": "히카사 요코",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Fressa.jpg"
+    },
+    {
+      "characterId": 408997,
+      "name": "간돌프 로겐",
+      "gender": "male",
+      "cvId": 95245,
+      "cv": "히노 사토시",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Gandolf_Rogen.jpg"
+    },
+    {
+      "characterId": 408998,
+      "name": "휴렌츠 알투아르",
+      "gender": "male",
+      "cvId": 95095,
+      "cv": "스와베 준이치",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Hyurence_Altoire.jpg"
+    },
+    {
+      "characterId": 408999,
+      "name": "아스마 히노키",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Asuma.jpg"
+    },
+    {
+      "characterId": 409922,
+      "name": "라피네 실버",
+      "gender": "female",
+      "cvId": 125306,
+      "cv": "우에다 히토미",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Raffine_Silver.jpg"
+    },
+    {
+      "characterId": 409923,
+      "name": "리클비타 실버",
+      "gender": "female",
+      "cvId": 112297,
+      "cv": "타도코로 아즈사",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Givenvitar_Silver.jpg"
+    },
+    {
+      "characterId": 409924,
+      "name": "리리미 실버",
+      "gender": "female",
+      "cvId": 110903,
+      "cv": "오오하시 아야카",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Lilimi_Silver.jpg"
+    },
+    {
+      "characterId": 409926,
+      "name": "에스엘라 블랑켓",
+      "gender": "female",
+      "cvId": 135200,
+      "cv": "카미죠 사에코",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Essera_Blanket.jpg"
+    },
+    {
+      "characterId": 412704,
+      "name": "루시다 로드하트",
+      "gender": "female",
+      "cvId": 117223,
+      "cv": "후쿠하라 아야카",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Lucida_Lordheart.jpg"
+    },
+    {
+      "characterId": 412705,
+      "name": "율리안 로드하트",
+      "gender": "male",
+      "cvId": 110461,
+      "cv": "테라시마 준타",
+      "img": "image/charimg/2026/Q4/Kyouran_Reijou_Nia_Liston/Julian_Lordheart.jpg"
+    }
+  ]
+},
+{
+  "id": 62696,
+  "title": "Choujun! Choujou Senpai",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 326890,
+      "name": "쵸죠 메구루",
+      "gender": "male",
+      "cvId": 118407,
+      "cv": "코바야시 유스케",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Meguru_Choujou.jpg"
+    },
+    {
+      "characterId": 326891,
+      "name": "잇폰기 나오",
+      "gender": "female",
+      "cvId": 350108,
+      "cv": "아오노 리코",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Nao_Ippongi.jpg"
+    },
+    {
+      "characterId": 331203,
+      "name": "로보 군",
+      "gender": "unknown",
+      "cvId": 118923,
+      "cv": "나가나와 마리아",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Robo-kun.jpg"
+    },
+    {
+      "characterId": 331207,
+      "name": "이누카이 유키",
+      "gender": "male",
+      "cvId": 95212,
+      "cv": "오노 다이스케",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Yuki_Inukai.jpg"
+    },
+    {
+      "characterId": 331208,
+      "name": "케이나인 하지메",
+      "gender": "male",
+      "cvId": 176607,
+      "cv": "미야타 토시야",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Hajime_Keinain.jpg"
+    },
+    {
+      "characterId": 331201,
+      "name": "홋 씨",
+      "gender": "male",
+      "cvId": 104816,
+      "cv": "카네미츠 노부아키",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Hossan.jpg"
+    },
+    {
+      "characterId": 331202,
+      "name": "토가리 릴리",
+      "gender": "female",
+      "cvId": 261344,
+      "cv": "나카무라 칸나",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Lily_Togari.jpg"
+    },
+    {
+      "characterId": 338261,
+      "name": "반 헤이스케",
+      "gender": "male",
+      "cvId": 220465,
+      "cv": "우라 카즈키",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Heisuke_Ban.jpg"
+    },
+    {
+      "characterId": 338260,
+      "name": "켄자키 에리카",
+      "gender": "female",
+      "cvId": 95070,
+      "cv": "코시미즈 아미",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Erika_Kenzaki.jpg"
+    },
+    {
+      "characterId": 338266,
+      "name": "시시하라 휴지",
+      "gender": "male",
+      "cvId": 103022,
+      "cv": "우가키 히데나리",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Hyuji_Shishihara.jpg"
+    },
+    {
+      "characterId": 331200,
+      "name": "署長",
+      "gender": "male",
+      "cvId": 95346,
+      "cv": "야마자키 타쿠미",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Shochou.jpg"
+    },
+    {
+      "characterId": 338264,
+      "name": "丸山",
+      "gender": "female",
+      "cvId": 260800,
+      "cv": "노치모토 모에하",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Maruyama.jpg"
+    },
+    {
+      "characterId": 338265,
+      "name": "角川",
+      "gender": "female",
+      "cvId": 293315,
+      "cv": "히노하라 아유미",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Sumikawa.jpg"
+    },
+    {
+      "characterId": 331204,
+      "name": "門田",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Kadota.jpg"
+    },
+    {
+      "characterId": 331205,
+      "name": "折野番",
+      "gender": "male",
+      "cvId": 119672,
+      "cv": "치바 쇼야",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Turn_Oreno.jpg"
+    },
+    {
+      "characterId": 410787,
+      "name": "音石たくや",
+      "gender": "male",
+      "cvId": 129351,
+      "cv": "토마리 아스나",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Takuya_Otoishi.jpg"
+    },
+    {
+      "characterId": 410788,
+      "name": "熊田虎三",
+      "gender": "male",
+      "cvId": 151335,
+      "cv": "미즈노 마리에",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Torazou_Kumada.jpg"
+    },
+    {
+      "characterId": 410789,
+      "name": "若頭",
+      "gender": "male",
+      "cvId": 95285,
+      "cv": "코야마 츠요시",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Wakagashira.jpg"
+    },
+    {
+      "characterId": 331206,
+      "name": "爆走王",
+      "gender": "male",
+      "cvId": 95022,
+      "cv": "미키 신이치로",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Speed_King.jpg"
+    },
+    {
+      "characterId": 413188,
+      "name": "デズモンド山田",
+      "gender": "male",
+      "cvId": 95825,
+      "cv": "나가노 요시카즈",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Desmond_Yamada.jpg"
+    },
+    {
+      "characterId": 413189,
+      "name": "ケヌ",
+      "gender": "male",
+      "cvId": 95104,
+      "cv": "키시 유지",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Kenu.jpg"
+    },
+    {
+      "characterId": 413190,
+      "name": "サマ僧",
+      "gender": "male",
+      "cvId": 96466,
+      "cv": "에가와 다이스케",
+      "img": "image/charimg/2026/Q4/Choujun!_Choujou_Senpai/Sama_Sou.jpg"
+    }
+  ]
+},
+{
+  "id": 62484,
+  "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 208618,
+      "name": "치토세 사쿠",
+      "gender": "male",
+      "cvId": 158510,
+      "cv": "사카타 쇼고",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Saku_Chitose.jpg"
+    },
+    {
+      "characterId": 208619,
+      "name": "나나세 유즈키",
+      "gender": "female",
+      "cvId": 132768,
+      "cv": "하세가와 이쿠미",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Yuzuki_Nanase.jpg"
+    },
+    {
+      "characterId": 208620,
+      "name": "히이라기 유우코",
+      "gender": "female",
+      "cvId": 121821,
+      "cv": "이와미 마나카",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Yuuko_Hiiragi.jpg"
+    },
+    {
+      "characterId": 208621,
+      "name": "아오미 하루",
+      "gender": "female",
+      "cvId": 107041,
+      "cv": "오오쿠보 루미",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Haru_Aomi.jpg"
+    },
+    {
+      "characterId": 208622,
+      "name": "우치다 유아",
+      "gender": "female",
+      "cvId": 205892,
+      "cv": "요우미야 히나",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Yua_Uchida.jpg"
+    },
+    {
+      "characterId": 268031,
+      "name": "니시노 아스카",
+      "gender": "female",
+      "cvId": 106030,
+      "cv": "안자이 치카",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Asuka_Nishino.jpg"
+    },
+    {
+      "characterId": 268032,
+      "name": "야마자키 켄타",
+      "gender": "male",
+      "cvId": 320298,
+      "cv": "미야자키 마사야",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Kenta_Yamazaki.jpg"
+    },
+    {
+      "characterId": 268034,
+      "name": "아야세 나즈나",
+      "gender": "female",
+      "cvId": 148029,
+      "cv": "미네다 마유",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Nazuna_Ayase.jpg"
+    },
+    {
+      "characterId": 268035,
+      "name": "이와나미 쿠라노스케",
+      "gender": "male",
+      "cvId": 109155,
+      "cv": "아자카미 요헤이",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Kuranosuke_Iwanami.jpg"
+    },
+    {
+      "characterId": 268036,
+      "name": "우에무라 아토무",
+      "gender": "male",
+      "cvId": 119833,
+      "cv": "야시로 타쿠",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Atomu_Uemura.jpg"
+    },
+    {
+      "characterId": 268037,
+      "name": "토도 마이",
+      "gender": "female",
+      "cvId": 116517,
+      "cv": "아마미야 소라",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Mai_Toudou.jpg"
+    },
+    {
+      "characterId": 268039,
+      "name": "아사노 카이토",
+      "gender": "male",
+      "cvId": 167940,
+      "cv": "이마이 후미야",
+      "img": "image/charimg/2026/Q4/Chitose-kun_wa_Ramune_Bin_no_Naka_Part_2/Kaito_Asano.jpg"
+    }
+  ]
+},
+{
+  "id": 61140,
+  "title": "Gensou Suikoden",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 33178,
+      "name": "리오우",
+      "gender": "male",
+      "cvId": 259670,
+      "cv": "쿠마가이 토시키",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Riou.jpg"
+    },
+    {
+      "characterId": 33180,
+      "name": "죠우이 아트레이드",
+      "gender": "male",
+      "cvId": 121823,
+      "cv": "츠치야 신바",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Jowy_Atreides.jpg"
+    },
+    {
+      "characterId": 33181,
+      "name": "천수성 나나미",
+      "gender": "female",
+      "cvId": 293315,
+      "cv": "히노하라 아유미",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Nanami.jpg"
+    },
+    {
+      "characterId": 375894,
+      "name": "빅토르",
+      "gender": "male",
+      "cvId": 95020,
+      "cv": "코니시 카츠유키",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Victor.jpg"
+    },
+    {
+      "characterId": 86219,
+      "name": "루카 브라이트",
+      "gender": "male",
+      "cvId": 119833,
+      "cv": "야시로 타쿠",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Luca_Blight.jpg"
+    },
+    {
+      "characterId": 375895,
+      "name": "프릭",
+      "gender": "male",
+      "cvId": 95513,
+      "cv": "나카무라 유이치",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Flik.jpg"
+    },
+    {
+      "characterId": 403472,
+      "name": "질 브라이트",
+      "gender": "female",
+      "cvId": 106030,
+      "cv": "안자이 치카",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Jill_Blight.jpg"
+    },
+    {
+      "characterId": 403473,
+      "name": "라우드",
+      "gender": "male",
+      "cvId": 166430,
+      "cv": "미네 아키히로",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Rowd.jpg"
+    },
+    {
+      "characterId": 403474,
+      "name": "애플",
+      "gender": "female",
+      "cvId": 118475,
+      "cv": "아오야마 요시노",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Apple.jpg"
+    },
+    {
+      "characterId": 403475,
+      "name": "슈우",
+      "gender": "male",
+      "cvId": 128426,
+      "cv": "오오츠카 타케오",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Shuu.jpg"
+    },
+    {
+      "characterId": 403476,
+      "name": "피리카",
+      "gender": "female",
+      "cvId": 302497,
+      "cv": "치카사다 츠키노",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Pilica.jpg"
+    },
+    {
+      "characterId": 403477,
+      "name": "무쿠무쿠",
+      "gender": "male",
+      "cvId": 205480,
+      "cv": "니와 마사토",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Mukumuku.jpg"
+    },
+    {
+      "characterId": 403478,
+      "name": "루크",
+      "gender": "male",
+      "cvId": 110919,
+      "cv": "무라세 아유무",
+      "img": "image/charimg/2026/Q4/Gensou_Suikoden/Luc.jpg"
+    }
+  ]
+},
+{
+  "id": 63431,
+  "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 389806,
+      "name": "레인 갈란드",
+      "gender": "male",
+      "cvId": 116971,
+      "cv": "야마시타 다이키",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Rain_Garland.jpg"
+    },
+    {
+      "characterId": 389807,
+      "name": "리리 프람벨",
+      "gender": "female",
+      "cvId": 118806,
+      "cv": "Lynn",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Lily_Flambert.jpg"
+    },
+    {
+      "characterId": 389809,
+      "name": "마가렛 엘스",
+      "gender": "female",
+      "cvId": 118475,
+      "cv": "아오야마 요시노",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Margaret_Ells.jpg"
+    },
+    {
+      "characterId": 389810,
+      "name": "미라벨",
+      "gender": "female",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Mirabelle.jpg"
+    },
+    {
+      "characterId": 400834,
+      "name": "엘시 조라",
+      "gender": "female",
+      "cvId": 107961,
+      "cv": "한 메구미",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Elsia_Zola.jpg"
+    },
+    {
+      "characterId": 389812,
+      "name": "니나",
+      "gender": "female",
+      "cvId": 121961,
+      "cv": "코하라 코노미",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Nina.jpg"
+    },
+    {
+      "characterId": 400835,
+      "name": "절반",
+      "gender": "male",
+      "cvId": 95270,
+      "cv": "오카모토 노부히코",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Hanbun.jpg"
+    },
+    {
+      "characterId": 400836,
+      "name": "코넬리어스",
+      "gender": "male",
+      "cvId": 112635,
+      "cv": "후루카와 마코토",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Cornelius.jpg"
+    },
+    {
+      "characterId": 400837,
+      "name": "암살의 어머니",
+      "gender": "female",
+      "cvId": 116061,
+      "cv": "시바타 리에",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Ansatsu_no_Haha.jpg"
+    },
+    {
+      "characterId": 408935,
+      "name": "바리오스",
+      "gender": "male",
+      "cvId": 95893,
+      "cv": "쿠스노키 타이텐",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Barios.jpg"
+    },
+    {
+      "characterId": 408936,
+      "name": "그렌다",
+      "gender": "female",
+      "cvId": 95144,
+      "cv": "토요구치 메구미",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Glenda.jpg"
+    },
+    {
+      "characterId": 408937,
+      "name": "동구리",
+      "gender": "unknown",
+      "cvId": 95346,
+      "cv": "야마자키 타쿠미",
+      "img": "image/charimg/2026/Q4/Tsuihou_Sareta_Cheat_Fuyo_Majutsushi/Donguri.jpg"
+    }
+  ]
+},
+{
+  "id": 59415,
+  "title": "DARK MACHINE: The Animation",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 380362,
+      "name": "카이리",
+      "gender": "male",
+      "cvId": 95819,
+      "cv": "오노 켄쇼",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Kairi.jpg"
+    },
+    {
+      "characterId": 380363,
+      "name": "루도라",
+      "gender": "female",
+      "cvId": 95099,
+      "cv": "사와시로 미유키",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Rudora.jpg"
+    },
+    {
+      "characterId": 380358,
+      "name": "이사나",
+      "gender": "female",
+      "cvId": 129326,
+      "cv": "아이자와 사야",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Isana.jpg"
+    },
+    {
+      "characterId": 380359,
+      "name": "아지마",
+      "gender": "male",
+      "cvId": 95513,
+      "cv": "나카무라 유이치",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Ajima.jpg"
+    },
+    {
+      "characterId": 380360,
+      "name": "브란",
+      "gender": "female",
+      "cvId": 125475,
+      "cv": "스기야마 리호",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Bran.jpg"
+    },
+    {
+      "characterId": 380361,
+      "name": "신",
+      "gender": "male",
+      "cvId": 96764,
+      "cv": "우치야마 코우키",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Shinn.jpg"
+    },
+    {
+      "characterId": 406831,
+      "name": "뉴도",
+      "gender": "male",
+      "cvId": 131578,
+      "cv": "와타누키 류노스케",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Nyudou.jpg"
+    },
+    {
+      "characterId": 406832,
+      "name": "바이스",
+      "gender": "male",
+      "cvId": 128786,
+      "cv": "야스다 리쿠야",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Weiss.jpg"
+    },
+    {
+      "characterId": 406833,
+      "name": "비앙카",
+      "gender": "female",
+      "cvId": 120134,
+      "cv": "스즈키 미노리",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Bianca.jpg"
+    },
+    {
+      "characterId": 406834,
+      "name": "하치만",
+      "gender": "male",
+      "cvId": 406835,
+      "cv": "코우사카 쥰",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Hachiman.jpg"
+    },
+    {
+      "characterId": 409072,
+      "name": "스피카",
+      "gender": "female",
+      "cvId": 306408,
+      "cv": "나카시마 레이",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Spica.jpg"
+    },
+    {
+      "characterId": 409073,
+      "name": "데네보라",
+      "gender": "female",
+      "cvId": 328470,
+      "cv": "오오부치 노노카",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Denebora.jpg"
+    },
+    {
+      "characterId": 409074,
+      "name": "아르크",
+      "gender": "female",
+      "cvId": 106184,
+      "cv": "토야마 나오",
+      "img": "image/charimg/2026/Q4/DARK_MACHINE_The_Animation/Ark.jpg"
+    }
+  ]
+},
+{
+  "id": 52480,
+  "title": "Tantei wa Mou, Shindeiru. Season 2",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 161741,
+      "name": "키미즈카 키미히코",
+      "gender": "male",
+      "cvId": 179356,
+      "cv": "나가이 아라타",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Kimihiko_Kimizuka.jpg"
+    },
+    {
+      "characterId": 161742,
+      "name": "시에스타",
+      "gender": "female",
+      "cvId": 126572,
+      "cv": "미야시타 사키",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Siesta.jpg"
+    },
+    {
+      "characterId": 161743,
+      "name": "나츠나기 나기사",
+      "gender": "female",
+      "cvId": 101996,
+      "cv": "타케타츠 아야나",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Nagisa_Natsunagi.jpg"
+    },
+    {
+      "characterId": 161745,
+      "name": "사이카와 유이",
+      "gender": "female",
+      "cvId": 132283,
+      "cv": "타카오 카논",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Yui_Saikawa.jpg"
+    },
+    {
+      "characterId": 161746,
+      "name": "샬럿 아리사카 앤더슨",
+      "gender": "female",
+      "cvId": 205010,
+      "cv": "시라스 사호",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Charlotte_Arisaka_Anderson.jpg"
+    },
+    {
+      "characterId": 205011,
+      "name": "카멜레온",
+      "gender": "male",
+      "cvId": 95160,
+      "cv": "코야스 타케히토",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Chameleon.jpg"
+    },
+    {
+      "characterId": 230268,
+      "name": "알리시아",
+      "gender": "female",
+      "cvId": 118923,
+      "cv": "나가나와 마리아",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Alicia.jpg"
+    },
+    {
+      "characterId": 230273,
+      "name": "카세 후우비",
+      "gender": "female",
+      "cvId": 104593,
+      "cv": "후치가미 마이",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Fubi_Kase.jpg"
+    },
+    {
+      "characterId": 230274,
+      "name": "스칼렛",
+      "gender": "male",
+      "cvId": 95270,
+      "cv": "오카모토 노부히코",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Scarlet.jpg"
+    },
+    {
+      "characterId": 236534,
+      "name": "미아 위트록",
+      "gender": "female",
+      "cvId": 404432,
+      "cv": "코미야마 아카리",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Mia_Whitlock.jpg"
+    },
+    {
+      "characterId": 242718,
+      "name": "헬",
+      "gender": "female",
+      "cvId": 116543,
+      "cv": "하나모리 유미리",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Hel.jpg"
+    },
+    {
+      "characterId": 264617,
+      "name": "Seed",
+      "gender": "female",
+      "cvId": 95025,
+      "cv": "야스모토 히로키",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Seed.jpg"
+    },
+    {
+      "characterId": 406666,
+      "name": "노체스",
+      "gender": "female",
+      "cvId": 126572,
+      "cv": "미야시타 사키",
+      "img": "image/charimg/2026/Q4/Tantei_wa_Mou,_Shindeiru._Season_2/Noches.jpg"
+    }
+  ]
+},
+{
+  "id": 58518,
+  "title": "Sasaki to Pii-chan Season 2",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 283234,
+      "name": "사사키",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Sasaki.jpg"
+    },
+    {
+      "characterId": 283233,
+      "name": "피짱",
+      "gender": "unknown",
+      "cvId": 101686,
+      "cv": "유우키 아오이",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Piercarlo.jpg"
+    },
+    {
+      "characterId": 288293,
+      "name": "이웃 사람",
+      "gender": "female",
+      "cvId": 119722,
+      "cv": "키토 아카리",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Kurosu.jpg"
+    },
+    {
+      "characterId": 288299,
+      "name": "호시자키",
+      "gender": "female",
+      "cvId": 119331,
+      "cv": "타카하시 리에",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Hoshizaki-san.jpg"
+    },
+    {
+      "characterId": 288300,
+      "name": "후타리 시즈카",
+      "gender": "female",
+      "cvId": 117329,
+      "cv": "오오조라 나오미",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Shizuka_Futari.jpg"
+    },
+    {
+      "characterId": 288295,
+      "name": "엘자",
+      "gender": "female",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Elsa_Müller.jpg"
+    },
+    {
+      "characterId": 288302,
+      "name": "매지컬 핑크",
+      "gender": "female",
+      "cvId": 106297,
+      "cv": "미나세 이노리",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Magical_Pink.jpg"
+    },
+    {
+      "characterId": 288303,
+      "name": "아쿠츠",
+      "gender": "male",
+      "cvId": 95177,
+      "cv": "오키아유 료타로",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Akutsu.jpg"
+    },
+    {
+      "characterId": 288294,
+      "name": "뮐러 자작령",
+      "gender": "male",
+      "cvId": 95025,
+      "cv": "야스모토 히로키",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Müller.jpg"
+    },
+    {
+      "characterId": 288296,
+      "name": "아도니스",
+      "gender": "male",
+      "cvId": 95086,
+      "cv": "후쿠야마 쥰",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Adonis.jpg"
+    },
+    {
+      "characterId": 288298,
+      "name": "프렌치",
+      "gender": "male",
+      "cvId": 95087,
+      "cv": "나미카와 다이스케",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/French.jpg"
+    },
+    {
+      "characterId": 288297,
+      "name": "마르크",
+      "gender": "male",
+      "cvId": 95399,
+      "cv": "이와타 미츠오",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Marc.jpg"
+    },
+    {
+      "characterId": 322571,
+      "name": "세바스찬",
+      "gender": "male",
+      "cvId": 95761,
+      "cv": "겐다 텟쇼",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Sebastian.jpg"
+    },
+    {
+      "characterId": 408517,
+      "name": "아바돈",
+      "gender": "male",
+      "cvId": 105013,
+      "cv": "타무라 무츠미",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Abaddon.jpg"
+    },
+    {
+      "characterId": 408518,
+      "name": "히메가미",
+      "gender": "male",
+      "cvId": 107018,
+      "cv": "하타나카 타스쿠",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Himegami-kun.jpg"
+    },
+    {
+      "characterId": 408519,
+      "name": "에리엘",
+      "gender": "female",
+      "cvId": 127725,
+      "cv": "사사하라 유우",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Eriel.jpg"
+    },
+    {
+      "characterId": 325590,
+      "name": "요제프",
+      "gender": "male",
+      "cvId": 95112,
+      "cv": "미도리카와 히카루",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Joseph.jpg"
+    },
+    {
+      "characterId": 325591,
+      "name": "막시밀리안",
+      "gender": "male",
+      "cvId": 95440,
+      "cv": "키시오 다이스케",
+      "img": "image/charimg/2026/Q4/Sasaki_to_Pii-chan_Season_2/Maximilian.jpg"
+    }
+  ]
+},
+{
+  "id": 64084,
+  "title": "Sekai Saikyou no Majo, Hajimemashita",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 330951,
+      "name": "로나 허밋",
+      "gender": "female",
+      "cvId": 337852,
+      "cv": "타치바나 아즈사",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Rona_Hermit.jpg"
+    },
+    {
+      "characterId": 330949,
+      "name": "라인하르테 하이윈드",
+      "gender": "male",
+      "cvId": 118498,
+      "cv": "우에무라 유토",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Reinhardt_Highwind.jpg"
+    },
+    {
+      "characterId": 330950,
+      "name": "에리미나 마나플레임",
+      "gender": "female",
+      "cvId": 133625,
+      "cv": "파이루즈 아이",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Elmina_Manaflame.jpg"
+    },
+    {
+      "characterId": 402527,
+      "name": "에르나",
+      "gender": "female",
+      "cvId": 129363,
+      "cv": "이노우에 호노카",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Elna.jpg"
+    },
+    {
+      "characterId": 404757,
+      "name": "루루 루 리에",
+      "gender": "female",
+      "cvId": 118923,
+      "cv": "나가나와 마리아",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Ruru_Rie.jpg"
+    },
+    {
+      "characterId": 404758,
+      "name": "아리에스 티어 블루문",
+      "gender": "female",
+      "cvId": 95185,
+      "cv": "하나자와 카나",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Aries_Bluemoon.jpg"
+    },
+    {
+      "characterId": 409901,
+      "name": "유그드라실",
+      "gender": "female",
+      "cvId": 95081,
+      "cv": "미즈키 나나",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Yggdrasil.jpg"
+    },
+    {
+      "characterId": 411630,
+      "name": "자리체 베놈가든",
+      "gender": "female",
+      "cvId": 112297,
+      "cv": "타도코로 아즈사",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Zariche.jpg"
+    },
+    {
+      "characterId": 411631,
+      "name": "엘하울",
+      "gender": "female",
+      "cvId": 95140,
+      "cv": "유카나",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Elhaur.jpg"
+    },
+    {
+      "characterId": 413819,
+      "name": "마릴린 ",
+      "gender": "female",
+      "cvId": 117003,
+      "cv": "타카하시 미나미",
+      "img": "image/charimg/2026/Q4/Sekai_Saikyou_no_Majo,_Hajimemashita/Marlireen.jpg"
+    }
+  ]
+},
+{
+  "id": 59204,
+  "title": "Magic Knight Rayearth (2026)",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 518,
+      "name": "시도우 히카루",
+      "gender": "female",
+      "cvId": 106622,
+      "cv": "사쿠라 아야네",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Hikaru_Shidou.jpg"
+    },
+    {
+      "characterId": 519,
+      "name": "류자키 우미",
+      "gender": "female",
+      "cvId": 107041,
+      "cv": "오오쿠보 루미",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Umi_Ryuuzaki.jpg"
+    },
+    {
+      "characterId": 520,
+      "name": "호우오우지 후",
+      "gender": "female",
+      "cvId": 119331,
+      "cv": "타카하시 리에",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Fuu_Hououji.jpg"
+    },
+    {
+      "characterId": 521,
+      "name": "클레프",
+      "gender": "male",
+      "cvId": 95672,
+      "cv": "카지 유우키",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Clef.jpg"
+    },
+    {
+      "characterId": 522,
+      "name": "페리오",
+      "gender": "male",
+      "cvId": 106817,
+      "cv": "마츠오카 요시츠구",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Ferio.jpg"
+    },
+    {
+      "characterId": 523,
+      "name": "프레세아",
+      "gender": "female",
+      "cvId": 95052,
+      "cv": "카토 에미리",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Presea.jpg"
+    },
+    {
+      "characterId": 524,
+      "name": "에메로드",
+      "gender": "female",
+      "cvId": 95869,
+      "cv": "하야미 사오리",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Emeraude.jpg"
+    },
+    {
+      "characterId": 525,
+      "name": "자가토",
+      "gender": "male",
+      "cvId": 96154,
+      "cv": "오노 유우키",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Zagato.jpg"
+    },
+    {
+      "characterId": 7574,
+      "name": "모코나",
+      "gender": "unknown",
+      "cvId": 95375,
+      "cv": "키쿠치 미카",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Mokona.jpg"
+    },
+    {
+      "characterId": 9565,
+      "name": "칼디나",
+      "gender": "female",
+      "cvId": 125306,
+      "cv": "우에다 히토미",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Caldina.jpg"
+    },
+    {
+      "characterId": 17566,
+      "name": "아스콧",
+      "gender": "unknown",
+      "cvId": 110919,
+      "cv": "무라세 아유무",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Ascot.jpg"
+    },
+    {
+      "characterId": 18765,
+      "name": "알시오네",
+      "gender": "female",
+      "cvId": 95040,
+      "cv": "노토 마미코",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Alcyone.jpg"
+    },
+    {
+      "characterId": 18766,
+      "name": "라파가",
+      "gender": "male",
+      "cvId": 95025,
+      "cv": "야스모토 히로키",
+      "img": "image/charimg/2026/Q4/Magic_Knight_Rayearth_(2026)/Lafarga.jpg"
+    }
+  ]
+},
+{
+  "id": 53913,
+  "title": "Tensei Shitara Ken Deshita 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 127603,
+      "name": "프란",
+      "gender": "female",
+      "cvId": 113511,
+      "cv": "카쿠마 아이",
+      "img": "image/charimg/2026/Q4/Tensei_Shitara_Ken_Deshita_2nd_Season/Fran.jpg"
+    },
+    {
+      "characterId": 137864,
+      "name": "스승",
+      "gender": "male",
+      "cvId": 95022,
+      "cv": "미키 신이치로",
+      "img": "image/charimg/2026/Q4/Tensei_Shitara_Ken_Deshita_2nd_Season/Shishou.jpg"
+    },
+    {
+      "characterId": 293724,
+      "name": "울시",
+      "gender": "unknown",
+      "cvId": 106158,
+      "cv": "고토 히로키",
+      "img": "image/charimg/2026/Q4/Tensei_Shitara_Ken_Deshita_2nd_Season/Urushi.jpg"
+    },
+    {
+      "characterId": 294830,
+      "name": "장 두비",
+      "gender": "male",
+      "cvId": 119617,
+      "cv": "우치다 유우마",
+      "img": "image/charimg/2026/Q4/Tensei_Shitara_Ken_Deshita_2nd_Season/Jean_du_Vix.jpg"
+    },
+    {
+      "characterId": 406623,
+      "name": "리치",
+      "gender": "unknown",
+      "cvId": 95137,
+      "cv": "하야미 쇼",
+      "img": "image/charimg/2026/Q4/Tensei_Shitara_Ken_Deshita_2nd_Season/Lich.jpg"
+    },
+    {
+      "characterId": 410981,
+      "name": "스테판",
+      "gender": "male",
+      "cvId": 111453,
+      "cv": "이자와 시오리",
+      "img": "image/charimg/2026/Q4/Tensei_Shitara_Ken_Deshita_2nd_Season/Stephan.jpg"
+    }
+  ]
+},
+{
+  "id": 62534,
+  "title": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 324,
+      "name": "에치젠 료마",
+      "gender": "male",
+      "cvId": 95062,
+      "cv": "미나가와 준코",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Ryoma_Echizen.jpg"
+    },
+    {
+      "characterId": 325,
+      "name": "테즈카 쿠니미츠",
+      "gender": "male",
+      "cvId": 95177,
+      "cv": "오키아유 료타로",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Kunimitsu_Tezuka.jpg"
+    },
+    {
+      "characterId": 326,
+      "name": "오오이시 슈이치로",
+      "gender": "male",
+      "cvId": 95829,
+      "cv": "콘도 타카유키",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Shuichiro_Oishi.jpg"
+    },
+    {
+      "characterId": 327,
+      "name": "후지 슈스케",
+      "gender": "male",
+      "cvId": 95688,
+      "cv": "카이다 유키",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Shuusuke_Fuji.jpg"
+    },
+    {
+      "characterId": 3072,
+      "name": "아토베 케이고",
+      "gender": "male",
+      "cvId": 95095,
+      "cv": "스와베 준이치",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Keigo_Atobe.jpg"
+    },
+    {
+      "characterId": 5220,
+      "name": "오시타리 유시",
+      "gender": "male",
+      "cvId": 95174,
+      "cv": "키우치 히데노부",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Yuushi_Oshitari.jpg"
+    },
+    {
+      "characterId": 404531,
+      "name": "로미오 페르난데스",
+      "gender": "male",
+      "cvId": 381969,
+      "cv": "시로타 유",
+      "img": "image/charimg/2026/Q4/Shin_Tennis_no_Ouji-sama_U-17_WORLD_CUP_Kesshou_Member_Ketteisen/Romeo_Fernandez.jpg"
+    }
+  ]
+},
+{
+  "id": 64344,
+  "title": "Juuou Mujin Dandivine",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 400747,
+      "name": "시지마 게키하",
+      "gender": "male",
+      "cvId": 95494,
+      "cv": "테라시마 타쿠마",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Gekiha_Shijima.jpg"
+    },
+    {
+      "characterId": 400748,
+      "name": "쿠즈미 아카네",
+      "gender": "female",
+      "cvId": 112629,
+      "cv": "시라이시 하루카",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Akane_Kuzumi.jpg"
+    },
+    {
+      "characterId": 400749,
+      "name": "시지마 키레이",
+      "gender": "female",
+      "cvId": 129326,
+      "cv": "아이자와 사야",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Kirei_Shijima.jpg"
+    },
+    {
+      "characterId": 407570,
+      "name": "하루",
+      "gender": "female",
+      "cvId": 106184,
+      "cv": "토야마 나오",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Haru.jpg"
+    },
+    {
+      "characterId": 407571,
+      "name": "나츠",
+      "gender": "female",
+      "cvId": 152204,
+      "cv": "야마네 아야",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Natsu.jpg"
+    },
+    {
+      "characterId": 407572,
+      "name": "아키",
+      "gender": "female",
+      "cvId": 106641,
+      "cv": "쿠노 미사키",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Aki.jpg"
+    },
+    {
+      "characterId": 407573,
+      "name": "세라 고",
+      "gender": "male",
+      "cvId": 129351,
+      "cv": "토마리 아스나",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Gou_Sera.jpg"
+    },
+    {
+      "characterId": 407574,
+      "name": "쿠로이와 유사쿠",
+      "gender": "male",
+      "cvId": 95020,
+      "cv": "코니시 카츠유키",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Yuusaku_Kuroiwa.jpg"
+    },
+    {
+      "characterId": 407585,
+      "name": "완구회사 캐스가",
+      "gender": "male",
+      "cvId": 95177,
+      "cv": "오키아유 료타로",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Daigo_Shijima.jpg"
+    },
+    {
+      "characterId": 407586,
+      "name": "시지마 겐쥬로",
+      "gender": "male",
+      "cvId": 100491,
+      "cv": "오노 아츠시",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Genjuurou_Shijima.jpg"
+    },
+    {
+      "characterId": 407587,
+      "name": "시노노메 유가",
+      "gender": "female",
+      "cvId": 119922,
+      "cv": "아오키 루리코",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Yuuga_Shinonome.jpg"
+    },
+    {
+      "characterId": 411754,
+      "name": "우에카라 스루가",
+      "gender": "male",
+      "cvId": 95167,
+      "cv": "카키하라 테츠야",
+      "img": "image/charimg/2026/Q4/Juuou_Mujin_Dandivine/Uekara_Suruga.jpg"
+    }
+  ]
+},
+{
+  "id": 57612,
+  "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 141151,
+      "name": "데지르 아르망",
+      "gender": "male",
+      "cvId": 95494,
+      "cv": "테라시마 타쿠마",
+      "img": "image/charimg/2026/Q4/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season/Desir_Herrman.jpg"
+    },
+    {
+      "characterId": 141152,
+      "name": "로맨티카 에루",
+      "gender": "female",
+      "cvId": 126963,
+      "cv": "스즈시로 사유미",
+      "img": "image/charimg/2026/Q4/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season/Romantica_Eru.jpg"
+    },
+    {
+      "characterId": 141153,
+      "name": "프람 슈나이저",
+      "gender": "male",
+      "cvId": 119740,
+      "cv": "후지와라 나츠미",
+      "img": "image/charimg/2026/Q4/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season/Pram_Schneider.jpg"
+    },
+    {
+      "characterId": 141154,
+      "name": "아제스트 킹스크라운",
+      "gender": "female",
+      "cvId": 106787,
+      "cv": "세토 아사미",
+      "img": "image/charimg/2026/Q4/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season/Azest_Kingscrown.jpg"
+    },
+    {
+      "characterId": 330045,
+      "name": "프리실라 하이실카이트",
+      "gender": "female",
+      "cvId": 95013,
+      "cv": "카와스미 아야코",
+      "img": "image/charimg/2026/Q4/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season/Priscilla_Heisilgard.jpg"
+    }
+  ]
+},
+{
+  "id": 63337,
+  "title": "FX Senshi Kurumi-chan",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 387339,
+      "name": "후쿠가 쿠루미",
+      "gender": "female",
+      "cvId": 119438,
+      "cv": "스즈키 아이나",
+      "img": "image/charimg/2026/Q4/FX_Senshi_Kurumi-chan/Kurumi_Fukuga.jpg"
+    },
+    {
+      "characterId": 405456,
+      "name": "코가네 모치코",
+      "gender": "female",
+      "cvId": 106787,
+      "cv": "세토 아사미",
+      "img": "image/charimg/2026/Q4/FX_Senshi_Kurumi-chan/Mochiko_Kogane.jpg"
+    },
+    {
+      "characterId": 405455,
+      "name": "야마시 메부키",
+      "gender": "female",
+      "cvId": 118799,
+      "cv": "이토 아야사",
+      "img": "image/charimg/2026/Q4/FX_Senshi_Kurumi-chan/Mebuki_Yamashi.jpg"
+    },
+    {
+      "characterId": 405454,
+      "name": "타카네 야스코",
+      "gender": "female",
+      "cvId": 127666,
+      "cv": "오카사키 미호",
+      "img": "image/charimg/2026/Q4/FX_Senshi_Kurumi-chan/Yasuko_Takane.jpg"
+    },
+    {
+      "characterId": 412302,
+      "name": "후쿠가 코즈에",
+      "gender": "female",
+      "cvId": 95040,
+      "cv": "노토 마미코",
+      "img": "image/charimg/2026/Q4/FX_Senshi_Kurumi-chan/Kozue_Fukuga.jpg"
+    },
+    {
+      "characterId": 412303,
+      "name": "후쿠가 이쿠오",
+      "gender": "male",
+      "cvId": 95412,
+      "cv": "이시카와 히데오",
+      "img": "image/charimg/2026/Q4/FX_Senshi_Kurumi-chan/Ikuo_Fukuga.jpg"
+    }
+  ]
+},
+{
+  "id": 64534,
+  "title": "Koori no Jouheki 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 354440,
+      "name": "히카와 코유키",
+      "gender": "female",
+      "cvId": 182100,
+      "cv": "나가세 안나",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Koyuki_Hikawa.jpg"
+    },
+    {
+      "characterId": 354441,
+      "name": "아마미야 미나토",
+      "gender": "male",
+      "cvId": 119672,
+      "cv": "치바 쇼야",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Minato_Amamiya.jpg"
+    },
+    {
+      "characterId": 354442,
+      "name": "아즈미 미키",
+      "gender": "female",
+      "cvId": 164145,
+      "cv": "이즈미 후카",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Miki_Azumi.jpg"
+    },
+    {
+      "characterId": 354443,
+      "name": "히노 요타",
+      "gender": "male",
+      "cvId": 165186,
+      "cv": "이노마타 사토시",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Youta_Hino.jpg"
+    },
+    {
+      "characterId": 390626,
+      "name": "이가라시 츠바사",
+      "gender": "male",
+      "cvId": 133507,
+      "cv": "코바야시 치아키",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Tsubasa_Igarashi.jpg"
+    },
+    {
+      "characterId": 393702,
+      "name": "시모지마 츠키코",
+      "gender": "female",
+      "cvId": 294426,
+      "cv": "신후쿠 사쿠라",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Tsukiko_Shimojima.jpg"
+    },
+    {
+      "characterId": 394745,
+      "name": "쿠리키 모모카",
+      "gender": "female",
+      "cvId": 119722,
+      "cv": "키토 아카리",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Momoka_Kuriki.jpg"
+    },
+    {
+      "characterId": 394746,
+      "name": "아즈미 유키",
+      "gender": "male",
+      "cvId": 316611,
+      "cv": "하타노 카케루",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Yuki_Azumi.jpg"
+    },
+    {
+      "characterId": 394747,
+      "name": "아타가와 아키네",
+      "gender": "female",
+      "cvId": 151445,
+      "cv": "카와이다 나츠미",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Akine_Atagawa.jpg"
+    },
+    {
+      "characterId": 396044,
+      "name": "아타가와 마나츠",
+      "gender": "female",
+      "cvId": 168158,
+      "cv": "오기노 하즈키",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Manatsu_Atagawa.jpg"
+    },
+    {
+      "characterId": 396247,
+      "name": "아마미야 나기사",
+      "gender": "female",
+      "cvId": 107750,
+      "cv": "야마무라 히비쿠",
+      "img": "image/charimg/2026/Q4/Koori_no_Jouheki_2nd_Season/Nagisa_Amamiya.jpg"
+    }
+  ]
+},
+{
+  "id": 62615,
+  "title": "Tetsuryou! meet with Tetsudou Musume",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 376283,
+      "name": "야가미 우시오",
+      "gender": "female",
+      "cvId": 327944,
+      "cv": "후쿠시마 하루나",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Ushio_Yagami.jpg"
+    },
+    {
+      "characterId": 376284,
+      "name": "하루타치 우사",
+      "gender": "female",
+      "cvId": 280420,
+      "cv": "츠키시로 히카",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Usa_Harutachi.jpg"
+    },
+    {
+      "characterId": 376285,
+      "name": "오리하라 코다마",
+      "gender": "female",
+      "cvId": 362719,
+      "cv": "쇼지 마오",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Kodama_Orihara.jpg"
+    },
+    {
+      "characterId": 376286,
+      "name": "사타 미사키",
+      "gender": "female",
+      "cvId": 377812,
+      "cv": "타치바나 메이",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Misaki_Sata.jpg"
+    },
+    {
+      "characterId": 394810,
+      "name": "나카노 야요이",
+      "gender": "female",
+      "cvId": 164145,
+      "cv": "이즈미 후카",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Yayoi_Nagano.jpg"
+    },
+    {
+      "characterId": 394811,
+      "name": "니시우라 아리사",
+      "gender": "female",
+      "cvId": 128650,
+      "cv": "안자이 유카리",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Arisa_Nishiura.jpg"
+    },
+    {
+      "characterId": 404032,
+      "name": "마츠카제 카렌",
+      "gender": "female",
+      "cvId": 124390,
+      "cv": "이치노세 카나",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Karen_Matsukaze.jpg"
+    },
+    {
+      "characterId": 404033,
+      "name": "아사쿠라 치하야",
+      "gender": "female",
+      "cvId": 128152,
+      "cv": "나카시마 유키",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Chihaya_Asakura.jpg"
+    },
+    {
+      "characterId": 404034,
+      "name": "카와고에 이부키",
+      "gender": "female",
+      "cvId": 112209,
+      "cv": "쿠보 유리카",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Ibuki_Kawagoe.jpg"
+    },
+    {
+      "characterId": 404035,
+      "name": "아시오 사키에",
+      "gender": "female",
+      "cvId": 106787,
+      "cv": "세토 아사미",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Sakie_Ashio.jpg"
+    },
+    {
+      "characterId": 404036,
+      "name": "타카시마 아자미",
+      "gender": "female",
+      "cvId": 139844,
+      "cv": "사에키 이오리",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Azami_Takashima.jpg"
+    },
+    {
+      "characterId": 404037,
+      "name": "타치카와 이즈미",
+      "gender": "female",
+      "cvId": 380421,
+      "cv": "세가와 미사",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Izumi_Tachikawa.jpg"
+    },
+    {
+      "characterId": 404038,
+      "name": "카미이 미샤",
+      "gender": "female",
+      "cvId": 206610,
+      "cv": "텐마 유우키",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Misha_Kamii.jpg"
+    },
+    {
+      "characterId": 404039,
+      "name": "코지로 미사키",
+      "gender": "female",
+      "cvId": 117003,
+      "cv": "타카하시 미나미",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Misaki_Koujiro.jpg"
+    },
+    {
+      "characterId": 404040,
+      "name": "이구사 시이나",
+      "gender": "female",
+      "cvId": 260902,
+      "cv": "히시카와 하나",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Shiina_Igusa.jpg"
+    },
+    {
+      "characterId": 404041,
+      "name": "시바구치 코노미",
+      "gender": "female",
+      "cvId": 163903,
+      "cv": "히에다 네네",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Konomi_Shibaguchi.jpg"
+    },
+    {
+      "characterId": 404042,
+      "name": "오쿠와 쥬리",
+      "gender": "female",
+      "cvId": 110903,
+      "cv": "오오하시 아야카",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Juri_Ookuwa.jpg"
+    },
+    {
+      "characterId": 404043,
+      "name": "사쿠라자와 미나노",
+      "gender": "female",
+      "cvId": 126658,
+      "cv": "이와타 하루키",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Minano_Sakurazawa.jpg"
+    },
+    {
+      "characterId": 404044,
+      "name": "쿠리하시 아카나",
+      "gender": "female",
+      "cvId": 385765,
+      "cv": "쿠마사키 마나",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Akana_Kurihashi.jpg"
+    },
+    {
+      "characterId": 404045,
+      "name": "카스카베 시아",
+      "gender": "female",
+      "cvId": 137842,
+      "cv": "토오노 히카루",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Shia_Kasukabe.jpg"
+    },
+    {
+      "characterId": 404046,
+      "name": "와타라세 키누",
+      "gender": "female",
+      "cvId": 106236,
+      "cv": "미카미 시오리",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Kinu_Watarase.jpg"
+    },
+    {
+      "characterId": 404047,
+      "name": "토가와 츠쿠시",
+      "gender": "female",
+      "cvId": 386608,
+      "cv": "하라 스즈카",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Tsukushi_Togawa.jpg"
+    },
+    {
+      "characterId": 404048,
+      "name": "키누가와 미야비",
+      "gender": "female",
+      "cvId": 106641,
+      "cv": "쿠노 미사키",
+      "img": "image/charimg/2026/Q4/Tetsuryou!_meet_with_Tetsudou_Musume/Miyabi_Kinugawa.jpg"
+    }
+  ]
+},
+{
+  "id": 64254,
+  "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 288007,
+      "name": "레이 화이트",
+      "gender": "male",
+      "cvId": 119319,
+      "cv": "에노키 준야",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Ray_White.jpg"
+    },
+    {
+      "characterId": 288008,
+      "name": "아멜리아 로즈",
+      "gender": "female",
+      "cvId": 139844,
+      "cv": "사에키 이오리",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Amelia_Rose.jpg"
+    },
+    {
+      "characterId": 288009,
+      "name": "엘리사 그리피스",
+      "gender": "female",
+      "cvId": 119204,
+      "cv": "쿠보타 미유",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Elisa_Griffith.jpg"
+    },
+    {
+      "characterId": 292025,
+      "name": "레베카 브래들리",
+      "gender": "female",
+      "cvId": 119517,
+      "cv": "와키 아즈미",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Rebecca_Bradley.jpg"
+    },
+    {
+      "characterId": 292027,
+      "name": "아리아느 올그레인",
+      "gender": "female",
+      "cvId": 119155,
+      "cv": "세키네 아키라",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Ariane_Algren.jpg"
+    },
+    {
+      "characterId": 292026,
+      "name": "클라리스 클리브랜드",
+      "gender": "female",
+      "cvId": 119416,
+      "cv": "혼도 카에데",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Claris_Cleveland.jpg"
+    },
+    {
+      "characterId": 292031,
+      "name": "에비 암스트롱",
+      "gender": "male",
+      "cvId": 118908,
+      "cv": "우메하라 유이치로",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Evi_Armstrong.jpg"
+    },
+    {
+      "characterId": 296597,
+      "name": "알버트 아리움",
+      "gender": "male",
+      "cvId": 119871,
+      "cv": "아마사키 코헤이",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Albert_Alium.jpg"
+    },
+    {
+      "characterId": 314459,
+      "name": "스텔라 화이트",
+      "gender": "female",
+      "cvId": 112215,
+      "cv": "타네자키 아츠미",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Stella_White.jpg"
+    },
+    {
+      "characterId": 405310,
+      "name": "올리비아 아놀드",
+      "gender": "female",
+      "cvId": 260902,
+      "cv": "히시카와 하나",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Olivia_Arnold.jpg"
+    },
+    {
+      "characterId": 409080,
+      "name": "리제롯테 에덴",
+      "gender": "female",
+      "cvId": 112629,
+      "cv": "시라이시 하루카",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Lizelotte_Eden.jpg"
+    },
+    {
+      "characterId": 409081,
+      "name": "루카스 폴스트",
+      "gender": "male",
+      "cvId": 95030,
+      "cv": "호시 소이치로",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Lucas_Forst.jpg"
+    },
+    {
+      "characterId": 409082,
+      "name": "비앙카 미라",
+      "gender": "female",
+      "cvId": 123268,
+      "cv": "코가 아오이",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Bianca_Miller.jpg"
+    },
+    {
+      "characterId": 409083,
+      "name": "에마 클라크",
+      "gender": "female",
+      "cvId": 121961,
+      "cv": "코하라 코노미",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Emma_Clarke.jpg"
+    },
+    {
+      "characterId": 409084,
+      "name": "율리우스 오르페",
+      "gender": "male",
+      "cvId": 96762,
+      "cv": "키무라 료헤이",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Julius_Orphe.jpg"
+    },
+    {
+      "characterId": 410027,
+      "name": "마리아 브래들리",
+      "gender": "female",
+      "cvId": 129329,
+      "cv": "아오키 시키",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Maria_Bradley.jpg"
+    },
+    {
+      "characterId": 410028,
+      "name": "엘리엇 아크라이트",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Marius_Basset.jpg"
+    },
+    {
+      "characterId": 412099,
+      "name": "アベル＝アルフェリウス",
+      "gender": "male",
+      "cvId": 95006,
+      "cv": "모리카와 토시유키",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Abel_Alferius.jpg"
+    },
+    {
+      "characterId": 412100,
+      "name": "포르크하르트",
+      "gender": "male",
+      "cvId": 95395,
+      "cv": "이나다 테츠",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Cyril_Alferius.jpg"
+    },
+    {
+      "characterId": 412101,
+      "name": "캐시 알펜리우스",
+      "gender": "female",
+      "cvId": 122697,
+      "cv": "와카이 유우키",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Cathy_Alferius.jpg"
+    },
+    {
+      "characterId": 412102,
+      "name": "ラルド＝アルフェリウス",
+      "gender": "male",
+      "cvId": 120263,
+      "cv": "하마노 다이키",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Lard_Alferius.jpg"
+    },
+    {
+      "characterId": 412103,
+      "name": "미아",
+      "gender": "female",
+      "cvId": 304127,
+      "cv": "이마이즈미 리오나",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Mia.jpg"
+    },
+    {
+      "characterId": 414004,
+      "name": "프리지아 로젠크로이츠",
+      "gender": "male",
+      "cvId": 95086,
+      "cv": "후쿠야마 쥰",
+      "img": "image/charimg/2026/Q4/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II/Freesia_Rosenkreuz.jpg"
+    }
+  ]
+},
+{
+  "id": 65009,
+  "title": "Aoki Denshou: Welsh & Shedar",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 408852,
+      "name": "웰시",
+      "gender": "male",
+      "cvId": 128786,
+      "cv": "야스다 리쿠야",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Welsh.jpg"
+    },
+    {
+      "characterId": 408853,
+      "name": "쉐다르",
+      "gender": "male",
+      "cvId": 95672,
+      "cv": "카지 유우키",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Shedar.jpg"
+    },
+    {
+      "characterId": 409676,
+      "name": "베샤멜",
+      "gender": "female",
+      "cvId": 106617,
+      "cv": "카게야마 리사",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Bechamel.jpg"
+    },
+    {
+      "characterId": 409677,
+      "name": "조리스",
+      "gender": "unknown",
+      "cvId": 112635,
+      "cv": "후루카와 마코토",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Joris.jpg"
+    },
+    {
+      "characterId": 409678,
+      "name": "자벨",
+      "gender": "female",
+      "cvId": 95428,
+      "cv": "카이다 유코",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Zabel.jpg"
+    },
+    {
+      "characterId": 410024,
+      "name": "마마 카로니",
+      "gender": "female",
+      "cvId": 95215,
+      "cv": "하야미즈 리사",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Mama_Caroni.jpg"
+    },
+    {
+      "characterId": 410025,
+      "name": "아자랄",
+      "gender": "male",
+      "cvId": 95137,
+      "cv": "하야미 쇼",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Azalar.jpg"
+    },
+    {
+      "characterId": 410026,
+      "name": "칸 카르카스",
+      "gender": "male",
+      "cvId": 95133,
+      "cv": "타카기 와타루",
+      "img": "image/charimg/2026/Q4/Aoki_Denshou_Welsh_&_Shedar/Khan_Karkass.jpg"
+    }
+  ]
+},
+{
+  "id": 61014,
+  "title": "Toaru Anbu no ITEM",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 30041,
+      "name": "무기노 시즈리",
+      "gender": "female",
+      "cvId": 95070,
+      "cv": "코시미즈 아미",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Shizuri_Mugino.jpg"
+    },
+    {
+      "characterId": 30042,
+      "name": "타키츠보 리코",
+      "gender": "female",
+      "cvId": 114834,
+      "cv": "스자키 아야",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Rikou_Takitsubo.jpg"
+    },
+    {
+      "characterId": 30040,
+      "name": "프렌다 세이베른",
+      "gender": "female",
+      "cvId": 108639,
+      "cv": "우치다 마아야",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Frenda_Seivelun.jpg"
+    },
+    {
+      "characterId": 40140,
+      "name": "키누하타 사이아이",
+      "gender": "female",
+      "cvId": 107652,
+      "cv": "아카사키 치나츠",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Saiai_Kinuhata.jpg"
+    },
+    {
+      "characterId": 324015,
+      "name": "하나노 초우비",
+      "gender": "female",
+      "cvId": 260902,
+      "cv": "히시카와 하나",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Choubi_Hanano.jpg"
+    },
+    {
+      "characterId": 26941,
+      "name": "코노리 미이",
+      "gender": "female",
+      "cvId": 95116,
+      "cv": "우에다 카나",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Mii_Konori.jpg"
+    },
+    {
+      "characterId": 29083,
+      "name": "요미카와 아이호",
+      "gender": "female",
+      "cvId": 95428,
+      "cv": "카이다 유코",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Aiho_Yomikawa.jpg"
+    },
+    {
+      "characterId": 41373,
+      "name": "프레메아 세이베른",
+      "gender": "female",
+      "cvId": 105981,
+      "cv": "오구라 유이",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Fremea_Seivelun.jpg"
+    },
+    {
+      "characterId": 325680,
+      "name": "무지나야마",
+      "gender": "male",
+      "cvId": 255530,
+      "cv": "키쿠치 야스히로",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Mujinayama.jpg"
+    },
+    {
+      "characterId": 13701,
+      "name": "미사카 미코토",
+      "gender": "female",
+      "cvId": 95241,
+      "cv": "사토 리나",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Mikoto_Misaka.jpg"
+    },
+    {
+      "characterId": 40136,
+      "name": "쇼쿠호 미사키",
+      "gender": "female",
+      "cvId": 96722,
+      "cv": "아사쿠라 아즈미",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Misaki_Shokuhou.jpg"
+    },
+    {
+      "characterId": 153162,
+      "name": "코자쿠 미토리",
+      "gender": "female",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Mitori_Kouzaku.jpg"
+    },
+    {
+      "characterId": 413325,
+      "name": "쿄",
+      "gender": "male",
+      "cvId": 149680,
+      "cv": "마츠오카 미사토",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Kyou.jpg"
+    },
+    {
+      "characterId": 413326,
+      "name": "시라토리 오키비",
+      "gender": "female",
+      "cvId": 126863,
+      "cv": "마에다 카오리",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Okibi_Shiratori.jpg"
+    },
+    {
+      "characterId": 413327,
+      "name": "야마가미 에리나",
+      "gender": "female",
+      "cvId": 311814,
+      "cv": "하나미야 니나",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Erina_Yamagami.jpg"
+    },
+    {
+      "characterId": 413328,
+      "name": "쟈노미치 타이유",
+      "gender": "male",
+      "cvId": 102242,
+      "cv": "신가키 타루스케",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Taiyu_Janomichi.jpg"
+    },
+    {
+      "characterId": 29827,
+      "name": "쿠로즈마 와타루",
+      "gender": "male",
+      "cvId": 95020,
+      "cv": "코니시 카츠유키",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Wataru_Kurozuma.jpg"
+    },
+    {
+      "characterId": 324786,
+      "name": "이노우에 라스페치아",
+      "gender": "female",
+      "cvId": 271036,
+      "cv": "이나가키 코노미",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Inoue_Laspezia.jpg"
+    },
+    {
+      "characterId": 324787,
+      "name": "이보타노키코우지 카에데",
+      "gender": "female",
+      "cvId": 152204,
+      "cv": "야마네 아야",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Kaede_Ibotanokikouji.jpg"
+    },
+    {
+      "characterId": 324788,
+      "name": "와니구치 노코바",
+      "gender": "female",
+      "cvId": 106641,
+      "cv": "쿠노 미사키",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Nokoba_Waniguchi.jpg"
+    },
+    {
+      "characterId": 324789,
+      "name": "하나야마 카미츠",
+      "gender": "female",
+      "cvId": 121025,
+      "cv": "히로세 유우키",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Kamitsu_Hanayama.jpg"
+    },
+    {
+      "characterId": 413352,
+      "name": "하나츠유 쿠치쿠사",
+      "gender": "female",
+      "cvId": 151445,
+      "cv": "카와이다 나츠미",
+      "img": "image/charimg/2026/Q4/Toaru_Anbu_no_ITEM/Kuchikusa_Hanatsuyu.jpg"
+    }
+  ]
+},
+{
+  "id": 61987,
+  "title": "Kusuriya no Hitorigoto 3rd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 126824,
+      "name": "마오마오",
+      "gender": "female",
+      "cvId": 101686,
+      "cv": "유우키 아오이",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Maomao.jpg"
+    },
+    {
+      "characterId": 127278,
+      "name": "진시",
+      "gender": "male",
+      "cvId": 128426,
+      "cv": "오오츠카 타케오",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Jinshi.jpg"
+    },
+    {
+      "characterId": 144110,
+      "name": "황제",
+      "gender": "male",
+      "cvId": 105675,
+      "cv": "엔도 다이치",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Koutei.jpg"
+    },
+    {
+      "characterId": 156764,
+      "name": "리리슈",
+      "gender": "female",
+      "cvId": 119822,
+      "cv": "키노 히나",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Riishu.jpg"
+    },
+    {
+      "characterId": 156765,
+      "name": "아둬",
+      "gender": "female",
+      "cvId": 95428,
+      "cv": "카이다 유코",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Aaduo.jpg"
+    },
+    {
+      "characterId": 232926,
+      "name": "칸라칸",
+      "gender": "male",
+      "cvId": 95296,
+      "cv": "키리모토 타쿠야",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Lakan.jpg"
+    },
+    {
+      "characterId": 244317,
+      "name": "가오슌",
+      "gender": "male",
+      "cvId": 95020,
+      "cv": "코니시 카츠유키",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Gaoshun.jpg"
+    },
+    {
+      "characterId": 244319,
+      "name": "메이메이",
+      "gender": "female",
+      "cvId": 107961,
+      "cv": "한 메구미",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Meimei.jpg"
+    },
+    {
+      "characterId": 274187,
+      "name": "할머니",
+      "gender": "female",
+      "cvId": 95294,
+      "cv": "사이토 키미코",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Yarite_Baba.jpg"
+    },
+    {
+      "characterId": 274189,
+      "name": "바이링",
+      "gender": "female",
+      "cvId": 95070,
+      "cv": "코시미즈 아미",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Pairin.jpg"
+    },
+    {
+      "characterId": 274192,
+      "name": "구엔",
+      "gender": "male",
+      "cvId": 104749,
+      "cv": "카누카 미츠아키",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Guen.jpg"
+    },
+    {
+      "characterId": 274193,
+      "name": "죠카",
+      "gender": "female",
+      "cvId": 151342,
+      "cv": "나나미 히로키",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Joka.jpg"
+    },
+    {
+      "characterId": 274195,
+      "name": "리하쿠",
+      "gender": "male",
+      "cvId": 102512,
+      "cv": "아카바네 켄지",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Lihaku.jpg"
+    },
+    {
+      "characterId": 323687,
+      "name": "리쿠손",
+      "gender": "male",
+      "cvId": 96764,
+      "cv": "우치야마 코우키",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Rikuson.jpg"
+    },
+    {
+      "characterId": 327822,
+      "name": "바센",
+      "gender": "male",
+      "cvId": 137436,
+      "cv": "타치바나 타츠마루",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Basen.jpg"
+    },
+    {
+      "characterId": 327823,
+      "name": "카난",
+      "gender": "female",
+      "cvId": 102262,
+      "cv": "쇼지 우메카",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Kanan.jpg"
+    },
+    {
+      "characterId": 363535,
+      "name": "쵸우",
+      "gender": "male",
+      "cvId": 119740,
+      "cv": "후지와라 나츠미",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Kyou-u.jpg"
+    },
+    {
+      "characterId": 364109,
+      "name": "칸라한",
+      "gender": "male",
+      "cvId": 95600,
+      "cv": "토요나가 토시유키",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Lahan.jpg"
+    },
+    {
+      "characterId": 406588,
+      "name": "바이냥냥",
+      "gender": "female",
+      "cvId": 118602,
+      "cv": "우에다 레이나",
+      "img": "image/charimg/2026/Q4/Kusuriya_no_Hitorigoto_3rd_Season/Bai_Niangniang.jpg"
+    }
+  ]
+},
+{
+  "id": 63293,
+  "title": "Hotaru no Yomeiri",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 298761,
+      "name": "키리가야 사토코",
+      "gender": "female",
+      "cvId": 118806,
+      "cv": "Lynn",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Satoko_Kirigaya.jpg"
+    },
+    {
+      "characterId": 298762,
+      "name": "고토 신페이",
+      "gender": "male",
+      "cvId": 96764,
+      "cv": "우치야마 코우키",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Shinpei_Gotou.jpg"
+    },
+    {
+      "characterId": 405457,
+      "name": "미츠에다",
+      "gender": "male",
+      "cvId": 95591,
+      "cv": "츠다 켄지로",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Mitsueda.jpg"
+    },
+    {
+      "characterId": 405458,
+      "name": "오가와 코타로",
+      "gender": "male",
+      "cvId": 122874,
+      "cv": "이토 켄토",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Koutarou_Ogawa.jpg"
+    },
+    {
+      "characterId": 410854,
+      "name": "유카리",
+      "gender": "female",
+      "cvId": 161090,
+      "cv": "아마네 카논",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Yukari.jpg"
+    },
+    {
+      "characterId": 411350,
+      "name": "니토베 에이신",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Eishin_Nitobe.jpg"
+    },
+    {
+      "characterId": 411392,
+      "name": "키리가야 쥬베",
+      "gender": "male",
+      "cvId": 101755,
+      "cv": "야마지 카즈히로",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Juubei_Kirigaya.jpg"
+    },
+    {
+      "characterId": 411393,
+      "name": "키리가야 미와코",
+      "gender": "female",
+      "cvId": 280420,
+      "cv": "츠키시로 히카",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Miwako_Kirigaya.jpg"
+    },
+    {
+      "characterId": 411794,
+      "name": "아오이",
+      "gender": "female",
+      "cvId": 273563,
+      "cv": "아베 나츠코",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Aoi.jpg"
+    },
+    {
+      "characterId": 411931,
+      "name": "사와라비",
+      "gender": "female",
+      "cvId": 151445,
+      "cv": "카와이다 나츠미",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Sawarabi.jpg"
+    },
+    {
+      "characterId": 411933,
+      "name": "하츠네",
+      "gender": "female",
+      "cvId": 391210,
+      "cv": "코이즈미 세나",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Hatsune.jpg"
+    },
+    {
+      "characterId": 411934,
+      "name": "야마모토",
+      "gender": "male",
+      "cvId": 131554,
+      "cv": "호리 소시로",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Yamamoto.jpg"
+    },
+    {
+      "characterId": 411935,
+      "name": "타마키",
+      "gender": "female",
+      "cvId": 106524,
+      "cv": "타무라 세이코",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Tamaki.jpg"
+    },
+    {
+      "characterId": 411937,
+      "name": "키리가야 리에",
+      "gender": "female",
+      "cvId": 96501,
+      "cv": "나나오 하루히",
+      "img": "image/charimg/2026/Q4/Hotaru_no_Yomeiri/Rie_Kirigaya.jpg"
+    }
+  ]
+},
+{
+  "id": 64340,
+  "title": "Tempal: Item no Chikara",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 181138,
+      "name": "신영우",
+      "gender": "male",
+      "cvId": 137436,
+      "cv": "타치바나 타츠마루",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Yeong-U_Sin.jpg"
+    },
+    {
+      "characterId": 182890,
+      "name": "반트너",
+      "gender": "male",
+      "cvId": 175016,
+      "cv": "후쿠니시 마사야",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Vantner.jpg"
+    },
+    {
+      "characterId": 182891,
+      "name": "레가스",
+      "gender": "male",
+      "cvId": 323171,
+      "cv": "본코바라 코우",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Regas.jpg"
+    },
+    {
+      "characterId": 182894,
+      "name": "토반",
+      "gender": "male",
+      "cvId": 126794,
+      "cv": "미즈나카 마사아키",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Toban.jpg"
+    },
+    {
+      "characterId": 182895,
+      "name": "유페미나",
+      "gender": "female",
+      "cvId": 159548,
+      "cv": "후쿠즈미 사야",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Euphemina.jpg"
+    },
+    {
+      "characterId": 182896,
+      "name": "지슈카",
+      "gender": "female",
+      "cvId": 125475,
+      "cv": "스기야마 리호",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Jishuka.jpg"
+    },
+    {
+      "characterId": 182898,
+      "name": "페이커",
+      "gender": "male",
+      "cvId": 123971,
+      "cv": "토키 슌이치",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Faker.jpg"
+    },
+    {
+      "characterId": 182899,
+      "name": "유라",
+      "gender": "female",
+      "cvId": 106787,
+      "cv": "세토 아사미",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Yu-Ra.jpg"
+    },
+    {
+      "characterId": 242331,
+      "name": "아이린",
+      "gender": "female",
+      "cvId": 408985,
+      "cv": "무라타 유키",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Irene.jpg"
+    },
+    {
+      "characterId": 322610,
+      "name": "폰",
+      "gender": "male",
+      "cvId": 119871,
+      "cv": "아마사키 코헤이",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Pon.jpg"
+    },
+    {
+      "characterId": 403291,
+      "name": "후로이",
+      "gender": "male",
+      "cvId": 403290,
+      "cv": "타카야마 슌타로",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Huroi.jpg"
+    },
+    {
+      "characterId": 408984,
+      "name": "이사벨",
+      "gender": "female",
+      "cvId": 327894,
+      "cv": "히라야마 유리카",
+      "img": "image/charimg/2026/Q4/Tempal_Item_no_Chikara/Isabel.jpg"
+    }
+  ]
+},
+{
+  "id": 59088,
+  "title": "Tokyo Revengers: Santen Sensou-hen",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 145342,
+      "name": "하나가키 타케미치",
+      "gender": "male",
+      "cvId": 153049,
+      "cv": "신 유우키",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Takemichi_Hanagaki.jpg"
+    },
+    {
+      "characterId": 138453,
+      "name": "타치바나 히나타",
+      "gender": "female",
+      "cvId": 119517,
+      "cv": "와키 아즈미",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Hinata_Tachibana.jpg"
+    },
+    {
+      "characterId": 145341,
+      "name": "사노 만지로",
+      "gender": "male",
+      "cvId": 116157,
+      "cv": "하야시 유우",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Manjirou_Sano.jpg"
+    },
+    {
+      "characterId": 145344,
+      "name": "마츠노 치후유",
+      "gender": "male",
+      "cvId": 137985,
+      "cv": "카리노 쇼",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Chifuyu_Matsuno.jpg"
+    },
+    {
+      "characterId": 145345,
+      "name": "류구지 켄",
+      "gender": "male",
+      "cvId": 175016,
+      "cv": "후쿠니시 마사야",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Ken_Ryuuguji.jpg"
+    },
+    {
+      "characterId": 167841,
+      "name": "미츠야 타카시",
+      "gender": "male",
+      "cvId": 106817,
+      "cv": "마츠오카 요시츠구",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Takashi_Mitsuya.jpg"
+    },
+    {
+      "characterId": 167842,
+      "name": "시바 핫카이♥",
+      "gender": "male",
+      "cvId": 107018,
+      "cv": "하타나카 타스쿠",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Hakkai_Shiba.jpg"
+    },
+    {
+      "characterId": 167843,
+      "name": "타치바나 나오토",
+      "gender": "male",
+      "cvId": 110743,
+      "cv": "오오사카 료타",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Naoto_Tachibana.jpg"
+    },
+    {
+      "characterId": 168678,
+      "name": "카와타 나호야",
+      "gender": "male",
+      "cvId": 110877,
+      "cv": "카와니시 켄고",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Souya_Kawata.jpg"
+    },
+    {
+      "characterId": 168679,
+      "name": "카와타 나호야",
+      "gender": "male",
+      "cvId": 110877,
+      "cv": "카와니시 켄고",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Nahoya_Kawata.jpg"
+    },
+    {
+      "characterId": 170479,
+      "name": "이누이 세이슈",
+      "gender": "male",
+      "cvId": 119319,
+      "cv": "에노키 준야",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Seishuu_Inui.jpg"
+    },
+    {
+      "characterId": 170480,
+      "name": "코코노이 하지메",
+      "gender": "male",
+      "cvId": 111635,
+      "cv": "하나에 나츠키",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Hajime_Kokonoi.jpg"
+    },
+    {
+      "characterId": 170481,
+      "name": "모치즈키 칸지",
+      "gender": "male",
+      "cvId": 95395,
+      "cv": "이나다 테츠",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Kanji_Mochizuki.jpg"
+    },
+    {
+      "characterId": 171920,
+      "name": "센도 아츠시",
+      "gender": "male",
+      "cvId": 95494,
+      "cv": "테라시마 타쿠마",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Atsushi_Sendou.jpg"
+    },
+    {
+      "characterId": 171922,
+      "name": "야마모토 타쿠야",
+      "gender": "male",
+      "cvId": 120129,
+      "cv": "히로세 유우야",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Takuya_Yamamoto.jpg"
+    },
+    {
+      "characterId": 171926,
+      "name": "스즈키 마코토",
+      "gender": "male",
+      "cvId": 119185,
+      "cv": "타케우치 슌스케",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Makoto_Suzuki.jpg"
+    },
+    {
+      "characterId": 171927,
+      "name": "야마기시 카즈시",
+      "gender": "male",
+      "cvId": 159684,
+      "cv": "하야마 쇼타",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Kazushi_Yamagishi.jpg"
+    },
+    {
+      "characterId": 203561,
+      "name": "무토 야스히로",
+      "gender": "male",
+      "cvId": 95212,
+      "cv": "오노 다이스케",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Yasuhiro_Mutou.jpg"
+    },
+    {
+      "characterId": 203562,
+      "name": "하이타니 란",
+      "gender": "male",
+      "cvId": 95087,
+      "cv": "나미카와 다이스케",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Ran_Haitani.jpg"
+    },
+    {
+      "characterId": 203563,
+      "name": "하이타니 린도",
+      "gender": "male",
+      "cvId": 95356,
+      "cv": "시모노 히로",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Rindou_Haitani.jpg"
+    },
+    {
+      "characterId": 203564,
+      "name": "카쿠쵸",
+      "gender": "male",
+      "cvId": 118249,
+      "cv": "야마시타 세이이치로",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Kakucho.jpg"
+    },
+    {
+      "characterId": 212447,
+      "name": "하야시 료헤이",
+      "gender": "male",
+      "cvId": 163689,
+      "cv": "노즈야마 유키히로",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Ryouhei_Hayashi.jpg"
+    },
+    {
+      "characterId": 215868,
+      "name": "한마 슈지",
+      "gender": "male",
+      "cvId": 102695,
+      "cv": "에구치 타쿠야",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Shuuji_Hanma.jpg"
+    },
+    {
+      "characterId": 221297,
+      "name": "사노 신이치로",
+      "gender": "male",
+      "cvId": 95042,
+      "cv": "마츠카제 마사야",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Shinichirou_Sano.jpg"
+    },
+    {
+      "characterId": 227242,
+      "name": "산즈 하루치요",
+      "gender": "male",
+      "cvId": 95270,
+      "cv": "오카모토 노부히코",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Haruchiyo_Sanzu.jpg"
+    },
+    {
+      "characterId": 233807,
+      "name": "마다라메 시온",
+      "gender": "male",
+      "cvId": 96764,
+      "cv": "우치야마 코우키",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Shion_Madarame.jpg"
+    },
+    {
+      "characterId": 235435,
+      "name": "카와라기 센쥬",
+      "gender": "female",
+      "cvId": 95655,
+      "cv": "이세 마리야",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Senju_Kawaragi.jpg"
+    },
+    {
+      "characterId": 240842,
+      "name": "아카시 타케오미",
+      "gender": "male",
+      "cvId": 159683,
+      "cv": "시모즈루 나오유키",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Takeomi_Akashi.jpg"
+    },
+    {
+      "characterId": 242478,
+      "name": "이마우시 와카사",
+      "gender": "male",
+      "cvId": 95792,
+      "cv": "타치바나 신노스케",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Wakasa_Imaushi.jpg"
+    },
+    {
+      "characterId": 255624,
+      "name": "테라노 사우스",
+      "gender": "male",
+      "cvId": 95025,
+      "cv": "야스모토 히로키",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Minami_Terano.jpg"
+    },
+    {
+      "characterId": 289367,
+      "name": "아라시 케이조",
+      "gender": "male",
+      "cvId": 96052,
+      "cv": "호시노 타카노리",
+      "img": "image/charimg/2026/Q4/Tokyo_Revengers_Santen_Sensou-hen/Keizou_Arashi.jpg"
+    }
+  ]
+},
+{
+  "id": 63157,
+  "title": "Keroro Gunsou☆",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 1245,
+      "name": "케로로",
+      "gender": "male",
+      "cvId": 129325,
+      "cv": "코이치 마코토",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Keroro.jpg"
+    },
+    {
+      "characterId": 1247,
+      "name": "타마마",
+      "gender": "male",
+      "cvId": 121489,
+      "cv": "나가에 리카",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Tamama.jpg"
+    },
+    {
+      "characterId": 1246,
+      "name": "기로로",
+      "gender": "male",
+      "cvId": 107017,
+      "cv": "마스다 토시키",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Giroro.jpg"
+    },
+    {
+      "characterId": 1248,
+      "name": "쿠루루",
+      "gender": "male",
+      "cvId": 154693,
+      "cv": "에치고야 코스케",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Kururu.jpg"
+    },
+    {
+      "characterId": 1249,
+      "name": "도로로",
+      "gender": "male",
+      "cvId": 165186,
+      "cv": "이노마타 사토시",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Dororo.jpg"
+    },
+    {
+      "characterId": 5651,
+      "name": "강우주",
+      "gender": "male",
+      "cvId": 216701,
+      "cv": "사카키하라 유우키",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Fuyuki_Hinata.jpg"
+    },
+    {
+      "characterId": 5652,
+      "name": "강한별",
+      "gender": "female",
+      "cvId": 206623,
+      "cv": "후지데라 미노리",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Natsumi_Hinata.jpg"
+    },
+    {
+      "characterId": 5653,
+      "name": "유나라",
+      "gender": "female",
+      "cvId": 106404,
+      "cv": "모로호시 스미레",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Momoka_Nishizawa.jpg"
+    },
+    {
+      "characterId": 5668,
+      "name": "사빈",
+      "gender": "male",
+      "cvId": 136188,
+      "cv": "이시바시 히이로",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Mutsumi_Houjou.jpg"
+    },
+    {
+      "characterId": 5404,
+      "name": "권설화",
+      "gender": "female",
+      "cvId": 259672,
+      "cv": "코코",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Koyuki_Azumaya.jpg"
+    },
+    {
+      "characterId": 5673,
+      "name": "アンゴル・モア",
+      "gender": "female",
+      "cvId": 124390,
+      "cv": "Kana Ichinose",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Angol_Mois.jpg"
+    },
+    {
+      "characterId": 5662,
+      "name": "홍미나",
+      "gender": "female",
+      "cvId": 95061,
+      "cv": "사이토 치와",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Aki_Hinata.jpg"
+    },
+    {
+      "characterId": 5667,
+      "name": "폴 스미스",
+      "gender": "male",
+      "cvId": 105022,
+      "cv": "시모야마 요시미츠",
+      "img": "image/charimg/2026/Q4/Keroro_Gunsou☆/Paul_Moriyama.jpg"
+    }
+  ]
+},
+{
+  "id": 61999,
+  "title": "Shuiro no Kamen",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 403306,
+      "name": "페르 다레스트",
+      "gender": "male",
+      "cvId": 335875,
+      "cv": "키무라 타이히",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Peru_D'Arrest.jpg"
+    },
+    {
+      "characterId": 403307,
+      "name": "소나르에 메이우드",
+      "gender": "female",
+      "cvId": 298382,
+      "cv": "야마모토 유우키",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Sonarue_Maywood.jpg"
+    },
+    {
+      "characterId": 403313,
+      "name": "모크 샤리프",
+      "gender": "male",
+      "cvId": 220465,
+      "cv": "우라 카즈키",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Mok_Sharib.jpg"
+    },
+    {
+      "characterId": 403308,
+      "name": "고온",
+      "gender": "male",
+      "cvId": 96052,
+      "cv": "시노 타카노리",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Gouon.jpg"
+    },
+    {
+      "characterId": 403311,
+      "name": "토토쿠",
+      "gender": "male",
+      "cvId": 126934,
+      "cv": "코마다 와타루",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Totoque.jpg"
+    },
+    {
+      "characterId": 409013,
+      "name": "히엔 ",
+      "gender": "male",
+      "cvId": 95074,
+      "cv": "노지마 켄지",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Hien.jpg"
+    },
+    {
+      "characterId": 403310,
+      "name": "가스톤 루",
+      "gender": "male",
+      "cvId": 95021,
+      "cv": "이노우에 카즈히코",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Gaston_Roux.jpg"
+    },
+    {
+      "characterId": 403309,
+      "name": "젠트",
+      "gender": "male",
+      "cvId": 119319,
+      "cv": "에노키 준야",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Zent.jpg"
+    },
+    {
+      "characterId": 409016,
+      "name": "라스갈",
+      "gender": "female",
+      "cvId": 123268,
+      "cv": "코가 아오이",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Lasgarl.jpg"
+    },
+    {
+      "characterId": 409017,
+      "name": "클라운",
+      "gender": "male",
+      "cvId": 153049,
+      "cv": "신 유우키",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Clown.jpg"
+    },
+    {
+      "characterId": 409014,
+      "name": "린네",
+      "gender": "male",
+      "cvId": 137399,
+      "cv": "와카야마 아키히사",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Rinne.jpg"
+    },
+    {
+      "characterId": 409018,
+      "name": "마스터",
+      "gender": "female",
+      "cvId": 95028,
+      "cv": "호리에 유이",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Master.jpg"
+    },
+    {
+      "characterId": 403312,
+      "name": "무신의 가면",
+      "gender": "unknown",
+      "cvId": 95146,
+      "cv": "오오츠카 아키오",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Bushin_no_Kamen.jpg"
+    },
+    {
+      "characterId": 409015,
+      "name": "사령의 가면",
+      "gender": "unknown",
+      "cvId": 95054,
+      "cv": "엔도 아야",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Shiryou_no_Kamen.jpg"
+    },
+    {
+      "characterId": 414078,
+      "name": "스즈메",
+      "gender": "male",
+      "cvId": 116157,
+      "cv": "하야시 유우",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Suzume.jpg"
+    },
+    {
+      "characterId": 414079,
+      "name": "카쿠",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Kaku.jpg"
+    },
+    {
+      "characterId": 414080,
+      "name": "비란",
+      "gender": "male",
+      "cvId": 95020,
+      "cv": "코니시 카츠유키",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Vilan.jpg"
+    },
+    {
+      "characterId": 414081,
+      "name": "리베랄",
+      "gender": "female",
+      "cvId": 95140,
+      "cv": "유카나",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Liberal.jpg"
+    },
+    {
+      "characterId": 414082,
+      "name": "제그마",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q4/Shuiro_no_Kamen/Zegma.jpg"
+    }
+  ]
+},
+{
+  "id": 64326,
+  "title": "Marronnier Oukoku no Shichinin no Kishi",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 398478,
+      "name": "하쿠아이",
+      "gender": "male",
+      "cvId": 406136,
+      "cv": "타니카와 마코토",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Hakuai.jpg"
+    },
+    {
+      "characterId": 398479,
+      "name": "아츠가리야",
+      "gender": "male",
+      "cvId": 119200,
+      "cv": "이시야 하루키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Atsugariya.jpg"
+    },
+    {
+      "characterId": 398481,
+      "name": "사무가리야",
+      "gender": "male",
+      "cvId": 165186,
+      "cv": "이노마타 사토시",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Samugariya.jpg"
+    },
+    {
+      "characterId": 398482,
+      "name": "하라페코",
+      "gender": "male",
+      "cvId": 180532,
+      "cv": "카와시마 레이지",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Harapeko.jpg"
+    },
+    {
+      "characterId": 398483,
+      "name": "케모노츠카이",
+      "gender": "male",
+      "cvId": 406135,
+      "cv": "미즈노 키요토",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Kemonotsukai.jpg"
+    },
+    {
+      "characterId": 398484,
+      "name": "츠루기지만",
+      "gender": "male",
+      "cvId": 107705,
+      "cv": "무라타 타이시",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Tsurugijiman.jpg"
+    },
+    {
+      "characterId": 398487,
+      "name": "네무쿠나이",
+      "gender": "male",
+      "cvId": 110477,
+      "cv": "타카나시 켄고",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Nemukunai.jpg"
+    },
+    {
+      "characterId": 398480,
+      "name": "엘레오노라",
+      "gender": "female",
+      "cvId": 311996,
+      "cv": "사쿠라이 미유키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Eleonora.jpg"
+    },
+    {
+      "characterId": 398485,
+      "name": "빌리발라",
+      "gender": "female",
+      "cvId": 95094,
+      "cv": "와타나베 아케노",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Baribara.jpg"
+    },
+    {
+      "characterId": 398486,
+      "name": "브륀힐데 공주",
+      "gender": "female",
+      "cvId": 119740,
+      "cv": "후지와라 나츠미",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Brunhild.jpg"
+    },
+    {
+      "characterId": 409076,
+      "name": "휴고",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Hugo.jpg"
+    },
+    {
+      "characterId": 409077,
+      "name": "페레그리너스",
+      "gender": "male",
+      "cvId": 95087,
+      "cv": "나미카와 다이스케",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Peregrinus.jpg"
+    },
+    {
+      "characterId": 409078,
+      "name": "엘리엇",
+      "gender": "male",
+      "cvId": 95160,
+      "cv": "코야스 타케히토",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Elliot.jpg"
+    },
+    {
+      "characterId": 410204,
+      "name": "안나마리",
+      "gender": "female",
+      "cvId": 127542,
+      "cv": "카와세 마키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Anna-Marie.jpg"
+    },
+    {
+      "characterId": 410205,
+      "name": "국왕 라이오넬",
+      "gender": "male",
+      "cvId": 101214,
+      "cv": "츠치다 히로시",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Lionel.jpg"
+    },
+    {
+      "characterId": 410206,
+      "name": "라비니아",
+      "gender": "female",
+      "cvId": 151148,
+      "cv": "야오야 쿄",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Lavinia.jpg"
+    },
+    {
+      "characterId": 410543,
+      "name": "저스티스",
+      "gender": "male",
+      "cvId": 111635,
+      "cv": "하나에 나츠키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Justice.jpg"
+    },
+    {
+      "characterId": 410544,
+      "name": "콜레트",
+      "gender": "female",
+      "cvId": 126579,
+      "cv": "시마부쿠로 미유리",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Colette.jpg"
+    },
+    {
+      "characterId": 410545,
+      "name": "조이",
+      "gender": "female",
+      "cvId": 95197,
+      "cv": "사이가 미츠키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Zoe.jpg"
+    },
+    {
+      "characterId": 410855,
+      "name": "요안네스",
+      "gender": "male",
+      "cvId": 121940,
+      "cv": "이시게 쇼야",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Johann.jpg"
+    },
+    {
+      "characterId": 411346,
+      "name": "휘로킨",
+      "gender": "female",
+      "cvId": 95256,
+      "cv": "신도 나오미",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Hyrokkin.jpg"
+    },
+    {
+      "characterId": 411347,
+      "name": "로로",
+      "gender": "male",
+      "cvId": 100491,
+      "cv": "오노 아츠시",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Rollo.jpg"
+    },
+    {
+      "characterId": 411348,
+      "name": "비르기타",
+      "gender": "female",
+      "cvId": 105765,
+      "cv": "카야노 아이",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Birgitta.jpg"
+    },
+    {
+      "characterId": 411349,
+      "name": "카스테헤르미",
+      "gender": "female",
+      "cvId": 162029,
+      "cv": "후나토 유리에",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Kastehelmi.jpg"
+    },
+    {
+      "characterId": 411778,
+      "name": "미카",
+      "gender": "male",
+      "cvId": 95804,
+      "cv": "하나와 에이지",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Mika.jpg"
+    },
+    {
+      "characterId": 412017,
+      "name": "시녀장",
+      "gender": "female",
+      "cvId": 299363,
+      "cv": "아이카와 하루카",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Jijo_Atama.jpg"
+    },
+    {
+      "characterId": 412192,
+      "name": "사투르노",
+      "gender": "male",
+      "cvId": 107615,
+      "cv": "타케우치 료타",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Saturno.jpg"
+    },
+    {
+      "characterId": 412612,
+      "name": "안니",
+      "gender": "female",
+      "cvId": 106641,
+      "cv": "쿠노 미사키",
+      "img": "image/charimg/2026/Q4/Marronnier_Oukoku_no_Shichinin_no_Kishi/Anni.jpg"
+    }
+  ]
+},
+{
+  "id": 61153,
+  "title": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 301758,
+      "name": "피아 루드",
+      "gender": "female",
+      "cvId": 148220,
+      "cv": "와카야마 시온",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Fia_Ruud.jpg"
+    },
+    {
+      "characterId": 301759,
+      "name": "자빌리아",
+      "gender": "male",
+      "cvId": 138019,
+      "cv": "토쿠도메 신노스케",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Zavilia.jpg"
+    },
+    {
+      "characterId": 356978,
+      "name": "사비스 나브",
+      "gender": "male",
+      "cvId": 118908,
+      "cv": "우메하라 유이치로",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Saviz_Náv.jpg"
+    },
+    {
+      "characterId": 356979,
+      "name": "시릴 서덜랜드",
+      "gender": "male",
+      "cvId": 105989,
+      "cv": "시마자키 노부나가",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Cyril_Sutherland.jpg"
+    },
+    {
+      "characterId": 375098,
+      "name": "데즈먼드 로난",
+      "gender": "male",
+      "cvId": 107018,
+      "cv": "하타나카 타스쿠",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Desmond_Ronan.jpg"
+    },
+    {
+      "characterId": 375099,
+      "name": "이노크",
+      "gender": "male",
+      "cvId": 123971,
+      "cv": "토키 슌이치",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Enoch.jpg"
+    },
+    {
+      "characterId": 375100,
+      "name": "퀜틴 아가타",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Quentin_Agutter.jpg"
+    },
+    {
+      "characterId": 375101,
+      "name": "클라리사 아바네시",
+      "gender": "female",
+      "cvId": 95027,
+      "cv": "타무라 유카리",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Clarissa_Abernathy.jpg"
+    },
+    {
+      "characterId": 375102,
+      "name": "자카리 타운젠트",
+      "gender": "male",
+      "cvId": 120263,
+      "cv": "하마노 다이키",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Zachary_Townsend.jpg"
+    },
+    {
+      "characterId": 394960,
+      "name": "파비안 와이너",
+      "gender": "male",
+      "cvId": 116971,
+      "cv": "야마시타 다이키",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Fabian_Weiner.jpg"
+    },
+    {
+      "characterId": 394961,
+      "name": "샬롯",
+      "gender": "female",
+      "cvId": 126579,
+      "cv": "시마부쿠로 미유리",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Charlotte.jpg"
+    },
+    {
+      "characterId": 409075,
+      "name": "카티스 바니스타",
+      "gender": "male",
+      "cvId": 284463,
+      "cv": "토야 키쿠노스케",
+      "img": "image/charimg/2026/Q4/Tensei_shita_Dai_Seijo_wa,_Seijo_de_Aru_Koto_wo_Hita_Kakusu/Curtis_Bannister.jpg"
+    }
+  ]
+},
+{
+  "id": 63140,
+  "title": "Yasei no Last Boss ga Arawareta! 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 161623,
+      "name": "루파스 마팔",
+      "gender": "female",
+      "cvId": 95070,
+      "cv": "코시미즈 아미",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Lufas_Maphaahl.jpg"
+    },
+    {
+      "characterId": 289017,
+      "name": "디나",
+      "gender": "female",
+      "cvId": 311366,
+      "cv": "우스이 유리",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Dina.jpg"
+    },
+    {
+      "characterId": 289014,
+      "name": "아리에스",
+      "gender": "male",
+      "cvId": 153582,
+      "cv": "슈토 유키나",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Aries.jpg"
+    },
+    {
+      "characterId": 289015,
+      "name": "아이고케로스",
+      "gender": "male",
+      "cvId": 95338,
+      "cv": "우치다 나오야",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Aigokeros.jpg"
+    },
+    {
+      "characterId": 289018,
+      "name": "스콜피우스",
+      "gender": "female",
+      "cvId": 95584,
+      "cv": "타카하시 치아키",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Scorpius.jpg"
+    },
+    {
+      "characterId": 289019,
+      "name": "카스토르",
+      "gender": "male",
+      "cvId": 95079,
+      "cv": "사쿠라이 타카히로",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Castor.jpg"
+    },
+    {
+      "characterId": 289020,
+      "name": "리브라",
+      "gender": "female",
+      "cvId": 118400,
+      "cv": "토죠 히사코",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Libra.jpg"
+    },
+    {
+      "characterId": 289021,
+      "name": "레온",
+      "gender": "male",
+      "cvId": 95146,
+      "cv": "오오츠카 아키오",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Leon.jpg"
+    },
+    {
+      "characterId": 289022,
+      "name": "비르고",
+      "gender": "female",
+      "cvId": 358248,
+      "cv": "오오모리 코코로",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Virgo.jpg"
+    },
+    {
+      "characterId": 289027,
+      "name": "미나미주지 세이",
+      "gender": "male",
+      "cvId": 119869,
+      "cv": "호리에 슌",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Sei_Minamijuuji.jpg"
+    },
+    {
+      "characterId": 289028,
+      "name": "베네트내시",
+      "gender": "female",
+      "cvId": 95723,
+      "cv": "아케사카 사토미",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Benetnash.jpg"
+    },
+    {
+      "characterId": 289029,
+      "name": "칼키노스",
+      "gender": "male",
+      "cvId": 123450,
+      "cv": "스즈키 료타",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Karkinos.jpg"
+    },
+    {
+      "characterId": 289031,
+      "name": "사지타리우스",
+      "gender": "male",
+      "cvId": 102699,
+      "cv": "미야우치 아츠시",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Sagittarius.jpg"
+    },
+    {
+      "characterId": 289032,
+      "name": "오름",
+      "gender": "male",
+      "cvId": 95137,
+      "cv": "하야미 쇼",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Majin_Ou_Orm.jpg"
+    },
+    {
+      "characterId": 358430,
+      "name": "팔테노스",
+      "gender": "female",
+      "cvId": 95029,
+      "cv": "카나이 미카",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Parthenos.jpg"
+    },
+    {
+      "characterId": 374199,
+      "name": "알리오트",
+      "gender": "male",
+      "cvId": 119185,
+      "cv": "타케우치 슌스케",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Alioth.jpg"
+    },
+    {
+      "characterId": 374200,
+      "name": "메그레즈",
+      "gender": "male",
+      "cvId": 96489,
+      "cv": "마에노 토모아키",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Megrez.jpg"
+    },
+    {
+      "characterId": 374201,
+      "name": "메라크",
+      "gender": "male",
+      "cvId": 95183,
+      "cv": "히라카와 다이스케",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Merak.jpg"
+    },
+    {
+      "characterId": 374855,
+      "name": "유피테르",
+      "gender": "male",
+      "cvId": 106817,
+      "cv": "마츠오카 요시츠구",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Jupiter.jpg"
+    },
+    {
+      "characterId": 374856,
+      "name": "마르스",
+      "gender": "male",
+      "cvId": 95088,
+      "cv": "이리노 미유",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Mars.jpg"
+    },
+    {
+      "characterId": 405595,
+      "name": "미자르",
+      "gender": "male",
+      "cvId": 95800,
+      "cv": "츠지 신파치",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Mizal.jpg"
+    },
+    {
+      "characterId": 405596,
+      "name": "테라",
+      "gender": "male",
+      "cvId": 118908,
+      "cv": "우메하라 유이치로",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Terra.jpg"
+    },
+    {
+      "characterId": 405597,
+      "name": "양산형 리브라",
+      "gender": "female",
+      "cvId": 298582,
+      "cv": "세토 모모코",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Ryousan-gata_Libra.jpg"
+    },
+    {
+      "characterId": 405598,
+      "name": "루나",
+      "gender": "female",
+      "cvId": 118510,
+      "cv": "M·A·O",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Luna.jpg"
+    },
+    {
+      "characterId": 408823,
+      "name": "메르쿠리우스",
+      "gender": "male",
+      "cvId": 95431,
+      "cv": "사카구치 슈헤이",
+      "img": "image/charimg/2026/Q4/Yasei_no_Last_Boss_ga_Arawareta!_2nd_Season/Melcrius.jpg"
+    }
+  ]
+},
+{
+  "id": 61967,
+  "title": "Black Clover 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 123283,
+      "name": "노엘 실버",
+      "gender": "female",
+      "cvId": 118739,
+      "cv": "유우키 카나",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Noelle_Silva.jpg"
+    },
+    {
+      "characterId": 123284,
+      "name": "유노",
+      "gender": "male",
+      "cvId": 105989,
+      "cv": "시마자키 노부나가",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Yuno.jpg"
+    },
+    {
+      "characterId": 123285,
+      "name": "아스타",
+      "gender": "male",
+      "cvId": 123286,
+      "cv": "카지와라 가쿠토",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Asta.jpg"
+    },
+    {
+      "characterId": 192196,
+      "name": "리베",
+      "gender": "male",
+      "cvId": 95270,
+      "cv": "오카모토 노부히코",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Liebe.jpg"
+    },
+    {
+      "characterId": 187268,
+      "name": "나하트 파우스트",
+      "gender": "male",
+      "cvId": 95356,
+      "cv": "시모노 히로",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Nacht_Faust.jpg"
+    },
+    {
+      "characterId": 124440,
+      "name": "야미 스케히로",
+      "gender": "male",
+      "cvId": 95095,
+      "cv": "스와베 준이치",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Yami_Sukehiro.jpg"
+    },
+    {
+      "characterId": 163782,
+      "name": "단테 조그라티스",
+      "gender": "male",
+      "cvId": 95113,
+      "cv": "코야마 리키야",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Dante_Zogratis.jpg"
+    },
+    {
+      "characterId": 167952,
+      "name": "제논 조그라티스",
+      "gender": "male",
+      "cvId": 95735,
+      "cv": "스즈키 타츠히사",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Zenon_Zogratis.jpg"
+    },
+    {
+      "characterId": 124434,
+      "name": "샬롯 로즈레이",
+      "gender": "female",
+      "cvId": 95034,
+      "cv": "코바야시 유우",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Charlotte_Roselei.jpg"
+    },
+    {
+      "characterId": 124435,
+      "name": "율리우스 노바 크로노",
+      "gender": "male",
+      "cvId": 95006,
+      "cv": "모리카와 토시유키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Julius_Novachrono.jpg"
+    },
+    {
+      "characterId": 124442,
+      "name": "노젤 실버",
+      "gender": "male",
+      "cvId": 95097,
+      "cv": "토리우미 코스케",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Nozel_Silva.jpg"
+    },
+    {
+      "characterId": 124456,
+      "name": "잭 더 리퍼",
+      "gender": "male",
+      "cvId": 95087,
+      "cv": "나미카와 다이스케",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Jack_the_Ripper.jpg"
+    },
+    {
+      "characterId": 124457,
+      "name": "릴 부아모르티에",
+      "gender": "male",
+      "cvId": 111635,
+      "cv": "하나에 나츠키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Rill_Boismortier.jpg"
+    },
+    {
+      "characterId": 124460,
+      "name": "셋케 브론자차",
+      "gender": "male",
+      "cvId": 110743,
+      "cv": "오오사카 료타",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Sekke_Bronzazza.jpg"
+    },
+    {
+      "characterId": 124520,
+      "name": "로타스",
+      "gender": "male",
+      "cvId": 95262,
+      "cv": "호리우치 켄유",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Lotus_Whomalt.jpg"
+    },
+    {
+      "characterId": 124521,
+      "name": "푸에고레온 버밀리온",
+      "gender": "male",
+      "cvId": 95020,
+      "cv": "코니시 카츠유키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Fuegoleon_Vermillion.jpg"
+    },
+    {
+      "characterId": 124522,
+      "name": "메레오레오나 버밀리온",
+      "gender": "female",
+      "cvId": 95062,
+      "cv": "미나가와 준코",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Mereoleona_Vermillion.jpg"
+    },
+    {
+      "characterId": 124975,
+      "name": "랭그리스 보드",
+      "gender": "male",
+      "cvId": 115156,
+      "cv": "이시카와 카이토",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Langris_Vaude.jpg"
+    },
+    {
+      "characterId": 124433,
+      "name": "핀랄 룰러케이스",
+      "gender": "male",
+      "cvId": 95086,
+      "cv": "후쿠야마 쥰",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Finral_Roulacase.jpg"
+    },
+    {
+      "characterId": 124437,
+      "name": "클라우스 류넷",
+      "gender": "male",
+      "cvId": 95494,
+      "cv": "테라시마 타쿠마",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Klaus_Lunettes.jpg"
+    },
+    {
+      "characterId": 124438,
+      "name": "미모사 버밀리온",
+      "gender": "female",
+      "cvId": 105707,
+      "cv": "니시 아스카",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Mimosa_Vermillion.jpg"
+    },
+    {
+      "characterId": 124439,
+      "name": "매그너 스윙",
+      "gender": "male",
+      "cvId": 108055,
+      "cv": "무로 겐키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Magna_Swing.jpg"
+    },
+    {
+      "characterId": 124447,
+      "name": "차미 퍼핏슨",
+      "gender": "female",
+      "cvId": 107711,
+      "cv": "야스노 키요노",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Charmy_Pappitson.jpg"
+    },
+    {
+      "characterId": 124449,
+      "name": "럭 볼티어",
+      "gender": "male",
+      "cvId": 110919,
+      "cv": "무라세 아유무",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Luck_Voltia.jpg"
+    },
+    {
+      "characterId": 124458,
+      "name": "도로시 앤즈워스",
+      "gender": "female",
+      "cvId": 95655,
+      "cv": "이세 마리야",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Dorothy_Unsworth.jpg"
+    },
+    {
+      "characterId": 124459,
+      "name": "졸라 이데알레",
+      "gender": "male",
+      "cvId": 95112,
+      "cv": "미도리카와 히카루",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Zora_Ideale.jpg"
+    },
+    {
+      "characterId": 124471,
+      "name": "레베카 스칼렛",
+      "gender": "female",
+      "cvId": 112247,
+      "cv": "야마구치 리카코",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Rebecca_Scarlet.jpg"
+    },
+    {
+      "characterId": 124480,
+      "name": "발토스",
+      "gender": "male",
+      "cvId": 120263,
+      "cv": "하마노 다이키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Valtos.jpg"
+    },
+    {
+      "characterId": 124519,
+      "name": "샐리",
+      "gender": "female",
+      "cvId": 106492,
+      "cv": "츠다 미나미",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Sally.jpg"
+    },
+    {
+      "characterId": 124524,
+      "name": "키르슈 버밀리온",
+      "gender": "male",
+      "cvId": 95087,
+      "cv": "나미카와 다이스케",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Kirsch_Vermillion.jpg"
+    },
+    {
+      "characterId": 124528,
+      "name": "아우구스투스 키라 클로버 13세",
+      "gender": "male",
+      "cvId": 125492,
+      "cv": "미야모토 쥰",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Augustus_Kira_Clover_XIII.jpg"
+    },
+    {
+      "characterId": 124973,
+      "name": "네뷸라 실버",
+      "gender": "female",
+      "cvId": 124796,
+      "cv": "아이자와 유리카",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Nebra_Silva.jpg"
+    },
+    {
+      "characterId": 124974,
+      "name": "솔리드 실버",
+      "gender": "male",
+      "cvId": 107835,
+      "cv": "야마모토 쇼마",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Solid_Silva.jpg"
+    },
+    {
+      "characterId": 124985,
+      "name": "솔 마론",
+      "gender": "female",
+      "cvId": 125049,
+      "cv": "카키아게 하루나",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Sol_Marron.jpg"
+    },
+    {
+      "characterId": 125025,
+      "name": "실프",
+      "gender": "female",
+      "cvId": 103921,
+      "cv": "우치다 아야",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Sylph.jpg"
+    },
+    {
+      "characterId": 125028,
+      "name": "렛카",
+      "gender": "male",
+      "cvId": 106617,
+      "cv": "카게야마 리사",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Recca.jpg"
+    },
+    {
+      "characterId": 126948,
+      "name": "네로",
+      "gender": "female",
+      "cvId": 106622,
+      "cv": "사쿠라 아야네",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Kuro_Nero.jpg"
+    },
+    {
+      "characterId": 137881,
+      "name": "레오폴드 버밀리온",
+      "gender": "male",
+      "cvId": 95857,
+      "cv": "KENN",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Leopold_Vermillion.jpg"
+    },
+    {
+      "characterId": 168300,
+      "name": "바니카 조그라티스",
+      "gender": "female",
+      "cvId": 105981,
+      "cv": "오구라 유이",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Vanica_Zogratis.jpg"
+    },
+    {
+      "characterId": 174448,
+      "name": "담나티오 키라",
+      "gender": "male",
+      "cvId": 101214,
+      "cv": "츠치다 히로시",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Damnatio_Kira.jpg"
+    },
+    {
+      "characterId": 174450,
+      "name": "레티아 베크레르",
+      "gender": "female",
+      "cvId": 121490,
+      "cv": "아야세 유우",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Letoile_Becquerel.jpg"
+    },
+    {
+      "characterId": 174451,
+      "name": "파토리",
+      "gender": "male",
+      "cvId": 95079,
+      "cv": "사쿠라이 타카히로",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Patry.jpg"
+    },
+    {
+      "characterId": 174452,
+      "name": "가쟈",
+      "gender": "male",
+      "cvId": 95177,
+      "cv": "오키아유 료타로",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Gadjah.jpg"
+    },
+    {
+      "characterId": 179901,
+      "name": "메기큐라",
+      "gender": "unknown",
+      "cvId": 248229,
+      "cv": "노조미",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Megicula.jpg"
+    },
+    {
+      "characterId": 181846,
+      "name": "루치페로",
+      "gender": "male",
+      "cvId": 95160,
+      "cv": "코야스 타케히토",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Lucifero.jpg"
+    },
+    {
+      "characterId": 182008,
+      "name": "카이젤 그란보르카",
+      "gender": "male",
+      "cvId": 105273,
+      "cv": "마츠다 켄이치로",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Kaiser_Granvorka.jpg"
+    },
+    {
+      "characterId": 214748,
+      "name": "모르겐 파우스트",
+      "gender": "male",
+      "cvId": 95356,
+      "cv": "시모노 히로",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Morgen_Faust.jpg"
+    },
+    {
+      "characterId": 216704,
+      "name": "릴리스",
+      "gender": "unknown",
+      "cvId": 288957,
+      "cv": "코쿠부 사츠키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Lilith.jpg"
+    },
+    {
+      "characterId": 216711,
+      "name": "나하마",
+      "gender": "unknown",
+      "cvId": 288957,
+      "cv": "코쿠부 사츠키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Naamah.jpg"
+    },
+    {
+      "characterId": 248332,
+      "name": "모리스 리발다트",
+      "gender": "male",
+      "cvId": 124445,
+      "cv": "아카사카 마사유키",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Moris_Libardirt.jpg"
+    },
+    {
+      "characterId": 250483,
+      "name": "사라드",
+      "gender": "unknown",
+      "cvId": 413879,
+      "cv": "모모에 토우코",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Sarado.jpg"
+    },
+    {
+      "characterId": 250484,
+      "name": "스무리크",
+      "gender": "male",
+      "cvId": 296784,
+      "cv": "타다시 마키노",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Smurik.jpg"
+    },
+    {
+      "characterId": 250485,
+      "name": "프로가",
+      "gender": "male",
+      "cvId": 162500,
+      "cv": "조자 쇼마루",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Floga.jpg"
+    },
+    {
+      "characterId": 250486,
+      "name": "포트로프",
+      "gender": "unknown",
+      "cvId": 134431,
+      "cv": "후지이 하야토",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Potrof.jpg"
+    },
+    {
+      "characterId": 288931,
+      "name": "아드라멜렉",
+      "gender": "unknown",
+      "cvId": 95030,
+      "cv": "호시 소이치로",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Adrammelech.jpg"
+    },
+    {
+      "characterId": 410374,
+      "name": "마쿠사 노스",
+      "gender": "male",
+      "cvId": 272715,
+      "cv": "사쿠마 다이스케",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Makusa_North.jpg"
+    },
+    {
+      "characterId": 413877,
+      "name": "알베르트 가드너",
+      "gender": "unknown",
+      "cvId": 125490,
+      "cv": "츠유자키 와타루",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Albert_Gardner.jpg"
+    },
+    {
+      "characterId": 413878,
+      "name": "드리아데",
+      "gender": "unknown",
+      "cvId": 134577,
+      "cv": "마츠모토 사라",
+      "img": "image/charimg/2026/Q4/Black_Clover_2nd_Season/Dryad.jpg"
+    }
+  ]
+},
+{
+  "id": 62524,
+  "title": "#Zombie Sagashitemasu",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 296831,
+      "name": "아키",
+      "gender": "female",
+      "cvId": 238272,
+      "cv": "네모토 미야리",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Aki.jpg"
+    },
+    {
+      "characterId": 296832,
+      "name": "나츠키",
+      "gender": "female",
+      "cvId": 118806,
+      "cv": "Lynn",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Natsuki.jpg"
+    },
+    {
+      "characterId": 296833,
+      "name": "하루",
+      "gender": "male",
+      "cvId": 176607,
+      "cv": "미야타 토시야",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Haru.jpg"
+    },
+    {
+      "characterId": 296834,
+      "name": "유우",
+      "gender": "female",
+      "cvId": 107750,
+      "cv": "야마무라 히비쿠",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Yuu.jpg"
+    },
+    {
+      "characterId": 296835,
+      "name": "사쿠라",
+      "gender": "female",
+      "cvId": 126865,
+      "cv": "누쿠이 유카",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Sakura.jpg"
+    },
+    {
+      "characterId": 408665,
+      "name": "미카즈키",
+      "gender": "female",
+      "cvId": 102263,
+      "cv": "히카사 요코",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Mikazuki.jpg"
+    },
+    {
+      "characterId": 408666,
+      "name": "사이고",
+      "gender": "male",
+      "cvId": 168957,
+      "cv": "시마다 아이노",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Saigo.jpg"
+    },
+    {
+      "characterId": 408667,
+      "name": "토우카",
+      "gender": "female",
+      "cvId": 129325,
+      "cv": "코이치 마코토",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Touka_Matsuda.jpg"
+    },
+    {
+      "characterId": 408668,
+      "name": "타카모",
+      "gender": "female",
+      "cvId": 122320,
+      "cv": "타카야나기 토모요",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Takamo.jpg"
+    },
+    {
+      "characterId": 408669,
+      "name": "아키의 아버지",
+      "gender": "male",
+      "cvId": 95097,
+      "cv": "토리우미 코스케",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Aki_no_Chichi.jpg"
+    },
+    {
+      "characterId": 413666,
+      "name": "좀비 소녀",
+      "gender": "female",
+      "cvId": 357904,
+      "cv": "이누이 나츠네",
+      "img": "image/charimg/2026/Q4/#Zombie_Sagashitemasu/Zomko.jpg"
+    }
+  ]
+},
+{
+  "id": 63764,
+  "title": "Vertex Force",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 404762,
+      "name": "토도 아키라",
+      "gender": "male",
+      "cvId": 129325,
+      "cv": "코이치 마코토",
+      "img": "image/charimg/2026/Q4/Vertex_Force/Akira_Toudou.jpg"
+    },
+    {
+      "characterId": 398027,
+      "name": "토도 하루카",
+      "gender": "female",
+      "cvId": 119416,
+      "cv": "혼도 카에데",
+      "img": "image/charimg/2026/Q4/Vertex_Force/Haruka_Toudou.jpg"
+    },
+    {
+      "characterId": 404760,
+      "name": "엘리노어 노스브룩",
+      "gender": "female",
+      "cvId": 95070,
+      "cv": "코시미즈 아미",
+      "img": "image/charimg/2026/Q4/Vertex_Force/Eleanor_Northbrook.jpg"
+    },
+    {
+      "characterId": 404761,
+      "name": "니시나 요코",
+      "gender": "female",
+      "cvId": 119331,
+      "cv": "타카하시 리에",
+      "img": "image/charimg/2026/Q4/Vertex_Force/Youko_Nishina.jpg"
+    },
+    {
+      "characterId": 404763,
+      "name": "라라 주덴슈타인",
+      "gender": "female",
+      "cvId": 107961,
+      "cv": "한 메구미",
+      "img": "image/charimg/2026/Q4/Vertex_Force/Lala_Zudenstein.jpg"
+    },
+    {
+      "characterId": 408615,
+      "name": "앨런",
+      "gender": "male",
+      "cvId": 220465,
+      "cv": "우라 카즈키",
+      "img": "image/charimg/2026/Q4/Vertex_Force/Alan.jpg"
+    },
+    {
+      "characterId": 408616,
+      "name": "EDVA",
+      "gender": "female",
+      "cvId": 95081,
+      "cv": "미즈키 나나",
+      "img": "image/charimg/2026/Q4/Vertex_Force/EDVA.jpg"
+    }
+  ]
+},
+{
+  "id": 63053,
+  "title": "Kyoufu Collector",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 377107,
+      "name": "센노 후시기",
+      "gender": "male",
+      "cvId": 136188,
+      "cv": "이시바시 히이로",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Fushigi_Senno.jpg"
+    },
+    {
+      "characterId": 377108,
+      "name": "지미",
+      "gender": "male",
+      "cvId": 95086,
+      "cv": "후쿠야마 쥰",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Jimmy.jpg"
+    },
+    {
+      "characterId": 377109,
+      "name": "센노 히미츠",
+      "gender": "female",
+      "cvId": 95869,
+      "cv": "하야미 사오리",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Himitsu_Senno.jpg"
+    },
+    {
+      "characterId": 377110,
+      "name": "파란 우산 남자",
+      "gender": "male",
+      "cvId": 95270,
+      "cv": "오카모토 노부히코",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Aoi_Kasa_no_Otoko.jpg"
+    },
+    {
+      "characterId": 410540,
+      "name": "콘노 사치코",
+      "gender": "female",
+      "cvId": 260902,
+      "cv": "히시카와 하나",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Sachiko_Konno.jpg"
+    },
+    {
+      "characterId": 410541,
+      "name": "MOMO",
+      "gender": "unknown",
+      "cvId": 294238,
+      "cv": "히라츠카 사에",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Momo.jpg"
+    },
+    {
+      "characterId": 410542,
+      "name": "아이카와 라이타",
+      "gender": "male",
+      "cvId": 110743,
+      "cv": "오오사카 료타",
+      "img": "image/charimg/2026/Q4/Kyoufu_Collector/Raita.jpg"
+    }
+  ]
+},
+{
+  "id": 56733,
+  "title": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 394698,
+      "name": "타키오토 코스케",
+      "gender": "male",
+      "cvId": 105989,
+      "cv": "시마자키 노부나가",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Kousuke_Takioto.jpg"
+    },
+    {
+      "characterId": 394700,
+      "name": "나나미",
+      "gender": "female",
+      "cvId": 118510,
+      "cv": "M·A·O",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Nanami.jpg"
+    },
+    {
+      "characterId": 394701,
+      "name": "뤼디빈 마리 앙주 드 라 트레플",
+      "gender": "female",
+      "cvId": 113511,
+      "cv": "카쿠마 아이",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Ludivine_Marie-Ange_de_la_Trèfle.jpg"
+    },
+    {
+      "characterId": 394702,
+      "name": "미즈모리 유키네",
+      "gender": "female",
+      "cvId": 114884,
+      "cv": "오오니시 사오리",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Yukine_Mizumori.jpg"
+    },
+    {
+      "characterId": 394703,
+      "name": "히지리 이오리",
+      "gender": "male",
+      "cvId": 301279,
+      "cv": "유이카와 아사키",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Iori_Hijiri.jpg"
+    },
+    {
+      "characterId": 407575,
+      "name": "하나무라 하츠미",
+      "gender": "female",
+      "cvId": 106492,
+      "cv": "츠다 미나미",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Hatsumi_Hanamura.jpg"
+    },
+    {
+      "characterId": 407576,
+      "name": "카토 리나",
+      "gender": "female",
+      "cvId": 137842,
+      "cv": "토오노 히카루",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Rina_Katou.jpg"
+    },
+    {
+      "characterId": 407577,
+      "name": "클라리스",
+      "gender": "female",
+      "cvId": 137054,
+      "cv": "츠무기 리사",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Claris.jpg"
+    },
+    {
+      "characterId": 407578,
+      "name": "하나무라 마리노",
+      "gender": "female",
+      "cvId": 104593,
+      "cv": "후치가미 마이",
+      "img": "image/charimg/2026/Q4/Magical★Explorer_Eroge_no_Yuujin_Chara_ni_Tensei_Shitakedo,_Game_Chishiki_Tsukatte_Jiyuu_ni_Ikiru/Marino_Hanamura.jpg"
+    }
+  ]
+},
+{
+  "id": 61578,
+  "title": "Seitokai ni mo Ana wa Aru!",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 341615,
+      "name": "오토리 탄",
+      "gender": "male",
+      "cvId": 128640,
+      "cv": "코노 히요리",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Tan_Otori.jpg"
+    },
+    {
+      "characterId": 341618,
+      "name": "테루이 아리스",
+      "gender": "female",
+      "cvId": 118738,
+      "cv": "이시가미 시즈카",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Arisu_Terui.jpg"
+    },
+    {
+      "characterId": 341619,
+      "name": "코토부키 히사코",
+      "gender": "female",
+      "cvId": 112629,
+      "cv": "시라이시 하루카",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Hisako_Kotobuki.jpg"
+    },
+    {
+      "characterId": 341617,
+      "name": "히라츠카 사토미",
+      "gender": "female",
+      "cvId": 106784,
+      "cv": "우치야마 유미",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Satomi_Hiratsuka.jpg"
+    },
+    {
+      "characterId": 341616,
+      "name": "미즈노에 우메",
+      "gender": "male",
+      "cvId": 158510,
+      "cv": "사카타 쇼고",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Ume_Mizunoe.jpg"
+    },
+    {
+      "characterId": 341620,
+      "name": "미치노쿠 코마로",
+      "gender": "female",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Komaro_Michinoku.jpg"
+    },
+    {
+      "characterId": 341621,
+      "name": "자이젠 바츠노스케",
+      "gender": "male",
+      "cvId": 161538,
+      "cv": "미네타 히로무",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Zaizen_Batsunosuke.jpg"
+    },
+    {
+      "characterId": 386008,
+      "name": "쟈노메 와니",
+      "gender": "female",
+      "cvId": 116245,
+      "cv": "이이다 유우코",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Wani_Janome.jpg"
+    },
+    {
+      "characterId": 412355,
+      "name": "미즈노에 쇼우",
+      "gender": "female",
+      "cvId": 112101,
+      "cv": "마에다 레나",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Shou_Mizunoe.jpg"
+    },
+    {
+      "characterId": 412637,
+      "name": "코우키",
+      "gender": "female",
+      "cvId": 95034,
+      "cv": "코바야시 유우",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Kouki_Kuze.jpg"
+    },
+    {
+      "characterId": 412640,
+      "name": "캰 모모카",
+      "gender": "female",
+      "cvId": 184384,
+      "cv": "테라다 하루나",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Touka_Kyan.jpg"
+    },
+    {
+      "characterId": 412642,
+      "name": "츠키오카 츠카사",
+      "gender": "female",
+      "cvId": 125306,
+      "cv": "우에다 히토미",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Tsukasa_Tsukioka.jpg"
+    },
+    {
+      "characterId": 412643,
+      "name": "류지",
+      "gender": "male",
+      "cvId": 131421,
+      "cv": "야나기 코헤이",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Ryuuji_Kaji.jpg"
+    },
+    {
+      "characterId": 412655,
+      "name": "네코시타 에리이",
+      "gender": "female",
+      "cvId": 121961,
+      "cv": "코하라 코노미",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Erii_Nekoshita.jpg"
+    },
+    {
+      "characterId": 412656,
+      "name": "코토부키 타이가",
+      "gender": "male",
+      "cvId": 129325,
+      "cv": "코이치 마코토",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Taiga_Kotobuki.jpg"
+    },
+    {
+      "characterId": 412657,
+      "name": "혼마 쿠로에",
+      "gender": "female",
+      "cvId": 119707,
+      "cv": "히노 마리",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Chloe_Honma.jpg"
+    },
+    {
+      "characterId": 412660,
+      "name": "타츠코",
+      "gender": "female",
+      "cvId": 129305,
+      "cv": "하루세 나츠미",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Tatsuko_Aoki.jpg"
+    },
+    {
+      "characterId": 412662,
+      "name": "호죠 요우카",
+      "gender": "female",
+      "cvId": 119922,
+      "cv": "아오키 루리코",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Youka_Houjou.jpg"
+    },
+    {
+      "characterId": 412665,
+      "name": "아마미야 아마네",
+      "gender": "female",
+      "cvId": 125361,
+      "cv": "타나카 타카코",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Amane_Amamiya.jpg"
+    },
+    {
+      "characterId": 412666,
+      "name": "코토부키 마유키",
+      "gender": "female",
+      "cvId": 102263,
+      "cv": "히카사 요코",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Mayuki_Kotobuki.jpg"
+    },
+    {
+      "characterId": 412667,
+      "name": "사에구사 요시노",
+      "gender": "female",
+      "cvId": 96592,
+      "cv": "난죠 요시노",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Yoshino_Saegusa.jpg"
+    },
+    {
+      "characterId": 413389,
+      "name": "코즈카 이나호",
+      "gender": "female",
+      "cvId": 107388,
+      "cv": "후루키 노조미",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Inaho_Kozuka.jpg"
+    },
+    {
+      "characterId": 413390,
+      "name": "다나카",
+      "gender": "male",
+      "cvId": 105639,
+      "cv": "사카마키 마나부",
+      "img": "image/charimg/2026/Q4/Seitokai_ni_mo_Ana_wa_Aru!/Tanaka-sensei.jpg"
+    }
+  ]
+},
+{
+  "id": 63801,
+  "title": "Ranma 1/2 (2024) 3rd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 668,
+      "name": "사오토메 란마",
+      "gender": "male",
+      "cvId": 95014,
+      "cv": "하야시바라 메구미",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Ranma_Saotome.jpg"
+    },
+    {
+      "characterId": 669,
+      "name": "텐도 아카네",
+      "gender": "female",
+      "cvId": 95181,
+      "cv": "히다카 노리코",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Akane_Tendou.jpg"
+    },
+    {
+      "characterId": 2369,
+      "name": "히비키 료가",
+      "gender": "male",
+      "cvId": 95011,
+      "cv": "야마데라 코이치",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Ryouga_Hibiki.jpg"
+    },
+    {
+      "characterId": 2421,
+      "name": "샴푸",
+      "gender": "female",
+      "cvId": 96111,
+      "cv": "사쿠마 레이",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Shampoo.jpg"
+    },
+    {
+      "characterId": 3664,
+      "name": "텐도 나비키",
+      "gender": "female",
+      "cvId": 95024,
+      "cv": "타카야마 미나미",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Nabiki_Tendou.jpg"
+    },
+    {
+      "characterId": 3665,
+      "name": "텐도 카스미",
+      "gender": "female",
+      "cvId": 95195,
+      "cv": "이노우에 키쿠코",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Kasumi_Tendou.jpg"
+    },
+    {
+      "characterId": 9215,
+      "name": "텐도 소운",
+      "gender": "male",
+      "cvId": 95146,
+      "cv": "오오츠카 아키오",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Soun_Tendou.jpg"
+    },
+    {
+      "characterId": 9913,
+      "name": "사오토메 겐마",
+      "gender": "male",
+      "cvId": 95898,
+      "cv": "쵸",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Genma_Saotome.jpg"
+    },
+    {
+      "characterId": 5210,
+      "name": "시로쿠로",
+      "gender": "male",
+      "cvId": 95129,
+      "cv": "세키 토모카즈",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Mousse.jpg"
+    },
+    {
+      "characterId": 2374,
+      "name": "쿠온지 우쿄",
+      "gender": "female",
+      "cvId": 95078,
+      "cv": "나즈카 카오리",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Ukyo_Kuonji.jpg"
+    },
+    {
+      "characterId": 7699,
+      "name": "쿠노 타테와키",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Tatewaki_Kunou.jpg"
+    },
+    {
+      "characterId": 10028,
+      "name": "쿠노 코다치",
+      "gender": "female",
+      "cvId": 106622,
+      "cv": "사쿠라 아야네",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Kodachi_Kunou.jpg"
+    },
+    {
+      "characterId": 17171,
+      "name": "핫포사이",
+      "gender": "male",
+      "cvId": 95021,
+      "cv": "이노우에 카즈히코",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Happousai.jpg"
+    },
+    {
+      "characterId": 24764,
+      "name": "코롱",
+      "gender": "female",
+      "cvId": 100929,
+      "cv": "마야마 아코",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Cologne.jpg"
+    },
+    {
+      "characterId": 18771,
+      "name": "오노 토후",
+      "gender": "male",
+      "cvId": 95006,
+      "cv": "모리카와 토시유키",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Toufuu_Ono.jpg"
+    },
+    {
+      "characterId": 32560,
+      "name": "산젠인 미카도",
+      "gender": "male",
+      "cvId": 95065,
+      "cv": "미야노 마모루",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Mikado_Sanzenin.jpg"
+    },
+    {
+      "characterId": 9259,
+      "name": "시라토리 아즈사",
+      "gender": "female",
+      "cvId": 101686,
+      "cv": "유우키 아오이",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Azusa_Shiratori.jpg"
+    },
+    {
+      "characterId": 10813,
+      "name": "고슨쿠기 히카루",
+      "gender": "male",
+      "cvId": 95017,
+      "cv": "이시다 아키라",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Hikaru_Gosunkugi.jpg"
+    },
+    {
+      "characterId": 349214,
+      "name": "이치로",
+      "gender": "male",
+      "cvId": 95001,
+      "cv": "세키 토모카즈",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Ichirou.jpg"
+    },
+    {
+      "characterId": 14382,
+      "name": "쿠레나이 츠바사",
+      "gender": "male",
+      "cvId": 118473,
+      "cv": "타나카 미나미",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Tsubasa_Kurenai.jpg"
+    },
+    {
+      "characterId": 53995,
+      "name": "다이몬지 센타로",
+      "gender": "male",
+      "cvId": 95086,
+      "cv": "후쿠야마 쥰",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Sentarou_Daimonji.jpg"
+    },
+    {
+      "characterId": 304717,
+      "name": "센타로의 할머니",
+      "gender": "female",
+      "cvId": 95557,
+      "cv": "노자와 마사코",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Sentarou_Obaa-san.jpg"
+    },
+    {
+      "characterId": 58353,
+      "name": "미야코오지 사츠키",
+      "gender": "female",
+      "cvId": 95869,
+      "cv": "하야미 사오리",
+      "img": "image/charimg/2026/Q4/Ranma_12_(2024)_3rd_Season/Satsuki_Miyakooji.jpg"
+    }
+  ]
+},
+{
+  "id": 62922,
+  "title": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 401367,
+      "name": "엠피",
+      "gender": "female",
+      "cvId": 95052,
+      "cv": "카토 에미리",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Empee.jpg"
+    },
+    {
+      "characterId": 401369,
+      "name": "렌트",
+      "gender": "male",
+      "cvId": 180532,
+      "cv": "카와시마 레이지",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Lent.jpg"
+    },
+    {
+      "characterId": 401368,
+      "name": "가이",
+      "gender": "male",
+      "cvId": 120263,
+      "cv": "하마노 다이키",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Guy.jpg"
+    },
+    {
+      "characterId": 401370,
+      "name": "미사",
+      "gender": "female",
+      "cvId": 119155,
+      "cv": "세키네 아키라",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Misa.jpg"
+    },
+    {
+      "characterId": 401371,
+      "name": "엘",
+      "gender": "female",
+      "cvId": 95034,
+      "cv": "코바야시 유우",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Elle.jpg"
+    },
+    {
+      "characterId": 407403,
+      "name": "린카",
+      "gender": "female",
+      "cvId": 119960,
+      "cv": "마츠다 리사에",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Linka.jpg"
+    },
+    {
+      "characterId": 409021,
+      "name": "로저",
+      "gender": "male",
+      "cvId": 95087,
+      "cv": "나미카와 다이스케",
+      "img": "image/charimg/2026/Q4/Kashita_Maryoku_wa_[Revo_Barai]_de_Kyousei_Choushuu/Roger.jpg"
+    }
+  ]
+},
+{
+  "id": 61323,
+  "title": "Ao no Hako Season 2",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 191241,
+      "name": "카노 치나츠",
+      "gender": "female",
+      "cvId": 118602,
+      "cv": "우에다 레이나",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Chinatsu_Kano.jpg"
+    },
+    {
+      "characterId": 191242,
+      "name": "이노마타 타이키",
+      "gender": "male",
+      "cvId": 119672,
+      "cv": "치바 쇼야",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Taiki_Inomata.jpg"
+    },
+    {
+      "characterId": 218648,
+      "name": "쵸노 히나",
+      "gender": "female",
+      "cvId": 119722,
+      "cv": "키토 아카리",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Hina_Chouno.jpg"
+    },
+    {
+      "characterId": 218647,
+      "name": "카사하라 쿄",
+      "gender": "male",
+      "cvId": 133507,
+      "cv": "코바야시 치아키",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Kyou_Kasahara.jpg"
+    },
+    {
+      "characterId": 225314,
+      "name": "하류 켄고",
+      "gender": "male",
+      "cvId": 119617,
+      "cv": "우치다 유우마",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Kengo_Haryuu.jpg"
+    },
+    {
+      "characterId": 288215,
+      "name": "모리야 아야메",
+      "gender": "female",
+      "cvId": 124390,
+      "cv": "이치노세 카나",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Ayame_Moriya.jpg"
+    },
+    {
+      "characterId": 300437,
+      "name": "고토 유메카",
+      "gender": "female",
+      "cvId": 118475,
+      "cv": "아오야마 요시노",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Yumeka_Gotou.jpg"
+    },
+    {
+      "characterId": 314187,
+      "name": "마츠오카 카즈마",
+      "gender": "male",
+      "cvId": 95672,
+      "cv": "카지 유우키",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Kazuma_Matsuoka.jpg"
+    },
+    {
+      "characterId": 300434,
+      "name": "이노마타 유키코",
+      "gender": "female",
+      "cvId": 95141,
+      "cv": "유즈키 료카",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Yukiko_Inomata.jpg"
+    },
+    {
+      "characterId": 300435,
+      "name": "후나미 나기사",
+      "gender": "female",
+      "cvId": 182100,
+      "cv": "나가세 안나",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Nagisa_Funami.jpg"
+    },
+    {
+      "characterId": 300436,
+      "name": "니시다 료스케",
+      "gender": "male",
+      "cvId": 158510,
+      "cv": "사카타 쇼고",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Ryousuke_Nishida.jpg"
+    },
+    {
+      "characterId": 314185,
+      "name": "시마자키 니이나",
+      "gender": "female",
+      "cvId": 301279,
+      "cv": "유이카와 아사키",
+      "img": "image/charimg/2026/Q4/Ao_no_Hako_Season_2/Niina_Shimazaki.jpg"
+    }
+  ]
+},
+{
+  "id": 61603,
+  "title": "Aoashi 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 133818,
+      "name": "아오이 아시토",
+      "gender": "male",
+      "cvId": 253951,
+      "cv": "오오스즈 코우키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Ashito_Aoi.jpg"
+    },
+    {
+      "characterId": 133817,
+      "name": "후쿠다 타츠야",
+      "gender": "male",
+      "cvId": 124703,
+      "cv": "코바야시 치카히로",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Tatsuya_Fukuda.jpg"
+    },
+    {
+      "characterId": 162034,
+      "name": "쿠리바야시 하루히사",
+      "gender": "male",
+      "cvId": 118908,
+      "cv": "우메하라 유이치로",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Haruhisa_Kuribayashi.jpg"
+    },
+    {
+      "characterId": 162035,
+      "name": "이치죠 하나",
+      "gender": "female",
+      "cvId": 127542,
+      "cv": "카와세 마키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Hana_Ichijou.jpg"
+    },
+    {
+      "characterId": 162036,
+      "name": "아쿠츠 나기사",
+      "gender": "male",
+      "cvId": 119185,
+      "cv": "타케우치 슌스케",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Nagisa_Akutsu.jpg"
+    },
+    {
+      "characterId": 235170,
+      "name": "모토키 유마",
+      "gender": "male",
+      "cvId": 119319,
+      "cv": "에노키 준야",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Yuuma_Motoki.jpg"
+    },
+    {
+      "characterId": 235171,
+      "name": "오오토모 에이사쿠",
+      "gender": "male",
+      "cvId": 137436,
+      "cv": "타치바나 타츠마루",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Eisaku_Otomo.jpg"
+    },
+    {
+      "characterId": 253947,
+      "name": "쿠로다 칸페이",
+      "gender": "male",
+      "cvId": 119869,
+      "cv": "호리에 슌",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Kanpei_Kuroda.jpg"
+    },
+    {
+      "characterId": 253948,
+      "name": "타치바나 소이치로",
+      "gender": "male",
+      "cvId": 118249,
+      "cv": "야마시타 세이이치로",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Souichirou_Tachibana.jpg"
+    },
+    {
+      "characterId": 253949,
+      "name": "타케시마 류이치",
+      "gender": "male",
+      "cvId": 124759,
+      "cv": "쿠마가이 켄타로",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Ryuuichi_Takeshima.jpg"
+    },
+    {
+      "characterId": 253950,
+      "name": "토가시 케이지",
+      "gender": "male",
+      "cvId": 119833,
+      "cv": "야시로 타쿠",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Keiji_Togashi.jpg"
+    },
+    {
+      "characterId": 267036,
+      "name": "카네코 아오이",
+      "gender": "female",
+      "cvId": 105071,
+      "cv": "코마츠 미카코",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Kaneko_Aoi.jpg"
+    },
+    {
+      "characterId": 267037,
+      "name": "요시츠네 켄타",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Kenta_Yoshitsune.jpg"
+    },
+    {
+      "characterId": 272130,
+      "name": "아사리 마치스 준",
+      "gender": "male",
+      "cvId": 145234,
+      "cv": "카토 와타루",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Jun_Asari-Marchs.jpg"
+    },
+    {
+      "characterId": 272621,
+      "name": "카이도 안리",
+      "gender": "female",
+      "cvId": 118602,
+      "cv": "우에다 레이나",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Anri_Kaido.jpg"
+    },
+    {
+      "characterId": 274796,
+      "name": "나카무라 타이라",
+      "gender": "male",
+      "cvId": 95819,
+      "cv": "오노 켄쇼",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Taira_Nakamura.jpg"
+    },
+    {
+      "characterId": 274797,
+      "name": "타카스기 에이타",
+      "gender": "male",
+      "cvId": 112635,
+      "cv": "후루카와 마코토",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Eita_Takasugi.jpg"
+    },
+    {
+      "characterId": 274798,
+      "name": "키리키 요이치",
+      "gender": "male",
+      "cvId": 96764,
+      "cv": "우치야마 코우키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Youichi_Kiriki.jpg"
+    },
+    {
+      "characterId": 274799,
+      "name": "다테 노조미",
+      "gender": "male",
+      "cvId": 95025,
+      "cv": "야스모토 히로키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Nozomi_Date.jpg"
+    },
+    {
+      "characterId": 275443,
+      "name": "벤젠 다이고",
+      "gender": "male",
+      "cvId": 95395,
+      "cv": "이나다 테츠",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Daigo_Benzen.jpg"
+    },
+    {
+      "characterId": 275444,
+      "name": "츠키시마 아키",
+      "gender": "male",
+      "cvId": 95278,
+      "cv": "사카구치 다이스케",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Aki_Tsukishima.jpg"
+    },
+    {
+      "characterId": 280422,
+      "name": "타치바나 미야코",
+      "gender": "female",
+      "cvId": 95594,
+      "cv": "신도 케이",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Miyako_Tachibana.jpg"
+    },
+    {
+      "characterId": 280550,
+      "name": "나가노 이츠키",
+      "gender": "male",
+      "cvId": 119724,
+      "cv": "테즈카 히로미치",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Itsuki_Nagano.jpg"
+    },
+    {
+      "characterId": 282966,
+      "name": "미노 오제크",
+      "gender": "male",
+      "cvId": 162500,
+      "cv": "조자 쇼마루",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Osieck_Mino.jpg"
+    },
+    {
+      "characterId": 283411,
+      "name": "시미즈 마코토",
+      "gender": "male",
+      "cvId": 283410,
+      "cv": "카스야 다이스케",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Makoto_Shimizu.jpg"
+    },
+    {
+      "characterId": 292351,
+      "name": "코바야카와 토지",
+      "gender": "male",
+      "cvId": 192961,
+      "cv": "요시유키 마츠우라",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Touji_Kobayakawa.jpg"
+    },
+    {
+      "characterId": 292941,
+      "name": "스기우라 조지",
+      "gender": "male",
+      "cvId": 103022,
+      "cv": "우가키 히데나리",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Jouji_Sugiura.jpg"
+    },
+    {
+      "characterId": 293040,
+      "name": "아키야마 엔신",
+      "gender": "male",
+      "cvId": 119724,
+      "cv": "테즈카 히로미치",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Enshin_Akiyama.jpg"
+    },
+    {
+      "characterId": 293041,
+      "name": "마츠나가 쿠니타카",
+      "gender": "male",
+      "cvId": 145949,
+      "cv": "토라시마 타카아키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Kunitaka_Matsunaga.jpg"
+    },
+    {
+      "characterId": 294096,
+      "name": "미토 카츠미",
+      "gender": "male",
+      "cvId": 179984,
+      "cv": "우치노 타카아키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Katsumi_Mito.jpg"
+    },
+    {
+      "characterId": 316260,
+      "name": "시무라 쿄",
+      "gender": "male",
+      "cvId": 158578,
+      "cv": "에고시 아키노리",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Kyou_Shimura.jpg"
+    },
+    {
+      "characterId": 316261,
+      "name": "야마다 유타카",
+      "gender": "male",
+      "cvId": 95494,
+      "cv": "테라시마 타쿠마",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Yutaka_Yamada.jpg"
+    },
+    {
+      "characterId": 394533,
+      "name": "하루타 미도리",
+      "gender": "female",
+      "cvId": 121022,
+      "cv": "타케우치 에미코",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Midori_Haruta.jpg"
+    },
+    {
+      "characterId": 394536,
+      "name": "카사하라 에미",
+      "gender": "female",
+      "cvId": 162412,
+      "cv": "마츠이 아키하",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Emi_Kasahara.jpg"
+    },
+    {
+      "characterId": 410320,
+      "name": "바바 마사노리",
+      "gender": "male",
+      "cvId": 109157,
+      "cv": "타케다 코지",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Masanori_Baba.jpg"
+    },
+    {
+      "characterId": 411972,
+      "name": "토와다",
+      "gender": "male",
+      "cvId": 184624,
+      "cv": "무라이 유지",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Towada.jpg"
+    },
+    {
+      "characterId": 411973,
+      "name": "야리이케",
+      "gender": "male",
+      "cvId": 236518,
+      "cv": "마츠오카 요헤이",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Yariike.jpg"
+    },
+    {
+      "characterId": 411974,
+      "name": "타카스기",
+      "gender": "male",
+      "cvId": 329890,
+      "cv": "스에야스 코헤이",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Takagi.jpg"
+    },
+    {
+      "characterId": 411975,
+      "name": "미나미자와",
+      "gender": "male",
+      "cvId": 292075,
+      "cv": "나카무라 겐타",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Minamisawa.jpg"
+    },
+    {
+      "characterId": 411976,
+      "name": "아라키",
+      "gender": "male",
+      "cvId": 206818,
+      "cv": "타마이 유우키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Araki.jpg"
+    },
+    {
+      "characterId": 411977,
+      "name": "소노",
+      "gender": "male",
+      "cvId": 266783,
+      "cv": "닛타 쿄스케",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Sono.jpg"
+    },
+    {
+      "characterId": 411978,
+      "name": "이나라",
+      "gender": "male",
+      "cvId": 301591,
+      "cv": "테루이 유우키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Inara.jpg"
+    },
+    {
+      "characterId": 411979,
+      "name": "스즈미야",
+      "gender": "male",
+      "cvId": 145234,
+      "cv": "카토 와타루",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Suzumiya.jpg"
+    },
+    {
+      "characterId": 411980,
+      "name": "모치즈키",
+      "gender": "male",
+      "cvId": 124759,
+      "cv": "쿠마가이 켄타로",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Mochizuki.jpg"
+    },
+    {
+      "characterId": 411981,
+      "name": "할아범",
+      "gender": "male",
+      "cvId": 206818,
+      "cv": "타마이 유우키",
+      "img": "image/charimg/2026/Q4/Aoashi_2nd_Season/Jiiya.jpg"
+    }
+  ]
+},
+{
+  "id": 60948,
+  "title": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 303042,
+      "name": "캡틴 히로",
+      "gender": "male",
+      "cvId": 112635,
+      "cv": "후루카와 마코토",
+      "img": "image/charimg/2026/Q4/Mezametara_Saikyou_Soubi_to_Uchuusen-mochi_datta_node,_Ikkodate_Mezashite_Youhei_to_shite_Jiyuu_ni_Ikitai/Takahiro_Sato.jpg"
+    },
+    {
+      "characterId": 394572,
+      "name": "엘마",
+      "gender": "female",
+      "cvId": 182100,
+      "cv": "나가세 안나",
+      "img": "image/charimg/2026/Q4/Mezametara_Saikyou_Soubi_to_Uchuusen-mochi_datta_node,_Ikkodate_Mezashite_Youhei_to_shite_Jiyuu_ni_Ikitai/Elma.jpg"
+    },
+    {
+      "characterId": 394573,
+      "name": "미미",
+      "gender": "female",
+      "cvId": 271036,
+      "cv": "이나가키 코노미",
+      "img": "image/charimg/2026/Q4/Mezametara_Saikyou_Soubi_to_Uchuusen-mochi_datta_node,_Ikkodate_Mezashite_Youhei_to_shite_Jiyuu_ni_Ikitai/Mimi.jpg"
+    },
+    {
+      "characterId": 394574,
+      "name": "세레나 홀즈",
+      "gender": "female",
+      "cvId": 112629,
+      "cv": "시라이시 하루카",
+      "img": "image/charimg/2026/Q4/Mezametara_Saikyou_Soubi_to_Uchuusen-mochi_datta_node,_Ikkodate_Mezashite_Youhei_to_shite_Jiyuu_ni_Ikitai/Serena_Halls.jpg"
+    },
+    {
+      "characterId": 409271,
+      "name": "메이",
+      "gender": "female",
+      "cvId": 114884,
+      "cv": "오오니시 사오리",
+      "img": "image/charimg/2026/Q4/Mezametara_Saikyou_Soubi_to_Uchuusen-mochi_datta_node,_Ikkodate_Mezashite_Youhei_to_shite_Jiyuu_ni_Ikitai/May.jpg"
+    },
+    {
+      "characterId": 409272,
+      "name": "쇼코",
+      "gender": "female",
+      "cvId": 95116,
+      "cv": "우에다 카나",
+      "img": "image/charimg/2026/Q4/Mezametara_Saikyou_Soubi_to_Uchuusen-mochi_datta_node,_Ikkodate_Mezashite_Youhei_to_shite_Jiyuu_ni_Ikitai/Shoko.jpg"
+    }
+  ]
+},
+{
+  "id": 62907,
+  "title": "Oji-san wa Kawaii Mono ga Osuki.",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 379471,
+      "name": "오지 미츠타카",
+      "gender": "male",
+      "cvId": 102288,
+      "cv": "오키츠 카즈유키",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Mitsutaka_Oji.jpg"
+    },
+    {
+      "characterId": 405307,
+      "name": "카와이 켄타",
+      "gender": "male",
+      "cvId": 102695,
+      "cv": "에구치 타쿠야",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Kenta_Kawai.jpg"
+    },
+    {
+      "characterId": 405308,
+      "name": "나루토 와타루",
+      "gender": "male",
+      "cvId": 95672,
+      "cv": "카지 유우키",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Wataru_Naruto.jpg"
+    },
+    {
+      "characterId": 405309,
+      "name": "니이 마스미",
+      "gender": "male",
+      "cvId": 110919,
+      "cv": "무라세 아유무",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Masumi_Nii.jpg"
+    },
+    {
+      "characterId": 401588,
+      "name": "퍼그타로",
+      "gender": "male",
+      "cvId": 119518,
+      "cv": "토미타 미유",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Pugtarou.jpg"
+    },
+    {
+      "characterId": 410306,
+      "name": "모시나 리오",
+      "gender": "female",
+      "cvId": 126863,
+      "cv": "마에다 카오리",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Rio_Moshina.jpg"
+    },
+    {
+      "characterId": 410308,
+      "name": "우스마 미키",
+      "gender": "female",
+      "cvId": 121455,
+      "cv": "하나이 미하루",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Miku_Usuma.jpg"
+    },
+    {
+      "characterId": 401589,
+      "name": "앤",
+      "gender": "female",
+      "cvId": 162029,
+      "cv": "후나토 유리에",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./An.jpg"
+    },
+    {
+      "characterId": 401587,
+      "name": "보스키치",
+      "gender": "unknown",
+      "cvId": 164145,
+      "cv": "이즈미 후카",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Bosskichi.jpg"
+    },
+    {
+      "characterId": 401590,
+      "name": "그레피",
+      "gender": "male",
+      "cvId": 124688,
+      "cv": "사토 히나타",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Grepy.jpg"
+    },
+    {
+      "characterId": 401591,
+      "name": "캐리",
+      "gender": "unknown",
+      "cvId": 107666,
+      "cv": "타노 아사미",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Carrie.jpg"
+    },
+    {
+      "characterId": 410309,
+      "name": "키바 하루오",
+      "gender": "male",
+      "cvId": 298365,
+      "cv": "니와 사토시",
+      "img": "image/charimg/2026/Q4/Oji-san_wa_Kawaii_Mono_ga_Osuki./Haruo_Koba.jpg"
+    }
+  ]
+},
+{
+  "id": 63751,
+  "title": "TANK CHAIR: Sensha Isu",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 366354,
+      "name": "타이라 나기",
+      "gender": "male",
+      "cvId": 96764,
+      "cv": "우치야마 코우키",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Nagi_Taira.jpg"
+    },
+    {
+      "characterId": 366356,
+      "name": "타이라 시즈카",
+      "gender": "female",
+      "cvId": 206623,
+      "cv": "지데라 미노리",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Shizuka_Taira.jpg"
+    },
+    {
+      "characterId": 366353,
+      "name": "쿠로사카 나오즈미",
+      "gender": "male",
+      "cvId": 123286,
+      "cv": "카지와라 가쿠토",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Naozumi_Kurosaka.jpg"
+    },
+    {
+      "characterId": 366355,
+      "name": "쿠로사카 토우코",
+      "gender": "female",
+      "cvId": 95869,
+      "cv": "하야미 사오리",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Touko_Kurosaka.jpg"
+    },
+    {
+      "characterId": 406415,
+      "name": "Dr. 라디오",
+      "gender": "female",
+      "cvId": 162030,
+      "cv": "아마미 유리나",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Dr._Radio.jpg"
+    },
+    {
+      "characterId": 406416,
+      "name": "YOSHITSUNE",
+      "gender": "male",
+      "cvId": 95395,
+      "cv": "이나다 테츠",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/YOSHITSUNE.jpg"
+    },
+    {
+      "characterId": 406417,
+      "name": "선생",
+      "gender": "unknown",
+      "cvId": 95287,
+      "cv": "오가타 메구미",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Sensei.jpg"
+    },
+    {
+      "characterId": 406418,
+      "name": "타카나시 료",
+      "gender": "male",
+      "cvId": 95337,
+      "cv": "오오츠카 호츄",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Ryou_Takanashi.jpg"
+    },
+    {
+      "characterId": 406419,
+      "name": "아라시야마 고로",
+      "gender": "male",
+      "cvId": 95257,
+      "cv": "히야마 노부유키",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Gorou_Arashiyama.jpg"
+    },
+    {
+      "characterId": 406420,
+      "name": "우즈",
+      "gender": "male",
+      "cvId": 141083,
+      "cv": "사토 겐",
+      "img": "image/charimg/2026/Q4/TANK_CHAIR_Sensha_Isu/Uzu.jpg"
+    }
+  ]
+},
+{
+  "id": 63367,
+  "title": "Dragon Ball Super: Beerus",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 246,
+      "name": "손오공",
+      "gender": "male",
+      "cvId": 95557,
+      "cv": "노자와 마사코",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Gokuu_Son.jpg"
+    },
+    {
+      "characterId": 913,
+      "name": "베지터",
+      "gender": "male",
+      "cvId": 95518,
+      "cv": "호리카와 료",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Vegeta.jpg"
+    },
+    {
+      "characterId": 76348,
+      "name": "비루스",
+      "gender": "male",
+      "cvId": 95011,
+      "cv": "야마데라 코이치",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Beerus.jpg"
+    },
+    {
+      "characterId": 76346,
+      "name": "우이스",
+      "gender": "unknown",
+      "cvId": 95205,
+      "cv": "모리타 마사카즈",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Whis.jpg"
+    },
+    {
+      "characterId": 678,
+      "name": "부르마",
+      "gender": "female",
+      "cvId": 95354,
+      "cv": "츠루 히로미",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Bulma.jpg"
+    },
+    {
+      "characterId": 914,
+      "name": "피콜로",
+      "gender": "male",
+      "cvId": 95673,
+      "cv": "후루카와 토시오",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Piccolo.jpg"
+    },
+    {
+      "characterId": 2093,
+      "name": "손오반",
+      "gender": "male",
+      "cvId": 95557,
+      "cv": "노자와 마사코",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Gohan_Son.jpg"
+    },
+    {
+      "characterId": 2111,
+      "name": "비델",
+      "gender": "female",
+      "cvId": 95170,
+      "cv": "미나구치 유코",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Videl.jpg"
+    },
+    {
+      "characterId": 2159,
+      "name": "크리링",
+      "gender": "male",
+      "cvId": 95075,
+      "cv": "타나카 마유미",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Kuririn.jpg"
+    },
+    {
+      "characterId": 2551,
+      "name": "손오천",
+      "gender": "male",
+      "cvId": 95557,
+      "cv": "노자와 마사코",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Goten_Son.jpg"
+    },
+    {
+      "characterId": 2707,
+      "name": "トランクス",
+      "gender": "male",
+      "cvId": 95134,
+      "cv": "Takeshi Kusao",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Trunks.jpg"
+    },
+    {
+      "characterId": 4014,
+      "name": "야무치",
+      "gender": "male",
+      "cvId": 123450,
+      "cv": "스즈키 료타",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Yamcha.jpg"
+    },
+    {
+      "characterId": 4318,
+      "name": "인조인간 18호",
+      "gender": "female",
+      "cvId": 95121,
+      "cv": "이토 미키",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Jinzouningen_18-gou.jpg"
+    },
+    {
+      "characterId": 4850,
+      "name": "북쪽 계왕",
+      "gender": "unknown",
+      "cvId": 95670,
+      "cv": "야나미 조지",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Kita_no_Kaiou.jpg"
+    },
+    {
+      "characterId": 5499,
+      "name": "천진반",
+      "gender": "unknown",
+      "cvId": 95112,
+      "cv": "미도리카와 히카루",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Tenshinhan.jpg"
+    },
+    {
+      "characterId": 6133,
+      "name": "동쪽 계왕신",
+      "gender": "unknown",
+      "cvId": 96521,
+      "cv": "오타 신이치로",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Higashi_no_Kaioushin.jpg"
+    },
+    {
+      "characterId": 6273,
+      "name": "덴데",
+      "gender": "unknown",
+      "cvId": 95004,
+      "cv": "히라노 아야",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Dende.jpg"
+    },
+    {
+      "characterId": 6293,
+      "name": "15대 이전 계왕신",
+      "gender": "unknown",
+      "cvId": 96675,
+      "cv": "타나카 료이치",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Rou_Dai_Kaioshin.jpg"
+    },
+    {
+      "characterId": 9377,
+      "name": "미스터 사탄",
+      "gender": "male",
+      "cvId": 95357,
+      "cv": "이시즈카 운쇼",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Mister_Satan.jpg"
+    },
+    {
+      "characterId": 9785,
+      "name": "버블스",
+      "gender": "male",
+      "cvId": 105063,
+      "cv": "후지모토 타카히로",
+      "img": "image/charimg/2026/Q4/Dragon_Ball_Super_Beerus/Bubbles.jpg"
+    }
+  ]
+},
+{
+  "id": 62753,
+  "title": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 377367,
+      "name": "피아 록웰",
+      "gender": "female",
+      "cvId": 118581,
+      "cv": "이토 미쿠",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Pia_Rockwell.jpg"
+    },
+    {
+      "characterId": 377368,
+      "name": "루퍼스 스턴",
+      "gender": "male",
+      "cvId": 110743,
+      "cv": "오오사카 료타",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Rufus_Stan.jpg"
+    },
+    {
+      "characterId": 399924,
+      "name": "캐롤라인 램지",
+      "gender": "female",
+      "cvId": 100250,
+      "cv": "히다카 리나",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Caroline_Ramsey.jpg"
+    },
+    {
+      "characterId": 399925,
+      "name": "엘린 화이트",
+      "gender": "female",
+      "cvId": 116517,
+      "cv": "아마미야 소라",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Erin_White.jpg"
+    },
+    {
+      "characterId": 399926,
+      "name": "헨리 콕스",
+      "gender": "male",
+      "cvId": 119200,
+      "cv": "이시야 하루키",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Henry_Cox.jpg"
+    },
+    {
+      "characterId": 409997,
+      "name": "아멜리아 키스",
+      "gender": "female",
+      "cvId": 112629,
+      "cv": "시라이시 하루카",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Amelia_Keys.jpg"
+    },
+    {
+      "characterId": 409998,
+      "name": "마이크",
+      "gender": "male",
+      "cvId": 121940,
+      "cv": "이시게 쇼야",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Mike.jpg"
+    },
+    {
+      "characterId": 409999,
+      "name": "필립 왕태자",
+      "gender": "male",
+      "cvId": 158510,
+      "cv": "사카타 쇼고",
+      "img": "image/charimg/2026/Q4/Yowaki_MAX_Reijou_Nano_ni,_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta/Phillip.jpg"
+    }
+  ]
+},
+{
+  "id": 63292,
+  "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 403298,
+      "name": "타카츠키 마코토",
+      "gender": "male",
+      "cvId": 303348,
+      "cv": "호리카네 소헤이",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Makoto_Takatsuki.jpg"
+    },
+    {
+      "characterId": 403299,
+      "name": "노아 티탄",
+      "gender": "female",
+      "cvId": 132768,
+      "cv": "세가와 이쿠미",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Noah_Titan.jpg"
+    },
+    {
+      "characterId": 409989,
+      "name": "루시 J 워커",
+      "gender": "female",
+      "cvId": 153582,
+      "cv": "슈토 유키나",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Lucy.jpg"
+    },
+    {
+      "characterId": 409990,
+      "name": "사쿠라이 료스케",
+      "gender": "male",
+      "cvId": 95819,
+      "cv": "오노 켄쇼",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Ryousuke_Sakurai.jpg"
+    },
+    {
+      "characterId": 409991,
+      "name": "소피아 에일 로제스",
+      "gender": "female",
+      "cvId": 126963,
+      "cv": "스즈시로 사유미",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Sofia.jpg"
+    },
+    {
+      "characterId": 409992,
+      "name": "니나 포레스",
+      "gender": "female",
+      "cvId": 118806,
+      "cv": "Lynn",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Nina.jpg"
+    },
+    {
+      "characterId": 409993,
+      "name": "사사키 아야",
+      "gender": "female",
+      "cvId": 191744,
+      "cv": "세키네 히토미",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Aya_Sasaki.jpg"
+    },
+    {
+      "characterId": 409994,
+      "name": "후지와라 미치오",
+      "gender": "male",
+      "cvId": 126794,
+      "cv": "미즈나카 마사아키",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Michio_Fujiwara.jpg"
+    },
+    {
+      "characterId": 409995,
+      "name": "마리 골드",
+      "gender": "female",
+      "cvId": 107041,
+      "cv": "오오쿠보 루미",
+      "img": "image/charimg/2026/Q4/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku/Marie.jpg"
+    }
+  ]
+},
+{
+  "id": 62590,
+  "title": "Hotel Inhumans 2nd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 357118,
+      "name": "호시 이쿠로",
+      "gender": "male",
+      "cvId": 118407,
+      "cv": "코바야시 유스케",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Ikurou_Hoshi.jpg"
+    },
+    {
+      "characterId": 357119,
+      "name": "하이자키 사라",
+      "gender": "female",
+      "cvId": 357120,
+      "cv": "시라하마 히나노",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Sara_Haizaki.jpg"
+    },
+    {
+      "characterId": 394401,
+      "name": "키리하라 시바",
+      "gender": "female",
+      "cvId": 205892,
+      "cv": "요우미야 히나",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Shiba_Kirihara.jpg"
+    },
+    {
+      "characterId": 409996,
+      "name": "요다 스바루",
+      "gender": "male",
+      "cvId": 119672,
+      "cv": "치바 쇼야",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Subaru_Yoda.jpg"
+    },
+    {
+      "characterId": 411942,
+      "name": "세키야",
+      "gender": "female",
+      "cvId": 95197,
+      "cv": "사이가 미츠키",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Sekiya.jpg"
+    },
+    {
+      "characterId": 412551,
+      "name": "마츠키 히카루",
+      "gender": "female",
+      "cvId": 121821,
+      "cv": "이와미 마나카",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Hikaru_Matsuki.jpg"
+    },
+    {
+      "characterId": 412552,
+      "name": "마츠키 미츠루",
+      "gender": "female",
+      "cvId": 120134,
+      "cv": "스즈키 미노리",
+      "img": "image/charimg/2026/Q4/Hotel_Inhumans_2nd_Season/Mitsuru_Matsuki.jpg"
+    }
+  ]
+},
+{
+  "id": 60601,
+  "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+  "year": 2026,
+  "characters": [
+    {
+      "characterId": 305390,
+      "name": "아르스 로벤트",
+      "gender": "male",
+      "cvId": 119740,
+      "cv": "후지와라 나츠미",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Ars_Louvent.jpg"
+    },
+    {
+      "characterId": 305391,
+      "name": "샬롯 레이스",
+      "gender": "female",
+      "cvId": 121486,
+      "cv": "카호 나루미",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Charlotte_Wraith.jpg"
+    },
+    {
+      "characterId": 305392,
+      "name": "로젤 키샤",
+      "gender": "male",
+      "cvId": 127666,
+      "cv": "오카사키 미호",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Rosell_Kischa.jpg"
+    },
+    {
+      "characterId": 305393,
+      "name": "리츠 뮤세스",
+      "gender": "male",
+      "cvId": 151336,
+      "cv": "반 타이토",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Rietz_Muses.jpg"
+    },
+    {
+      "characterId": 319090,
+      "name": "리시아 프레이드",
+      "gender": "female",
+      "cvId": 95185,
+      "cv": "하나자와 카나",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Lycia_Plaid.jpg"
+    },
+    {
+      "characterId": 326565,
+      "name": "밀레이유 그란시온",
+      "gender": "female",
+      "cvId": 95184,
+      "cv": "나바타메 히토미",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Mireille_Grangeon.jpg"
+    },
+    {
+      "characterId": 326566,
+      "name": "팜",
+      "gender": "male",
+      "cvId": 95890,
+      "cv": "토마츠 하루카",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Fam.jpg"
+    },
+    {
+      "characterId": 409964,
+      "name": "자트 블로즈드",
+      "gender": "male",
+      "cvId": 128613,
+      "cv": "타도코로 히나타",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Zaht_Brozudo.jpg"
+    },
+    {
+      "characterId": 409965,
+      "name": "무샤 트릭",
+      "gender": "female",
+      "cvId": 106404,
+      "cv": "모로호시 스미레",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Musia_Trick.jpg"
+    },
+    {
+      "characterId": 413100,
+      "name": "마이카 후지미야",
+      "gender": "female",
+      "cvId": 95655,
+      "cv": "이세 마리야",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Maika_Fujimiya.jpg"
+    },
+    {
+      "characterId": 413101,
+      "name": "타카오 후지미야",
+      "gender": "male",
+      "cvId": 198240,
+      "cv": "오오토마리 타카키",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Takao_Fujimiya.jpg"
+    },
+    {
+      "characterId": 413102,
+      "name": "리쿠야 후지미야",
+      "gender": "male",
+      "cvId": 176607,
+      "cv": "미야타 토시야",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Rikuya_Fujimiya.jpg"
+    },
+    {
+      "characterId": 413103,
+      "name": "에난 뮤제스",
+      "gender": "female",
+      "cvId": 182100,
+      "cv": "나가세 안나",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Enan_Lugez.jpg"
+    },
+    {
+      "characterId": 413104,
+      "name": "키프 밴지",
+      "gender": "male",
+      "cvId": 110919,
+      "cv": "무라세 아유무",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Keef_Venge.jpg"
+    },
+    {
+      "characterId": 413105,
+      "name": "바지 사마드",
+      "gender": "male",
+      "cvId": 95097,
+      "cv": "토리우미 코스케",
+      "img": "image/charimg/2026/Q4/Tensei_Kizoku,_Kantei_Skill_de_Nariagaru_3rd_Season/Virge_Sammado.jpg"
     }
   ]
 }

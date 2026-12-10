@@ -3727,5 +3727,21 @@ var AnimeAdaptorData_2026 = [
       "고토 미도리",
       "와다 아키코"
     ]
+  },
+  {
+    "id": 60601,
+    "year": 2026,
+    "title": "전생귀족, 감정 스킬로 성공하다 제3기",
+    "quarter": [
+      "4분기"
+    ],
+    "day": "Sundays",
+    "thumbnail": "image/animeimg/2026/Q4/전생귀족 감정 스킬로 성공하다 제3기.webp",
+    "studio": [
+      "GeyeG Pictures"
+    ],
+    "adaptor": [
+      "오오히가시 다이스케"
+    ]
   }
 ];

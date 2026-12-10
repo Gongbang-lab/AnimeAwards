@@ -9140,5 +9140,45 @@ var AnimeCatalog_2026 = [
       "url": "https://youtu.be/6yOCpx1XKxU?si=Jv8wnZ4RL_AaPgMw"
     }
   ]
+},
+{
+  "id": 60601,
+  "title": "전생귀족, 감정 스킬로 성공하다 제3기",
+  "year": 2026,
+  "quarter": [
+    "4분기"
+  ],
+  "thumbnail": "image/animeimg/2026/Q4/전생귀족 감정 스킬로 성공하다 제3기.webp",
+  "day": "Sundays",
+  "episodes": 12,
+  "studio": [
+    "GeyeG Pictures"
+  ],
+  "staff": {
+    "director": [
+      "카토 타카오"
+    ],
+    "adaptor": [
+      "오오히가시 다이스케"
+    ]
+  },
+  "pv": [
+    {
+      "title": "PV 제1탄",
+      "url": "https://youtu.be/v6984NzFOis?si=Bb6oKTNLw_G22Hj6"
+    },
+    {
+      "title": "PV 제2탄",
+      "url": "https://youtu.be/8_Lxr7vO9l0?si=Xf2FnkL5Cvl_dxc3"
+    },
+    {
+      "title": "PV 제3탄",
+      "url": "https://youtu.be/-T0umnrZA4s?si=IrfQBsPGbbbE-1fY"
+    },
+    {
+      "title": "PV 제4탄",
+      "url": "https://youtu.be/elxZeOjE7OE?si=jFs138xYHCdKgxPS"
+    }
+  ]
 }
 ];

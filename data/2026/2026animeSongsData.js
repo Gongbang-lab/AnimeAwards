@@ -6232,15 +6232,27 @@ var AnimeSongs_2026 = [
     "songs": [
       {
         "type": "op",
-        "title": "바람속에서는 달릴 수밖에 없어!",
+        "title": "바람속에서는 달릴 수밖에 없어!_part 1",
         "artist": "삼월의 판타시아",
         "youtube": "https://youtu.be/nX3FfUIiAA0?si=shHZksmnjDZxIjil"
       },
       {
         "type": "ed",
-        "title": "Pit",
+        "title": "Pit_part 1",
         "artist": "나나오아카리",
-        "youtube": "https://youtu.be/lxk1UcXcLc8?si=nE0m-poiPRovb3u-"
+        "youtube": "https://youtu.be/ez8Uv-pi0Jg?si=QS_DZTqQps25MTmo"
+      },
+      {
+        "type": "op",
+        "title": "바람 속에서는 달릴 수밖에 없어!_part 2",
+        "artist": "삼월의 판타시아",
+        "youtube": "https://youtu.be/YAds5em3jNs?si=F8PqEKV0kfsmKtw9"
+      },
+      {
+        "type": "ed",
+        "title": "Pit_part 2",
+        "artist": "나나오아카리",
+        "youtube": "https://youtu.be/lxk1UcXcLc8?si=c4i7H62zIh3kO8GT"
       }
     ]
   },
@@ -6829,6 +6841,27 @@ var AnimeSongs_2026 = [
         "title": "두근두근 앙・두・트루아♪",
         "artist": "마정판 보급 모임",
         "youtube": "https://youtu.be/FGhd4D_h9xc?si=aPFxI70eiThkNIiu"
+      }
+    ]
+  },
+  {
+    "id": 60601,
+    "year": 2026,
+    "quarter": [
+      "4분기"
+    ],
+    "songs": [
+      {
+        "type": "op",
+        "title": "Still Water",
+        "artist": "사사키 리코",
+        "youtube": "https://youtu.be/-LQfgkvHY8k?si=bnw--VCtDFmkjlYB"
+      },
+      {
+        "type": "ed",
+        "title": "하루하루를 넘어서",
+        "artist": "아쿠루요노히츠지",
+        "youtube": "https://youtu.be/dm5j2SRc-h0?si=hhwRHeyg-s7Lh7QH"
       }
     ]
   }

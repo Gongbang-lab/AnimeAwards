@@ -964,7 +964,8 @@ var animeDirectorData_2026 = [
         "thumbnail": "image/animeimg/2026/Q1/스틸 볼 런.webp",
         "quarter": [
           "1분기",
-          "3분기"
+          "3분기",
+          "4분기"
         ],
         "year": 2026
       }
@@ -979,7 +980,8 @@ var animeDirectorData_2026 = [
         "thumbnail": "image/animeimg/2026/Q1/스틸 볼 런.webp",
         "quarter": [
           "1분기",
-          "3분기"
+          "3분기",
+          "4분기"
         ],
         "year": 2026
       }
@@ -2110,7 +2112,10 @@ var animeDirectorData_2026 = [
       {
         "title": "하늘은 붉은 강가",
         "thumbnail": "image/animeimg/2026/Q3/하늘은 붉은 강가.webp",
-        "quarter": "3분기",
+        "quarter": [
+          "3분기",
+          "4분기"
+        ],
         "year": 2026
       }
     ]
@@ -3877,6 +3882,56 @@ var animeDirectorData_2026 = [
       {
         "title": "BanG Dream! Ave Mujica prima aurora",
         "thumbnail": "image/cinema/2026/BanG Dream Ave Mujica prima aurora.webp",
+        "quarter": [
+          "4분기"
+        ],
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "director": "니시고리 아츠시",
+    "director_img": "image/staff/director/니시고리 아츠시.webp",
+    "works": [
+      {
+        "title": "GROTESQQQUE -그로테스크-",
+        "thumbnail": "image/cinema/2026/GROTESQQQUE 그로테스크.webp",
+        "quarter": [
+          "4분기"
+        ],
+        "year": 2026
+      },
+      {
+        "title": "GROTESQQQUE -그로테스크-",
+        "thumbnail": "image/cinema/2026/GROTESQQQUE 그로테스크.webp",
+        "quarter": [
+          "4분기"
+        ],
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "director": "미우라 타카히로",
+    "director_img": "image/staff/director/미우라 타카히로.webp",
+    "works": [
+      {
+        "title": "GROTESQQQUE -그로테스크-",
+        "thumbnail": "image/cinema/2026/GROTESQQQUE 그로테스크.webp",
+        "quarter": [
+          "4분기"
+        ],
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "director": "카토 타카오",
+    "director_img": "image/staff/director/카토 타카오.webp",
+    "works": [
+      {
+        "title": "전생귀족, 감정 스킬로 성공하다 제3기",
+        "thumbnail": "image/animeimg/2026/Q4/전생귀족 감정 스킬로 성공하다 제3기.webp",
         "quarter": [
           "4분기"
         ],
