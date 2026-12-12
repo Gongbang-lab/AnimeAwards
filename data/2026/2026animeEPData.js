@@ -34355,5 +34355,3025 @@ var animeEPData_2026 = {
                 ]
             }
         }
+    ],
+        "63753": [
+        {
+            "episode no": "제1화",
+            "episode title": "目覚め",
+            "storyboard": {
+                "staff": [
+                    "아베 노리유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "아베 노리유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "言葉の壁",
+            "storyboard": {
+                "staff": [
+                    "오오야마 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오카다 아테나"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "悪夢",
+            "storyboard": {
+                "staff": [
+                    "후쿠시마 히로유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "니와 모토히코"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "強敵",
+            "storyboard": {
+                "staff": [
+                    "아베 노리유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "무라타 나오키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "葛藤",
+            "storyboard": {
+                "staff": [
+                    "후쿠시마 히로유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마타노 히로미치"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "邂逅",
+            "storyboard": {
+                "staff": [
+                    "후쿠시마 히로유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야스무라 료"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "17対1",
+            "storyboard": {
+                "staff": [
+                    "오오야마 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오카다 아테나"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "白霧の森",
+            "storyboard": {
+                "staff": [
+                    "후지와라 료지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오카다 아테나",
+                    "아사미 마츠오"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "覚醒",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "무라타 나오키"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "灰鳥一族",
+            "storyboard": {
+                "staff": [
+                    "나무라 히데토시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이즈츠 마도카"
+                ]
+            }
+        }
+    ],
+        "63409": [
+        {
+            "episode no": "제1화",
+            "episode title": "실의에 빠진 마녀와 사랑의 묘약",
+            "storyboard": {
+                "staff": [
+                    "쿠사카와 케이조"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "쿠사카와 케이조"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "호수에 사는 선한 마녀",
+            "storyboard": {
+                "staff": [
+                    "쿠사카와 케이조"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "쿠사카와 케이조"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "홍차 향 그윽한 마녀의 노래",
+            "storyboard": {
+                "staff": [
+                    "이바타 쇼타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이바타 쇼타"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "마녀도 모르는 기사의 임무",
+            "storyboard": {
+                "staff": [
+                    "타마키 신고"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타마키 신고"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "마녀로 산다는 것",
+            "storyboard": {
+                "staff": [
+                    "이바타 쇼타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이바타 쇼타"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "마녀와 약속한 사랑의 묘약",
+            "storyboard": {
+                "staff": [
+                    "타마키 신고"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타마키 신고"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "왕녀에게 마법을 거는 건 마녀",
+            "storyboard": {
+                "staff": [
+                    "쿠사카와 케이조"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "쿠사카와 케이조"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "잠자는 숲속의 마녀",
+            "storyboard": {
+                "staff": [
+                    "타마키 신고"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타마키 신고"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "마녀와 혼례의 축제",
+            "storyboard": {
+                "staff": [
+                    "이바타 쇼타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이바타 쇼타"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "마녀와 기사의 긴 밤",
+            "storyboard": {
+                "staff": [
+                    "오이자키 후미토시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코쵸란 아게하"
+                ]
+            }
+        }
+    ],
+        "63712": [
+        {
+            "episode no": "제1화",
+            "episode title": "전생 고블린인데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "심상찮은 영강님을 만났는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "나카노 아키토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카노 아키토"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "인간과 협상해 봤는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이기섭"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "암살 대상인데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "김명근"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "사춘기 엘프에게 미움받고 있는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "나카노 아키토",
+                    "카와하라 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마츠모토 마사유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "의뢰 공격을 해 봤는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "김명근"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "드래곤하고 친해졌는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "나카노 아키토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카노 아키토"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "동료를 위해서 높은 사람이 되려는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "Wang Chihsia",
+                    "아이즈키 유미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이기섭"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "창조주한테 습격당했는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카와하라 류타"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "귀족이 싸움을 걸어오는데 질문 있어?",
+            "storyboard": {
+                "staff": [
+                    "쿄고쿠 타카히코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "김명근"
+                ]
+            }
+        }
+    ],
+        "63098": [
+        {
+            "episode no": "제1화",
+            "episode title": "도시 전설",
+            "storyboard": {
+                "staff": [
+                    "오노 카츠미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "칸자키 유지"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "금인종 (타부)",
+            "storyboard": {
+                "staff": [
+                    "츠지 하츠키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "스즈키 야쿠모"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "PSI (사이)",
+            "storyboard": {
+                "staff": [
+                    "오쿠무라 요시아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카무라 사토미"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "재소환",
+            "storyboard": {
+                "staff": [
+                    "오오시마 히로유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타카야마 히데키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "모여든 자들",
+            "storyboard": {
+                "staff": [
+                    "이시야마 타카아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카무라 하야토"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "기억",
+            "storyboard": {
+                "staff": [
+                    "사이토 노리아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "칸자키 유지"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "폭왕의 달(메르제즈 도어)",
+            "storyboard": {
+                "staff": [
+                    "츠지 하츠키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시바 칸타"
+                ]
+            }
+        }
+    ],
+        "59787": [
+        {
+            "episode no": "제1화",
+            "episode title": "로멜리아라는 소녀",
+            "storyboard": {
+                "staff": [
+                    "그라피니카"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와가츠마 타카아키",
+                    "아타라시 타이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "요새 공략 개시",
+            "storyboard": {
+                "staff": [
+                    "오노 류타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와가츠마 타카아키",
+                    "아타라시 타이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "그 기적의 이름은",
+            "storyboard": {
+                "staff": [
+                    "그라피니카"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "키무라 케이지"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "청년의 고뇌",
+            "storyboard": {
+                "staff": [
+                    "세토 켄지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사카모토 히카루"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "용기와 무모함의 경계선",
+            "storyboard": {
+                "staff": [
+                    "나카노 마유",
+                    "우노 츠요시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와가츠마 타카아키"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "각자의 각오",
+            "storyboard": {
+                "staff": [
+                    "그라피니카"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "키요다 켄"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "주도권 빼앗기 게임",
+            "storyboard": {
+                "staff": [
+                    "야나기누마 사에코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "히라타 타카히로"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "목적지",
+            "storyboard": {
+                "staff": [
+                    "세토 켄지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "키무라 케이지"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "미래의 이야기",
+            "storyboard": {
+                "staff": [
+                    "그라피니카"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카시마 노리오"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "오만과 수치",
+            "storyboard": {
+                "staff": [
+                    "나카노 마유",
+                    "야나기누마 사에코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와가츠마 타카아키"
+                ]
+            }
+        }
+    ],
+        "54344": [
+        {
+            "episode no": "제1화",
+            "episode title": "헬로 데이지",
+            "storyboard": {
+                "staff": [
+                    "카와세 토시후미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "하시모토 히로유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "플레이어들",
+            "storyboard": {
+                "staff": [
+                    "사사키 코지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사사키 코지"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "맛있는 요리로 모두가 행복",
+            "storyboard": {
+                "staff": [
+                    "사토 타카나리"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와타나베 마사히"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "탐정과 살인사건",
+            "storyboard": {
+                "staff": [
+                    "카와세 토시후미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "威 業輝"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "불가사의한 캔디",
+            "storyboard": {
+                "staff": [
+                    "사사키 코지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "威 業輝"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "거대한 용과 중국 소녀",
+            "storyboard": {
+                "staff": [
+                    "카나자와 히로미츠"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마츠이 쿠니히로"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "네거티브와 포지티브",
+            "storyboard": {
+                "staff": [
+                    "사토 타카나리"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와타나베 마사히코"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "라즐리느의 드림",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사사키 코지"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "이미, 아무것도 없다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "戚 業輝"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "아이들",
+            "storyboard": {
+                "staff": [
+                    "사토 타카나리"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와타나베 마사히코"
+                ]
+            }
+        }
+    ],
+        "63754": [
+        {
+            "episode no": "1장",
+            "episode title": "쌀쌀맞은 사토 양",
+            "storyboard": {
+                "staff": [
+                    "요시무라 후미히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시무라 후미히로"
+                ]
+            }
+        },
+        {
+            "episode no": "2장",
+            "episode title": "두 번째 첫사랑",
+            "storyboard": {
+                "staff": [
+                    "코야마 쇼타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코야마 쇼타로"
+                ]
+            }
+        },
+        {
+            "episode no": "3장",
+            "episode title": "쌍방 짝사랑의 끝",
+            "storyboard": {
+                "staff": [
+                    "요시다 토오루"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시다 토오루"
+                ]
+            }
+        },
+        {
+            "episode no": "4장",
+            "episode title": "마법",
+            "storyboard": {
+                "staff": [
+                    "요시무라 후미히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시무라 후미히로"
+                ]
+            }
+        },
+        {
+            "episode no": "5장",
+            "episode title": "\"서로 사랑\" 시작했습니다",
+            "storyboard": {
+                "staff": [
+                    "소마 미츠루"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코바야시 아야카"
+                ]
+            }
+        },
+        {
+            "episode no": "6장",
+            "episode title": "바다와 고양이와 사랑이야기",
+            "storyboard": {
+                "staff": [
+                    "한다 세이지",
+                    "하마사키 켄이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시이나 유키"
+                ]
+            }
+        },
+        {
+            "episode no": "7장",
+            "episode title": "연인들의 자물쇠",
+            "storyboard": {
+                "staff": [
+                    "소마 미츠루"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "威 業輝"
+                ]
+            }
+        },
+        {
+            "episode no": "8장",
+            "episode title": "좋아하지 않을 수 없어",
+            "storyboard": {
+                "staff": [
+                    "요시무라 후미히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시무라 후미히로"
+                ]
+            }
+        },
+        {
+            "episode no": "9장",
+            "episode title": "남자친구니까",
+            "storyboard": {
+                "staff": [
+                    "야마시타 사토루"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시이나 유키"
+                ]
+            }
+        },
+        {
+            "episode no": "10장",
+            "episode title": "카페 \"우시오\"",
+            "storyboard": {
+                "staff": [
+                    "요시무라 아사히",
+                    "요시무라 후미히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시무라 아사히"
+                ]
+            }
+        }
+    ],
+        "63382": [
+        {
+            "episode no": "제1화",
+            "episode title": "어둠에서 떠올라",
+            "storyboard": {
+                "staff": [
+                    "나카니시 모토키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카니시 모토키"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "왕도에서의 일",
+            "storyboard": {
+                "staff": [
+                    "이요 료타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이요 료타로"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "무대의 막이 내린 뒤",
+            "storyboard": {
+                "staff": [
+                    "나카가미 유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코무라 미츠루"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "소녀들의 만남",
+            "storyboard": {
+                "staff": [
+                    "세기 하루타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "세기 하루타"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "매직비전 보급 활동 회의",
+            "storyboard": {
+                "staff": [
+                    "타카다 쿄스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사쿠마 미즈키"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "학교 무투 대회, 개최!",
+            "storyboard": {
+                "staff": [
+                    "이요 료타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이요 료타로"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "잠입, 암투기장",
+            "storyboard": {
+                "staff": [
+                    "시모토리 코스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시모토리 코스케"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "검귀의 마검",
+            "storyboard": {
+                "staff": [
+                    "오오쿠보 아스카",
+                    "카미타니 토모히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오쿠보 아스카"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "쉴 수 없는 여름 방학",
+            "storyboard": {
+                "staff": [
+                    "고다 케이스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "고다 케이스케",
+                    "마에사와 히로키",
+                    "신도 츠모리"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "왕녀도 개도 달린다",
+            "storyboard": {
+                "staff": [
+                    "니시무라 다이스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타나베 신고"
+                ]
+            }
+        }
+    ],
+        "187990": [
+        {
+            "episode no": "Chapter.1",
+            "episode title": "UNFORGIVEN",
+            "storyboard": {
+                "staff": [
+                    "쿠도 마사시",
+                    "아리사와 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "쿠도 마사시"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.2",
+            "episode title": "THE COLLECTOR",
+            "storyboard": {
+                "staff": [
+                    "쿠도 마사시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오이 미네오"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.3",
+            "episode title": "THE PLAYER",
+            "storyboard": {
+                "staff": [
+                    "카마쿠라 유미",
+                    "아리사와 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "아마노 지유"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.4",
+            "episode title": "ONE SINGS, THE OTHER DOESN'T",
+            "storyboard": {
+                "staff": [
+                    "이시이 아키에",
+                    "카세 아츠코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이시이 아키에"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.5",
+            "episode title": "THE MIRROR",
+            "storyboard": {
+                "staff": [
+                    "시게타 아츠시",
+                    "아리사와 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "호시노 미즈키"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.6",
+            "episode title": "YOU ONLY LIVE ONCE",
+            "storyboard": {
+                "staff": [
+                    "카세 아츠코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "能勢崇右"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.7",
+            "episode title": "TO HAVE AND HAVE NOT",
+            "storyboard": {
+                "staff": [
+                    "이와사키 토모코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카고메 켄토"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.8",
+            "episode title": "ENTER THE DRAGON",
+            "storyboard": {
+                "staff": [
+                    "니시모리 아키라"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오에 미네오",
+                    "아마노 지유"
+                ]
+            }
+        },
+        {
+            "episode no": "Chapter.9",
+            "episode title": "THE SWORD OF DOOM",
+            "storyboard": {
+                "staff": [
+                    "오오카와 타카히로",
+                    "아리사와 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "미나미 야스히로"
+                ]
+            }
+        }
+    ],
+        "62696": [
+        {
+            "episode no": "제1화",
+            "episode title": "초능력 경장",
+            "storyboard": {
+                "staff": [
+                    "야마모토 준이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마모토 준이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "고양이 수색 경장 | 결투자 경장",
+            "storyboard": {
+                "staff": [
+                    "야마모토 준이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠다 코키"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "빵셔틀 경장 | 폭주 경장",
+            "storyboard": {
+                "staff": [
+                    "니헤이 유이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠다 코키",
+                    "야마모토 준이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "읽고 씹기 경장 | 퀴즈 경장",
+            "storyboard": {
+                "staff": [
+                    "후쿠다 코키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠다 코키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "편의점 경장 | 사춘기! 경장",
+            "storyboard": {
+                "staff": [
+                    "로마노프 히가"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "키요다 켄"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "축제 경장",
+            "storyboard": {
+                "staff": [
+                    "로마노프 히가"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마다 세이야",
+                    "노베 유이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "변신! 경장",
+            "storyboard": {
+                "staff": [
+                    "야마모토 준이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마모토 준이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "어린이 사냥꾼 경장 | 감시 경장",
+            "storyboard": {
+                "staff": [
+                    "로마노프 히가"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "키요다 켄"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "라이벌 경장",
+            "storyboard": {
+                "staff": [
+                    "니헤이 유이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "히로나카 하루"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "전작 주인공 | 아이돌 경장",
+            "storyboard": {
+                "staff": [
+                    "니헤이 유이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "키요다 켄"
+                ]
+            }
+        }
+    ],
+        "62484": [
+        {
+            "episode no": "제14화",
+            "episode title": "너와 선배의 도피",
+            "storyboard": {
+                "staff": [
+                    "요시자와 타이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시자와 타이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제15화",
+            "episode title": "언젠가 떠올릴 먼 하늘의 푸른 밤",
+            "storyboard": {
+                "staff": [
+                    "이시쿠라 케이이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타츠타 신이치",
+                    "Jake Marquez"
+                ]
+            }
+        },
+        {
+            "episode no": "제16화",
+            "episode title": "내일의 바람",
+            "storyboard": {
+                "staff": [
+                    "스즈키 류타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "미요시 나오",
+                    "Yuri Pinzon"
+                ]
+            }
+        },
+        {
+            "episode no": "제17화",
+            "episode title": "여름의 초입",
+            "storyboard": {
+                "staff": [
+                    "카와사키 이츠로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시자와 타이치",
+                    "Lance Fonacier",
+                    "Neil Lamadrid"
+                ]
+            }
+        },
+        {
+            "episode no": "제18화",
+            "episode title": "방과 후 수영장에 맨발의 포니테일",
+            "storyboard": {
+                "staff": [
+                    "오이카와 케이"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이마이 쇼타"
+                ]
+            }
+        },
+        {
+            "episode no": "제19화",
+            "episode title": "밤하늘과 가까운 곳, 두 사람의 약속의 그네",
+            "storyboard": {
+                "staff": [
+                    "히라카와 테츠오",
+                    "타츠타 신이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타츠타 신이치",
+                    "Jake Marquez",
+                    "Clarence Bay"
+                ]
+            }
+        },
+        {
+            "episode no": "제20화",
+            "episode title": "버럭버럭 직녀와 훌쩍훌쩍 견우",
+            "storyboard": {
+                "staff": [
+                    "야나기 신스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후지이 타카후미"
+                ]
+            }
+        },
+        {
+            "episode no": "제21화",
+            "episode title": "마음에 불을 지펴",
+            "storyboard": {
+                "staff": [
+                    "야나기 신스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시자와 타이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제22화",
+            "episode title": "그 여름의 분실물",
+            "storyboard": {
+                "staff": [
+                    "이마이 쇼타"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이마이 쇼타"
+                ]
+            }
+        }
+    ],
+        "61140": [
+        {
+            "episode no": "제1화",
+            "episode title": "故郷",
+            "storyboard": {
+                "staff": [
+                    "사토 유조",
+                    "이케다 유키",
+                    "카와카미 타츠로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이케다 유키",
+                    "카와카미 타츠로"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "狂皇子ルカ",
+            "storyboard": {
+                "staff": [
+                    "니시모리 아키라"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타카다 마사히로"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "紋章",
+            "storyboard": {
+                "staff": [
+                    "키요시마 유코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "우츠로기 리마"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "分岐点",
+            "storyboard": {
+                "staff": [
+                    "타카시마 토모야",
+                    "쿠마 후쿠로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마사모토 토시키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "別れ",
+            "storyboard": {
+                "staff": [
+                    "와카바야시 칸지",
+                    "카와카미 타츠로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코지마 타카시",
+                    "劉喆"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "軍師シュウ",
+            "storyboard": {
+                "staff": [
+                    "키요시마 유코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이케다 유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "始動",
+            "storyboard": {
+                "staff": [
+                    "니시모리 아키라"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카와카미 타츠로"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "トゥーリバー・前編",
+            "storyboard": {
+                "staff": [
+                    "키요시마 유코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시미즈 쇼고"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "トゥーリバー・後編",
+            "storyboard": {
+                "staff": [
+                    "니시모리 아키라"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타카다 마사히로"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "グリンヒル潜入作戦",
+            "storyboard": {
+                "staff": [
+                    "와타나베 신이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "하기와라 유리"
+                ]
+            }
+        }
+    ],
+        "63431": [
+        {
+            "episode no": "제1화",
+            "episode title": "누구에게나 뭐 하나 제대로 안 풀릴 때가 있는데 그럴 때 난 어떡하냐고? 뻔하잖아 그저 하염없이 소리치며 달리는 거다아아아앗!",
+            "storyboard": {
+                "staff": [
+                    "혼마 슈"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오타 토모아키"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "강화한 옷을 입었지만 통한의 일격에 파괴되어 버리고 트라우마를 가진 사복 코디 여자의 혼신의 일격에 얻어맞았다.",
+            "storyboard": {
+                "staff": [
+                    "혼마 슈"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카와베 신야"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "2년간 틀어박혔던 동료가 사죄하러 갈 때 따라가니 의외로 토끼 사과를 깎아줬으니까 이제 용서해 준다는 뜻이라고 생각해.",
+            "storyboard": {
+                "staff": [
+                    "무로이 후미에"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "무로이 후미에",
+                    "야마모토 히로키"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "지금까지 두 번이나 알몸이 되어버린 나니까 알게 된 게 하나 있어... 알몸은 두 번 물린다는 거야.",
+            "storyboard": {
+                "staff": [
+                    "스즈키 류타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마나카 마코토"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "요리하는 장면은 없지만 사실 본격적인 요리도 할 수 있다고 어필하는 여자는 불꽃을 두르고 검을 뽑는다.",
+            "storyboard": {
+                "staff": [
+                    "혼마 슈",
+                    "이시마 유이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이시마 유이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "끈질긴 계집애로군... 아무것도 변하지 않은 계집애가 넌 이번에도 아무것도 할 수 없다... 그래도 나는 릴리 플람베르다아아아!",
+            "storyboard": {
+                "staff": [
+                    "스즈키 류타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "스즈키 류타로"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "그 빵집은 한 번도 안 가봤는데 이참에 멜론빵이나 가득 베어 물고 개 산책이라도 가볼까 와훗.",
+            "storyboard": {
+                "staff": [
+                    "아사이 요시유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오타 토모아키"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "아편이라고?! 반박당할 걱정이 없으니 자기가 강해진 기분이겠지! 하지만 그건 스테로이드가 아니야... 사실은 1밀리도 강해지지 않았다고!",
+            "storyboard": {
+                "staff": [
+                    "마츠바야시 타다히토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이종경",
+                    "혼마 슈"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "반농담의 뜻은 반은 농담이지만 반은 진담이라는 거니 느낌상 농담 색이 짙긴 하지만 그래도 50%는 진담이니까... 추방하지 말아줘...",
+            "storyboard": {
+                "staff": [
+                    "스즈키 류타로",
+                    "혼마 슈"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마모토 히로키"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "내 검이 새빨갛게 불타오른다! 마력을 받아보라며 울부짖는다아아! 포옥여어어어어엄!! 화르륵! 참룡섬!!!",
+            "storyboard": {
+                "staff": [
+                    "스즈키 류타로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "스즈키 류타로"
+                ]
+            }
+        }
+    ],
+        "63489": [
+        {
+            "episode no": "Episode01",
+            "episode title": "이별과 만남의 키스",
+            "storyboard": {
+                "staff": [
+                    "코바야시 코스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코바야시 코스케"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode02",
+            "episode title": "검은 물",
+            "storyboard": {
+                "staff": [
+                    "코바야시 코스케"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이토 히로시"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode03",
+            "episode title": "돌아가지 않아, 돌아가지 못해",
+            "storyboard": {
+                "staff": [
+                    "시무라 히로아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode04",
+            "episode title": "이슈타르의 화신",
+            "storyboard": {
+                "staff": [
+                    "미나미 야스히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "미나미 야스히로"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode05",
+            "episode title": "싸우기 위해 검을 들다",
+            "storyboard": {
+                "staff": [
+                    "와타나베 켄이치로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "와타나베 켄이치로"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode06",
+            "episode title": "사랑해서는 안 될 사람",
+            "storyboard": {
+                "staff": [
+                    "마츠조노 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이토 히로시",
+                    "코마츠 타츠히코"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode07",
+            "episode title": "차가운 입술",
+            "storyboard": {
+                "staff": [
+                    "사토 유조"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사토 유조"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode08",
+            "episode title": "사과나무 아래에서",
+            "storyboard": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode09",
+            "episode title": "손바닥의 증표",
+            "storyboard": {
+                "staff": [
+                    "요네다 미츠히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요네다 미츠히로"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode10",
+            "episode title": "빼앗긴 이슈타르",
+            "storyboard": {
+                "staff": [
+                    "미나미 야스히로"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타카바야시 히사야"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode11",
+            "episode title": "마음이 머무는 곳",
+            "storyboard": {
+                "staff": [
+                    "마츠조노 히로시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이토 히로시"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode12",
+            "episode title": "약속의 시간",
+            "storyboard": {
+                "staff": [
+                    "무로야 야스시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "미나미 야스히로"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode13",
+            "episode title": "이집트에서 온 편지",
+            "storyboard": {
+                "staff": [
+                    "시무라 히로아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "하시모토 미츠오"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode14",
+            "episode title": "애도의 화살 상흔",
+            "storyboard": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode15",
+            "episode title": "가짜 이슈타르",
+            "storyboard": {
+                "staff": [
+                    "무기노 아이스"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시로 소타"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode16",
+            "episode title": "묘소에서의 맹세",
+            "storyboard": {
+                "staff": [
+                    "시바타 켄지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시바타 켄지"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode17",
+            "episode title": "새로운 음모",
+            "storyboard": {
+                "staff": [
+                    "코마츠 타츠히코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "쿠로세 다이스케"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode18",
+            "episode title": "무죄의 증명",
+            "storyboard": {
+                "staff": [
+                    "시무라 히로아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이토 히로시"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode19",
+            "episode title": "언젠가 찾아올 날을 꿈꾸며",
+            "storyboard": {
+                "staff": [
+                    "하시모토 미츠오"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "하시모토 미츠오"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode20",
+            "episode title": "균열",
+            "storyboard": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "우에하라 히데아키"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode21",
+            "episode title": "헤어질 결심",
+            "storyboard": {
+                "staff": [
+                    "코마츠 타츠히코",
+                    "타카야마 유지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "쿠로세 다이스케",
+                    "타카야마 유지"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode22",
+            "episode title": "치솟는 전쟁의 불길",
+            "storyboard": {
+                "staff": [
+                    "시바타 켄지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시바타 켄지"
+                ]
+            }
+        },
+        {
+            "episode no": "Episode23",
+            "episode title": "아르자와의 무희",
+            "storyboard": {
+                "staff": [
+                    "시무라 히로아키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이토 히로시"
+                ]
+            }
+        }
+    ],
+        "59415": [
+        {
+            "episode no": "제1화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "테라다 카즈미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "테라다 카즈미"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "요시다 히데토시",
+                    "테라다 카즈미",
+                    "카토 히로토",
+                    "오오쿠라 마사히코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코다마 켄야"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "타카하시 와카히토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코다마 켄야"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "테라다 카즈미",
+                    "아라카와 마사츠구",
+                    "오오쿠라 마사히코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이와타 요시히코"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "테라다 카즈미",
+                    "카토 히로토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카토 히로토"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "코이케 유우",
+                    "후쿠시마 쇼타",
+                    "테라다 카즈미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠시마 쇼타"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "코다마 켄야"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코다마 켄야"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "타카하시 와카히토",
+                    "코다마 켄야",
+                    "오쿠사와 아키히로",
+                    "테라다 카즈미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오카와라 하루오"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "_",
+            "storyboard": {
+                "staff": [
+                    "Ilya Kuvshinov"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야부우치 유우"
+                ]
+            }
+        }
+    ],
+        "52480": [
+        {
+            "episode no": "제1화",
+            "episode title": "다시 한번, 너를 만나기 위해",
+            "storyboard": {
+                "staff": [
+                    "쿠리하라 마나부"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠모토 신이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "아무도 모르는 그날 이야기",
+            "storyboard": {
+                "staff": [
+                    "쿠리하라 마나부"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카와이 코헤이"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "아이돌을 프로듀스만 하면 되는 간단한 덕질",
+            "storyboard": {
+                "staff": [
+                    "나카노★요우"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카노★요우"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "살아있는 우리가 할 수 있는 일",
+            "storyboard": {
+                "staff": [
+                    "-"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오바 히데아키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "그것이 마지막에 내놓은 대답",
+            "storyboard": {
+                "staff": [
+                    "쿠리하라 마나부"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠모토 신이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "세계의 수호자",
+            "storyboard": {
+                "staff": [
+                    "니시카타 야스히토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오쿠보 료"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "단 하나의 미래를 찾아서",
+            "storyboard": {
+                "staff": [
+                    "나카노★요우"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "나카노★요우"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "달빛 어린 밤에, 너는 맹세한다",
+            "storyboard": {
+                "staff": [
+                    "마스다 토시히코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카와이 코헤이"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "탐정 대행",
+            "storyboard": {
+                "staff": [
+                    "와타나베 신이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후쿠모토 신이치"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "명탐정은 다시금 맹세한다",
+            "storyboard": {
+                "staff": [
+                    "마스다 토시히코"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "우스다 요시오"
+                ]
+            }
+        }
+    ],
+        "58518": [
+        {
+            "episode no": "제1화",
+            "episode title": "엄마와 딸",
+            "storyboard": {
+                "staff": [
+                    "이베 유시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "이베 유시"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "데스 게임과 악마",
+            "storyboard": {
+                "staff": [
+                    "우메자와 아츠토시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타케무라 료코"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "잠복과 잡입",
+            "storyboard": {
+                "staff": [
+                    "히가시다 나츠미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마에지마 히로시",
+                    "스즈키 카요코"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "천사와 소년",
+            "storyboard": {
+                "staff": [
+                    "오오우치 야마토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "오오우치 야마토"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "히어로와 마음",
+            "storyboard": {
+                "staff": [
+                    "와타나베 신이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "치카하시 노부타카"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "연회와 인연",
+            "storyboard": {
+                "staff": [
+                    "히가시다 나츠미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시모토치타나 유나"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "이문화 교류와 히로인",
+            "storyboard": {
+                "staff": [
+                    "마에사와 히로키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "니시무라 레이",
+                    "소라키 유리나"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "해상 자위대와 괴수",
+            "storyboard": {
+                "staff": [
+                    "와타나베 신이치"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "마에지마 히로시",
+                    "스즈키 카요코"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "마법소녀와 크라켄",
+            "storyboard": {
+                "staff": [
+                    "니시모리 아키라"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "하야시 야마토"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "환영과 거절",
+            "storyboard": {
+                "staff": [
+                    "히가시다 나츠미"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시모토치타나 유나"
+                ]
+            }
+        }
+    ],
+        "64084": [
+        {
+            "episode no": "제1화",
+            "episode title": "인터넷을 사용해 봤다!",
+            "storyboard": {
+                "staff": [
+                    "후루타 조지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사카모토 아이"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "모험가가 되어 보았다!",
+            "storyboard": {
+                "staff": [
+                    "후루타 조지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타카츠 코이치로"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "게시판을 봐 보았다!",
+            "storyboard": {
+                "staff": [
+                    "후루타 조지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마다 나오"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "야망을 막아 보았다!",
+            "storyboard": {
+                "staff": [
+                    "하시모토 나오토"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사가 사토시"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "구세주를 그만둬 보았다!",
+            "storyboard": {
+                "staff": [
+                    "코모토 쇼고"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "토에다 타카후미"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "신이 되어 보았다!",
+            "storyboard": {
+                "staff": [
+                    "코마이 카츠유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코마이 카츠유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "비밀 병기를 만들어 보았다!",
+            "storyboard": {
+                "staff": [
+                    "후루타 조지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사가 사토시"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "전이해 보았다!",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "카쿠타 아키라"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "해저 왕국에 가 보았다!",
+            "storyboard": {
+                "staff": [
+                    "후루타 조지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "毛応星"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "봉인된 괴물과 싸워 보았다!",
+            "storyboard": {
+                "staff": [
+                    "코모토 쇼고"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "타카츠 코이치로"
+                ]
+            }
+        }
+    ],
+        "59204": [
+        {
+            "episode no": "제1화",
+            "episode title": "이세계로부터",
+            "storyboard": {
+                "staff": [
+                    "미우라 유이"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "미우라 유이"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "전설의 시작",
+            "storyboard": {
+                "staff": [
+                    "미우라 유이"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "칸자키 유지"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "운명 공동체",
+            "storyboard": {
+                "staff": [
+                    "사노 타카유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사노 타카유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "우리의 싸움",
+            "storyboard": {
+                "staff": [
+                    "시미즈 히사토시"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "후지시로 사키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "이 세상에 하나뿐인 무기",
+            "storyboard": {
+                "staff": [
+                    "아오시마 코키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시모토 고타"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "마신",
+            "storyboard": {
+                "staff": [
+                    "사노 타카유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "아마노 지유"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "세피로보다 소중한 것",
+            "storyboard": {
+                "staff": [
+                    "니시자와 치에"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "니시자와 치에",
+                    "박성후"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "진정한 마법기사",
+            "storyboard": {
+                "staff": [
+                    "나카하라 레이",
+                    "사노 타카유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "요시모토 고타"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "이루어질 수 없는 꿈",
+            "storyboard": {
+                "staff": [
+                    "사노 타카유키"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "사노 타카유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "ゆずれない願い",
+            "storyboard": {
+                "staff": [
+                    "미우라 유이"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "미우라 유이"
+                ]
+            }
+        }
+    ],
+        "53913": [
+        {
+            "episode no": "제1화",
+            "episode title": "하늘에 떠 있는 건 섬이었습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "시미즈 카즈노부"
+                ]
+            }
+        },
+        {
+            "episode no": "제2화",
+            "episode title": "장 두비는 우수했습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "ツァン頼芝"
+                ]
+            }
+        },
+        {
+            "episode no": "제3화",
+            "episode title": "언데드는 단단했습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마모토 에이"
+                ]
+            }
+        },
+        {
+            "episode no": "제4화",
+            "episode title": "사령의 왕은 절망적이었습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코마이 카츠유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제5화",
+            "episode title": "헤어질 때는 웃는 얼굴이었습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "니시야마 유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제6화",
+            "episode title": "처음 간 모래사장은 소금 맛이었습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "桃江浩"
+                ]
+            }
+        },
+        {
+            "episode no": "제7화",
+            "episode title": "바다의 마수는 너무 컸습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "노사카 가쿠야"
+                ]
+            }
+        },
+        {
+            "episode no": "제8화",
+            "episode title": "해양국가는 복잡했습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "코마이 카츠유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제9화",
+            "episode title": "구출 작전은 예상밖이었습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "니시야마 유키"
+                ]
+            }
+        },
+        {
+            "episode no": "제10화",
+            "episode title": "왕녀의 말이 계기였습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "야마모토 에이"
+                ]
+            }
+        },
+        {
+            "episode no": "제11화",
+            "episode title": "스승님의 천적은 검이었습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": [
+                    "ツァン頼芝"
+                ]
+            }
+        },
+        {
+            "episode no": "제12화",
+            "episode title": "최후의 만찬은 카레였습니다",
+            "storyboard": {
+                "staff": [
+                    "이시히라 신지"
+                ]
+            },
+            "episode director": {
+                "staff": []
+            }
+        }
     ]
 }

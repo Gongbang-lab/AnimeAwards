@@ -42,6 +42,9 @@
         .saved-row:last-child { border-bottom: 0; }
         .saved-head { position: sticky; top: 0; background: #f8fafc; font-weight: 700; color: #64748b; }
         .empty { padding: 18px; color: #64748b; text-align: center; }
+        .library-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+        .library-heading h2 { margin-bottom:0; }
+        .catalog-toggle-btn { flex:none; padding:8px 12px; background:#eef2ff; color:var(--primary); }
         pre { background: #1e293b; color: #e2e8f0; padding: 18px; border-radius: 10px; max-height: 360px; overflow: auto; font-size: 12px; line-height: 1.5; white-space: pre; }
         @media(max-width:650px) { body { padding: 12px; } .card { padding: 16px; } .id-row { align-items: stretch; flex-direction: column; } .saved-row { grid-template-columns: 70px 1fr; } .saved-row span:nth-child(3), .saved-row span:nth-child(4) { grid-column: 2; } }
     </style>
@@ -56,9 +59,14 @@
 
     <div class="collector-layout">
     <section class="card collector-library">
-        <h2>저장된 작품 · 마지막 에피소드</h2>
-        <p class="info-text">카드를 누르면 해당 작품의 에피소드를 수정하거나 추가할 수 있습니다. 마지막 화수는 숫자 회차 중 가장 큰 값입니다. 변경 내용은 복사 후 원본 파일에 반영해주세요.</p>
-        <div id="episode-catalog" class="saved-catalog"></div>
+        <div class="library-heading">
+            <h2>저장된 작품 · 마지막 에피소드</h2>
+            <button id="toggle-episode-catalog" class="catalog-toggle-btn" type="button" aria-expanded="true" aria-controls="episode-catalog-panel">접기</button>
+        </div>
+        <div id="episode-catalog-panel">
+            <p class="info-text">animeData.js의 전체 작품 목록입니다. 저장된 회차가 있으면 마지막 회차를 표시합니다. 카드를 누르면 해당 ID의 에피소드를 수정하거나 추가할 수 있습니다.</p>
+            <div id="episode-catalog" class="saved-catalog"></div>
+        </div>
     </section>
     <div class="collector-editor">
     <div class="card">
@@ -124,7 +132,6 @@
     let currentAnimeId = '';
     let editingEpisode = null;
     let episodeCatalog = null;
-    const animeTitles = new Map((typeof CollectorYear.data.AnimeCatalog !== 'undefined' && Array.isArray(CollectorYear.data.AnimeCatalog) ? CollectorYear.data.AnimeCatalog : []).map(item => [String(item.id), item.title]));
 
     function lastEpisode(episodes) {
         let last = null, highest = -Infinity;
@@ -408,23 +415,70 @@
     }
     episodeCatalog = createSavedCatalog({
         host: document.getElementById('episode-catalog'),
-        records: () => Object.entries(episodeData || {}).map(([id, data]) => {
-            const episodes = Array.isArray(data) ? data : [];
-            const last = lastEpisode(episodes);
-            return {
-                key: id, title: animeTitles.get(id) || `작품 ID ${id}`,
-                quarters: typeof CollectorYear.data.AnimeCatalog !== 'undefined' && Array.isArray(CollectorYear.data.AnimeCatalog)
-                    ? CollectorYear.data.AnimeCatalog.filter(item => String(item.id) === id).flatMap(item => getCatalogQuarters(item.quarter)) : [],
-                meta: `ID ${id} · 저장된 에피소드 ${episodes.length}개`,
-                lines: [last ? `${last['episode no'] || '회차 미지정'} : ${last['episode title'] || '제목 미지정'}` : '저장된 에피소드 없음'],
-                selected: currentAnimeId === id
-            };
-        }).sort((a, b) => a.title.localeCompare(b.title, 'ko', { numeric: true })),
+        searchLabel: '애니메이션 목록 검색',
+        records: () => {
+            const animeById = new Map();
+            const animeRecords = Array.isArray(CollectorYear.data.AnimeCatalog) ? CollectorYear.data.AnimeCatalog : [];
+            animeRecords.forEach(anime => {
+                const id = String(anime?.id ?? '').trim();
+                if (!id) return;
+                const quarters = getCatalogQuarters(anime.quarter);
+                const existing = animeById.get(id);
+                if (existing) {
+                    existing.quarters = [...new Set([...existing.quarters, ...quarters])];
+                } else {
+                    animeById.set(id, {
+                        key: id,
+                        title: String(anime.title || `작품 ID ${id}`),
+                        quarters,
+                        meta: '',
+                        selected: false
+                    });
+                }
+            });
+
+            const records = [...animeById.values()].map(item => {
+                const episodes = Array.isArray(episodeData?.[item.key]) ? episodeData[item.key] : [];
+                const last = lastEpisode(episodes);
+                return {
+                    ...item,
+                    meta: `ID ${item.key} · 저장된 에피소드 ${episodes.length}개`,
+                    lines: [last ? `${last['episode no'] || '회차 미지정'} : ${last['episode title'] || '제목 미지정'}` : '저장된 에피소드 없음'],
+                    selected: currentAnimeId === item.key
+                };
+            });
+
+            // animeData에 빠진 ID가 있어도 기존 EP 데이터 항목은 목록에서 유지합니다.
+            for (const [id, data] of Object.entries(episodeData || {})) {
+                if (animeById.has(id)) continue;
+                const episodes = Array.isArray(data) ? data : [];
+                const last = lastEpisode(episodes);
+                records.push({
+                    key: id,
+                    title: `작품 ID ${id}`,
+                    quarters: [],
+                    meta: `ID ${id} · 저장된 에피소드 ${episodes.length}개 · animeData 미등록`,
+                    lines: [last ? `${last['episode no'] || '회차 미지정'} : ${last['episode title'] || '제목 미지정'}` : '저장된 에피소드 없음'],
+                    selected: currentAnimeId === id
+                });
+            }
+
+            return records.sort((a, b) => a.title.localeCompare(b.title, 'ko', { numeric: true }));
+        },
         onSelect: id => {
             document.getElementById('animeId').value = id;
             searchAnime();
             if (currentAnimeId === id) document.getElementById('saved-episodes-card').scrollIntoView({ block: 'start' });
         }
+    });
+
+    const catalogPanel = document.getElementById('episode-catalog-panel');
+    const catalogToggle = document.getElementById('toggle-episode-catalog');
+    catalogToggle.addEventListener('click', () => {
+        const expanded = catalogToggle.getAttribute('aria-expanded') === 'true';
+        catalogToggle.setAttribute('aria-expanded', String(!expanded));
+        catalogPanel.hidden = expanded;
+        catalogToggle.textContent = expanded ? '펼치기' : '접기';
     });
 
 </script>
