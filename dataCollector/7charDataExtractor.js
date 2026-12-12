@@ -33,6 +33,7 @@ let animeData = null;
 let characterItems = [];
 let characterCatalog = null;
 let selectedMalId = null;
+let selectedSearch = null;
 let searchController = null;
 let searchVersion = 0;
 let deletedCharacterIds = new Set();
@@ -109,7 +110,7 @@ function showEditor() {
 
 function setRefreshBusy(busy) {
   const button = document.getElementById('refreshBtn');
-  button.disabled = busy || !selectedMalId;
+  button.disabled = busy || !selectedSearch;
   button.textContent = busy ? '조회 중…' : '최신 조회';
 }
 
@@ -182,25 +183,9 @@ async function requestAniList(query, variables, signal) {
   }
 }
 
-// The catalog and CharacterData use MAL anime IDs; characterId is an AniList ID.
-async function fetchByMalId({ refresh = false } = {}) {
-  const malId = Number(document.getElementById('idInput').value);
-  if (!Number.isSafeInteger(malId) || malId <= 0 || malId > 2147483647) {
-    setStatus('유효한 MAL ID를 입력해주세요.', true);
-    return;
-  }
-  saveCurrentDraft();
-  searchController?.abort();
-  const controller = new AbortController();
-  searchController = controller;
-  const version = ++searchVersion;
-  resetEditor();
+function restoreSavedWork(malId, catalogEntry, savedWork, draft) {
   selectedMalId = String(malId);
-  characterCatalog?.render();
-  const catalogEntry = animeByMalId.get(String(malId));
-  const savedWork = savedByMalId.get(String(malId));
-  const draft = workDrafts.get(String(malId));
-  document.getElementById('currentTitle').textContent = catalogEntry?.title || `MAL ID ${malId}`;
+  document.getElementById('currentTitle').textContent = catalogEntry?.title || savedWork?.title || `MAL ID ${malId}`;
   const quarters = getCatalogQuarters(catalogEntry?.quarter);
   const quarterInput = document.getElementById('quarterSelect');
   if (quarters.length && !quarters.includes(quarterInput.value.replace('Q', '') + '분기')) {
@@ -219,8 +204,52 @@ async function fetchByMalId({ refresh = false } = {}) {
       .map(character => savedCharacterItem(character, malId, '저장된 캐릭터'));
   }
   document.getElementById('yearInput').value = CollectorYear.year;
-  if (animeData) {
-    showEditor();
+  if (animeData) showEditor();
+}
+
+function fetchByMalId({ refresh = true } = {}) {
+  return fetchByIdentifier('mal', document.getElementById('idInput').value, { refresh });
+}
+
+function fetchByAniListId() {
+  return fetchByIdentifier('anilist', document.getElementById('aniListIdInput').value, { refresh: true });
+}
+
+function refreshCurrentSearch() {
+  if (!selectedSearch) return;
+  if (selectedSearch.mode === 'mal') document.getElementById('idInput').value = selectedSearch.id;
+  else document.getElementById('aniListIdInput').value = selectedSearch.id;
+  return fetchByIdentifier(selectedSearch.mode, selectedSearch.id, { refresh: true });
+}
+
+// The project links works by MAL ID, while characterId is an AniList ID.
+async function fetchByIdentifier(mode, rawId, { refresh = false } = {}) {
+  const isAniList = mode === 'anilist';
+  const lookupId = Number(rawId);
+  const idLabel = isAniList ? 'AniList ID' : 'MAL ID';
+  if (!Number.isSafeInteger(lookupId) || lookupId <= 0 || lookupId > 2147483647) {
+    setStatus(`유효한 ${idLabel}를 입력해주세요.`, true);
+    return;
+  }
+  saveCurrentDraft();
+  searchController?.abort();
+  const controller = new AbortController();
+  searchController = controller;
+  const version = ++searchVersion;
+  resetEditor();
+  selectedSearch = { mode, id: String(lookupId) };
+  selectedMalId = isAniList ? null : String(lookupId);
+  characterCatalog?.render();
+  let catalogEntry = isAniList ? null : animeByMalId.get(String(lookupId));
+  let savedWork = isAniList ? null : savedByMalId.get(String(lookupId));
+  let draft = isAniList ? null : workDrafts.get(String(lookupId));
+  if (isAniList) {
+    document.getElementById('currentTitle').textContent = `AniList ID ${lookupId}`;
+  } else {
+    restoreSavedWork(lookupId, catalogEntry, savedWork, draft);
+  }
+  document.getElementById('yearInput').value = CollectorYear.year;
+  if (!isAniList && animeData) {
     if (!refresh) {
       setRefreshBusy(false);
       setStatus(`${draft ? '편집 중인' : '저장된'} 캐릭터 ${characterItems.length}명을 불러왔습니다. 새 캐릭터를 찾으려면 최신 조회를 눌러주세요.`);
@@ -229,9 +258,10 @@ async function fetchByMalId({ refresh = false } = {}) {
   }
   setRefreshBusy(true);
 
+  const lookupField = isAniList ? 'id: $lookupId' : 'idMal: $lookupId';
   const query = `
-    query($idMal: Int, $page: Int) {
-      Media(idMal: $idMal, type: ANIME) {
+    query($lookupId: Int, $page: Int) {
+      Media(${lookupField}, type: ANIME) {
         id idMal
         title { romaji }
         startDate { year }
@@ -254,17 +284,35 @@ async function fetchByMalId({ refresh = false } = {}) {
     let mediaMeta;
     while (hasNextPage) {
       setStatus(`⏳ 데이터 조회 중... (페이지 ${page})`);
-      const json = await requestAniList(query, { idMal: malId, page }, controller.signal);
+      const json = await requestAniList(query, { lookupId, page }, controller.signal);
       if (version !== searchVersion) return;
       if (json.errors?.length) throw new Error(json.errors.map(error => error.message).join(' / '));
       const media = json.data?.Media;
-      if (!media || Number(media.idMal) !== malId) throw new Error('애니메이션을 찾을 수 없습니다. MAL ID를 확인해주세요.');
+      if (!media || (isAniList ? Number(media.id) !== lookupId : Number(media.idMal) !== lookupId)) {
+        throw new Error(`애니메이션을 찾을 수 없습니다. ${idLabel}를 확인해주세요.`);
+      }
+      if (isAniList && page === 1) {
+        const resolvedMalId = Number(media.idMal);
+        if (!Number.isSafeInteger(resolvedMalId) || resolvedMalId <= 0) {
+          throw new Error(`AniList ID ${lookupId}는 찾았지만 연결된 MAL ID가 없습니다. 현재 캐릭터 데이터 구조는 작품을 MAL ID로 연결하므로 이 작품은 내보낼 수 없습니다.`);
+        }
+        catalogEntry = animeByMalId.get(String(resolvedMalId));
+        savedWork = savedByMalId.get(String(resolvedMalId));
+        draft = workDrafts.get(String(resolvedMalId));
+        restoreSavedWork(resolvedMalId, catalogEntry, savedWork, draft);
+        characterCatalog?.render();
+      }
       if (!Array.isArray(media.characters?.edges)) throw new Error('캐릭터 목록을 읽지 못했습니다. 다시 검색해주세요.');
       mediaMeta = { id: media.id, idMal: media.idMal, title: media.title, year: media.startDate?.year };
       allEdges.push(...media.characters.edges);
       hasNextPage = !!media.characters.pageInfo?.hasNextPage;
       if (hasNextPage && page >= 20) throw new Error('조회 페이지 한도를 초과했습니다. 일부 데이터만 저장하지 않도록 검색을 중단했습니다.');
       page++;
+    }
+
+    const workMalId = Number(mediaMeta?.idMal);
+    if (!Number.isSafeInteger(workMalId) || workMalId <= 0) {
+      throw new Error('작품에 연결된 MAL ID를 확인할 수 없어 기존 데이터 형식으로 저장할 수 없습니다.');
     }
 
     // Capture edits/deletions made while the request was running before merging.
@@ -293,7 +341,7 @@ async function fetchByMalId({ refresh = false } = {}) {
       seen.add(String(node.id));
       if (saved) restoredCount++;
       items.push({
-        characterId: node.id, animeId: malId, cvId,
+        characterId: node.id, animeId: workMalId, cvId,
         engName: previous?.engName || node.name?.full || String(node.id),
         korName: typeof saved?.name === 'string' ? saved.name : node.name?.native || node.name?.full || '',
         gender: normalizeGender(saved?.gender ?? node.gender),
@@ -309,14 +357,15 @@ async function fetchByMalId({ refresh = false } = {}) {
       const characterId = Number(saved.characterId);
       if (!Number.isSafeInteger(characterId) || characterId <= 0) continue;
       keptCount++;
-      items.push(savedCharacterItem(saved, malId, '기존 정보 유지 · API 조회 없음', previousItems.get(key)));
+      items.push(savedCharacterItem(saved, workMalId, '기존 정보 유지 · API 조회 없음', previousItems.get(key)));
     }
-    animeData = { ...mediaMeta, outputTitle: savedWork?.title || mediaMeta.title?.romaji || catalogEntry?.title || '' };
+    animeData = { ...mediaMeta, idMal: workMalId, outputTitle: savedWork?.title || mediaMeta.title?.romaji || catalogEntry?.title || '' };
     characterItems = items;
     document.getElementById('yearInput').value = CollectorYear.year;
     document.getElementById('currentTitle').textContent = catalogEntry?.title || animeData.outputTitle;
     showEditor();
-    setStatus(`✅ ${items.length}명 로드 · 기존 ${restoredCount}명 반영 · 신규 ${items.length - restoredCount - keptCount}명`
+    setStatus(`${isAniList ? `✅ AniList ID ${lookupId} → MAL ID ${mediaMeta.idMal} · ` : '✅ '}`
+      + `${items.length}명 로드 · 기존 ${restoredCount}명 반영 · 신규 ${items.length - restoredCount - keptCount}명`
       + (keptCount ? ` · API 미조회 기존 ${keptCount}명 유지` : '')
       + (excludedCount ? ` · 성우 정보 없음 ${excludedCount}명 제외` : ''));
   } catch (error) {
@@ -481,8 +530,24 @@ characterCatalog = createSavedCatalog({
     };
   }).sort((a, b) => a.title.localeCompare(b.title, 'ko', { numeric: true })),
   onSelect: (id, quarter) => {
+    saveCurrentDraft();
+    searchController?.abort();
+    searchController = null;
+    searchVersion++;
+    selectedSearch = null;
+    resetEditor();
     document.getElementById('idInput').value = id;
+    selectedMalId = String(id);
     if (/^[1-4]분기$/.test(quarter)) document.getElementById('quarterSelect').value = 'Q' + quarter[0];
-    fetchByMalId();
+    restoreSavedWork(id, animeByMalId.get(String(id)), savedByMalId.get(String(id)), workDrafts.get(String(id)));
+    setRefreshBusy(false);
+    characterCatalog?.render();
+    setStatus(animeData
+      ? `작품을 선택했습니다. 저장된 캐릭터 ${characterItems.length}명을 불러왔습니다. 최신 AniList 데이터를 보려면 검색 방식을 선택하세요.`
+      : `작품을 선택했습니다. MAL로 검색하거나 AniList ID를 입력한 뒤 AniList로 검색하세요.`);
+    if (!animeData) {
+      document.getElementById('currentTitle').textContent = animeByMalId.get(String(id))?.title || `MAL ID ${id}`;
+      document.getElementById('charList').textContent = '검색 방식을 선택하면 캐릭터 목록이 여기에 표시됩니다.';
+    }
   }
 });

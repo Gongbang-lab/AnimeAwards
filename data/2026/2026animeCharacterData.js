@@ -10199,12 +10199,20 @@ var CharacterData_2026 = [
       "img": "image/charimg/2026/Q1/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_1st_STAGE/Diego_Brando.webp"
     },
     {
-      "characterId": 23651,
-      "name": "루시 스틸",
-      "gender": "female",
-      "cvId": 119331,
-      "cv": "타카하시 리에",
-      "img": "image/charimg/2026/Q1/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_1st_STAGE/Lucy_Steel.webp"
+      "characterId": 28990,
+      "name": "마운틴 팀",
+      "gender": "male",
+      "cvId": 96489,
+      "cv": "마에노 토모아키",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Mountain_Tim.jpg"
+    },
+    {
+      "characterId": 20147,
+      "name": "퍼니 밸런타인",
+      "gender": "male",
+      "cvId": 95002,
+      "cv": "스기타 토모카즈",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Funny_Valentine.jpg"
     },
     {
       "characterId": 23652,
@@ -10213,6 +10221,14 @@ var CharacterData_2026 = [
       "cvId": 95720,
       "cv": "미야케 켄타",
       "img": "image/charimg/2026/Q1/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_1st_STAGE/Steven_Steel.webp"
+    },
+    {
+      "characterId": 23651,
+      "name": "루시 스틸",
+      "gender": "female",
+      "cvId": 119331,
+      "cv": "타카하시 리에",
+      "img": "image/charimg/2026/Q1/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_1st_STAGE/Lucy_Steel.webp"
     },
     {
       "characterId": 28967,
@@ -10229,6 +10245,118 @@ var CharacterData_2026 = [
       "cvId": 105273,
       "cv": "마츠다 켄이치로",
       "img": "image/charimg/2026/Q1/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_1st_STAGE/Pocoloco.webp"
+    },
+    {
+      "characterId": 172167,
+      "name": "미세스 로빈슨",
+      "gender": "male",
+      "cvId": 175016,
+      "cv": "후쿠니시 마사야",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Mrs._Robinson.jpg"
+    },
+    {
+      "characterId": 172166,
+      "name": "안드레 붐붐",
+      "gender": "male",
+      "cvId": 115096,
+      "cv": "나카지마 요시키",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Andre_Boom_Boom.jpg"
+    },
+    {
+      "characterId": 172175,
+      "name": "L.A. 붐붐",
+      "gender": "male",
+      "cvId": 154355,
+      "cv": "시오야 후미요시",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/L._A._Boom_Boom.jpg"
+    },
+    {
+      "characterId": 172184,
+      "name": "벤저민 붐붐",
+      "gender": "male",
+      "cvId": 102914,
+      "cv": "사이토 지로",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Benjamin_Boom_Boom.jpg"
+    },
+    {
+      "characterId": 157251,
+      "name": "오예코모바",
+      "gender": "male",
+      "cvId": 95016,
+      "cv": "스기야마 노리아키",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Oyecomova.jpg"
+    },
+    {
+      "characterId": 172178,
+      "name": "프리츠 폰 슈트로하임",
+      "gender": "male",
+      "cvId": 95229,
+      "cv": "이마루오카 아츠시",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Fritz_von_Stroheim.jpg"
+    },
+    {
+      "characterId": 167880,
+      "name": "포크 파이 해트 꼬마",
+      "gender": "male",
+      "cvId": 105094,
+      "cv": "후쿠시마 준",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Pork_Pie_Hat_Kozou.jpg"
+    },
+    {
+      "characterId": 130205,
+      "name": "퍼디난드 박사",
+      "gender": "male",
+      "cvId": 95792,
+      "cv": "타치바나 신노스케",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Ferdinand_Hakase.jpg"
+    },
+    {
+      "characterId": 23650,
+      "name": "핫 팬츠",
+      "gender": "female",
+      "cvId": 102263,
+      "cv": "히카사 요코",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Hot_Pants.jpg"
+    },
+    {
+      "characterId": 172179,
+      "name": "디에고 브란도의 어머니",
+      "gender": "female",
+      "cvId": 95671,
+      "cv": "테라사키 유카",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Diego_no_Haha.jpg"
+    },
+    {
+      "characterId": 139789,
+      "name": "그레고리오 체펠리",
+      "gender": "male",
+      "cvId": 95157,
+      "cv": "토비타 노부오",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Gregorio_Zeppeli.jpg"
+    },
+    {
+      "characterId": 172180,
+      "name": "나폴리의 귀족",
+      "gender": "male",
+      "cvId": 95945,
+      "cv": "호시노 미츠아키",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Neapolitan_no_Kizoku.jpg"
+    },
+    {
+      "characterId": 172172,
+      "name": "체펠리 부인",
+      "gender": "female",
+      "cvId": 95170,
+      "cv": "미나구치 유코",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Zeppeli_Fujin.jpg"
+    },
+    {
+      "characterId": 411817,
+      "name": "마르크",
+      "gender": "male",
+      "cvId": 121821,
+      "cv": "이와미 마나카",
+      "img": "image/charimg/2026/Q4/JoJo_no_Kimyou_na_Bouken_Steel_Ball_Run_-_2nd_&_3rd_STAGE/Marco.jpg"
     },
     {
       "characterId": 172169,
