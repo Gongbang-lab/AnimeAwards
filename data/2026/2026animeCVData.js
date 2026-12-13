@@ -1777,8 +1777,8 @@ var CharacterVoiceData_2026 = [
   },
   {
     "id": 95407,
-    "name": "산페이 유코a",
-    "cvimg": "image/cvimg/산페이 유코a.webp",
+    "name": "산페이 유코",
+    "cvimg": "image/cvimg/산페이 유코.webp",
     "gender": "female"
   },
   {

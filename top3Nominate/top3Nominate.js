@@ -294,9 +294,9 @@ function updateStep2UI() {
             card.setAttribute('data-rank', rankName);
             
             overlay.textContent = rankName;
-            badge.style.opacity = "0"; 
+            if (badge) badge.style.opacity = "0";
         } else {
-            badge.style.opacity = "1";
+            if (badge) badge.style.opacity = "1";
         }
     });
     

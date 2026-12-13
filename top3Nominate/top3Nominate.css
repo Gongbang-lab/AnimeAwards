@@ -90,10 +90,6 @@ body {
     display:flex; /* Step 2에서 선택될 때만 중앙 텍스트 노출 */
     opacity:1;
 }
-#step2-grid .card.selected img {
-    filter:brightness(0.3); /* 이미지를 어둡게 */
-    transition:filter 0.3s ease;
-}
 .card-badge {
     position:absolute; top:6px; right:6px;
     background:rgba(0,0,0,0.7); color:var(--gold);

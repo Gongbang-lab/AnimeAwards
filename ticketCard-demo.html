@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anime Awards · Ticket Card Demo</title>
+  <link rel="stylesheet" href="ticketCard.css">
+  <style>
+    body { margin: 0; padding: 36px 22px 56px; background: var(--ticket-bg); color: var(--ticket-gold); font-family: inherit; }
+    .demo-shell { width: min(100%, 1200px); margin: 0 auto; }
+    .demo-heading { margin: 0 0 8px; font-size: clamp(22px, 4vw, 34px); font-weight: 600; }
+    .demo-copy { margin: 0 0 28px; color: var(--ticket-gold-dim); font-size: 14px; line-height: 1.6; }
+    .ticket-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(264px, 1fr)); align-items: start; gap: 24px; }
+    .demo-card { min-width: 0; }
+    .demo-caption { margin: 10px 0 0; color: var(--ticket-gold-dim); font-size: 12px; letter-spacing: .5px; }
+  </style>
+</head>
+<body>
+  <main class="demo-shell">
+    <h1 class="demo-heading">Anime Awards · 부문별 티켓 시안</h1>
+    <p class="demo-copy">세로 부문은 이미지 비율에 따라 높이가 달라지고, OP·ED·밈은 16:9 가로 티켓입니다. 첫 번째 OP는 선택 상태입니다. 밈 카드는 호버하거나 재생 버튼을 눌러 GIF 동작을 확인하세요. 이미지가 없는 후보는 타이포 카드로 표시됩니다.</p>
+    <section class="ticket-grid" id="ticket-grid" aria-label="부문별 후보 티켓 데모"></section>
+  </main>
+  <script src="ticketCard.js"></script>
+  <script>
+    function makeScene(width, height, accent = "#e0c070") {
+      const cx = width / 2;
+      const cy = height * 0.42;
+      const radius = Math.min(width, height) * 0.2;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}">
+        <defs><linearGradient id="scene" x2="0" y2="1"><stop stop-color="#0f3d33"/><stop offset="1" stop-color="#0f3d33"/></linearGradient></defs>
+        <rect width="${width}" height="${height}" fill="url(#scene)"/>
+        <circle cx="${width * 0.82}" cy="${height * 0.18}" r="${Math.min(width, height) * 0.23}" fill="${accent}" opacity=".4"/>
+        <path d="M0 ${height * 0.82} Q${width * 0.25} ${height * 0.62} ${width * 0.5} ${height * 0.8} T${width} ${height * 0.72} V${height} H0Z" fill="${accent}" opacity=".55"/>
+        <circle cx="${cx}" cy="${cy}" r="${radius}" fill="${accent}"/>
+        <path d="M${cx - radius * 1.7} ${height} Q${cx - radius * 1.5} ${cy + radius * .8} ${cx} ${cy + radius * .8} Q${cx + radius * 1.5} ${cy + radius * .8} ${cx + radius * 1.7} ${height}Z" fill="${accent}"/>
+      </svg>`;
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
+
+    const examples = [
+      { data: { id: 42, name: "기본 세로형 후보", workCount: 1, image: makeScene(320, 480) }, options: {}, caption: "기본 카드 · 이미지 2:3" },
+      { data: { id: 43, name: "이미지가 없는 기본 후보", workCount: 1, image: "" }, options: {}, caption: "이미지 없음 · 타이포 카드" },
+      { data: { id: 108, category: "opening", name: "별을 잇는 오프닝", workCount: 2, image: "dQw4w9WgXcQ" }, options: { selected: true, year: 2026, stampText: "VOTED" }, caption: "오프닝 · YouTube ID · 선택" },
+      { data: { id: 109, category: "opening", name: "바람을 부르는 오프닝", workCount: 1, image: "https://www.youtube.com/watch?v=9bZkp7q19f0" }, options: {}, caption: "오프닝 · YouTube URL" },
+      { data: { id: 110, category: "ending", name: "저녁의 엔딩", workCount: 1, image: "https://youtu.be/M7lc1UVf-VE" }, options: {}, caption: "엔딩 · YouTube URL" },
+      { data: { id: 221, category: "meme", name: "움직이는 밈 후보", workCount: 1, image: makeScene(480, 270), animatedImage: encodeURI("image/meme/나오야 마사지.gif") }, options: {}, caption: "밈 · 정지 이미지에서 GIF 재생" },
+      { data: { id: 305, category: "ost", name: "애니메이션 OST 앨범", workCount: 1, image: makeScene(360, 360) }, options: {}, caption: "OST · 이미지 1:1" },
+      { data: { id: 412, category: "studio", name: "스튜디오 이름", workCount: 3, image: makeScene(360, 360) }, options: {}, caption: "스튜디오 · 이미지 1:1" },
+      { data: { id: 526, category: "couple", name: "작품과 장면이 이어지는 베스트 커플 후보", workCount: 1, image: makeScene(400, 300) }, options: {}, caption: "베스트 커플 · 이미지 4:3" }
+    ];
+
+    const grid = document.getElementById("ticket-grid");
+    examples.forEach(example => {
+      const item = document.createElement("div");
+      item.className = "demo-card";
+      item.appendChild(createTicketCard(example.data, example.options));
+      const caption = document.createElement("p");
+      caption.className = "demo-caption";
+      caption.textContent = example.caption;
+      item.appendChild(caption);
+      grid.appendChild(item);
+    });
+  </script>
+</body>
+</html>

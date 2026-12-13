@@ -68,6 +68,9 @@
     }
     async function start() {
         try {
+            if (document.body.classList.contains('nominate-ui')) {
+                await load(new URL('ticketCard.js', root).href);
+            }
             const scripts = [...document.querySelectorAll('script[data-year-src], script[data-app-src]')];
             const modules = [];
             for (const entry of scripts) {

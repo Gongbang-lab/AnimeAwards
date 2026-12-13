@@ -174,6 +174,8 @@ function createSongCard(song) {
     const item = document.createElement("div");
     item.className = "song-card";
     item.dataset.selectionId = song.uniqueId;
+    item.dataset.candidateId = String(song.id);
+    item.dataset.ticketCategory = songNominateState.theme === "ending" ? "ending" : "opening";
 
     item.setAttribute('data-category', songNominateState.awardName);
     item.setAttribute('data-anime-id', song.title);
@@ -273,6 +275,8 @@ function renderSongStep2() {
     songNominateState.selectedItems.forEach(song => {
         const card = document.createElement("div");
         card.className = "step2-song-card";
+        card.dataset.candidateId = String(song.id);
+        card.dataset.ticketCategory = songNominateState.theme === "ending" ? "ending" : "opening";
 
         const displayQuarter = song.displayQuarter ? song.displayQuarter.replace("Q", "") : "";
 

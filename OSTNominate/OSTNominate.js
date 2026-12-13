@@ -27,9 +27,14 @@
     const record = ostById.get(String(anime.id));
     const albums = asArray(record?.albums).filter(album => asArray(album?.discs)
       .some(disc => asArray(disc?.tracks).some(track => String(track?.title || '').trim())));
-    if (!albums.length) return null;
-    return { ...anime, albums, thumbnail: albums[0].image || anime.thumbnail, composers: [...new Set(record.composers)] };
-  }).filter(Boolean);
+    return {
+      ...anime,
+      albums,
+      thumbnail: albums.find(album => album.image)?.image || anime.thumbnail,
+      composers: [...new Set(record?.composers || [])],
+      hasOstData: albums.length > 0
+    };
+  });
 
   function imagePath(value) {
     return NominateCommon.imageSource(value);
@@ -80,6 +85,7 @@
     document.getElementById("ost-modal-composer").textContent = anime.composers.join(", ") || "정보 없음";
     const grid = document.getElementById("ost-track-grid");
     const select = document.getElementById('ost-album-select');
+    select.onchange = null;
     select.replaceChildren(...anime.albums.map((album, index) => {
       const option = document.createElement('option');
       option.value = index;
@@ -87,6 +93,18 @@
       return option;
     }));
     document.getElementById('ost-album-picker').hidden = anime.albums.length < 2;
+    if (!anime.albums.length) {
+      image.onerror = () => { image.onerror = null; image.src = '../image/no-image.svg'; };
+      image.src = imagePath(anime.thumbnail);
+      image.alt = `${anime.title} 애니메이션 이미지`;
+      document.getElementById('ost-modal-release-date').textContent = '정보 없음';
+      const empty = document.createElement('p');
+      empty.className = 'ost-empty-state';
+      empty.textContent = '등록된 OST 앨범과 트랙 정보가 없습니다.';
+      grid.replaceChildren(empty);
+      modal.classList.remove('hidden');
+      return;
+    }
     function renderAlbum(index) {
       const album = anime.albums[index];
       image.onerror = () => { image.onerror = null; image.src = '../image/no-image.svg'; };
@@ -140,12 +158,15 @@
     image.alt = anime.title;
     image.loading = "lazy";
     image.onerror = () => { image.onerror = null; image.src = "../image/no-image.svg"; };
-    const badge = document.createElement("button");
-    badge.type = "button";
-    badge.className = "card-badge ost-listen-badge";
-    badge.textContent = "듣기";
-    badge.setAttribute("aria-label", `${anime.title} OST 듣기`);
-    badge.addEventListener("click", event => { event.stopPropagation(); openListenModal(anime); });
+    let badge = null;
+    if (anime.hasOstData) {
+      badge = document.createElement("button");
+      badge.type = "button";
+      badge.className = "card-badge ost-listen-badge";
+      badge.textContent = "듣기";
+      badge.setAttribute("aria-label", `${anime.title} OST 듣기`);
+      badge.addEventListener("click", event => { event.stopPropagation(); openListenModal(anime); });
+    }
     const info = document.createElement("div");
     info.className = "card-info";
     const title = document.createElement("div");
@@ -153,9 +174,11 @@
     title.textContent = anime.title;
     const composer = document.createElement("div");
     composer.className = "composer-title";
-    composer.textContent = anime.composers.join(", ") || "작곡가 정보 없음";
+    composer.textContent = anime.composers.join(", ") || (anime.hasOstData ? "작곡가 정보 없음" : "OST 정보 미등록");
     info.append(title, composer);
-    card.append(rate, image, badge, info);
+    card.append(rate, image);
+    if (badge) card.appendChild(badge);
+    card.appendChild(info);
     card.addEventListener("click", () => selectCard(anime, card));
     return card;
   }
@@ -214,9 +237,9 @@
     if (!eligibleWorks.length) {
       const empty = document.createElement("p");
       empty.className = "ost-empty-state";
-      empty.textContent = !Array.isArray(window.animeOSTData)
-        ? "OST 데이터를 불러오지 못했습니다. 데이터 파일의 animeOSTData_연도 변수 선언과 파일 로딩 상태를 확인해주세요."
-        : "현재 선택한 시즌에 등록된 OST 트랙이 없습니다.";
+      empty.textContent = !Array.isArray(window.AnimeList)
+        ? "애니메이션 데이터를 불러오지 못했습니다. AnimeCatalog_연도 데이터 파일과 로딩 상태를 확인해주세요."
+        : "현재 선택한 시즌에 표시할 애니메이션이 없습니다.";
       left.appendChild(empty);
     }
     window.NominateCommon.applyVoteBadges();

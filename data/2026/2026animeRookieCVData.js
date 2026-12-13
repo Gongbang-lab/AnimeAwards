@@ -147,7 +147,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 1464,
       "mediaExposure": 8
     },
-    "cvimg": "image/rookiecv/cv/HikaTsukishiro.jpg",
+    "cvimg": "image/rookiecv/cv/츠키시로 히카.webp",
     "characters": [
       {
         "animeTitle": "에리스의 성배",
@@ -1566,7 +1566,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 701,
       "mediaExposure": 6
     },
-    "cvimg": "image/rookiecv/cv/KannaNakamura.jpg",
+    "cvimg": "image/rookiecv/cv/나카무라 칸나.webp",
     "characters": [
       {
         "animeTitle": "사망 유희로 밥을 먹는다.",
@@ -1970,7 +1970,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 143,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/RyuuhoNagaoka.jpg",
+    "cvimg": "image/rookiecv/cv/RyuuhoNagaoka.webp",
     "characters": [
       {
         "animeTitle": "타몬 군 지금 어느 쪽?!",
@@ -2067,7 +2067,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 5022,
       "mediaExposure": 8
     },
-    "cvimg": "image/rookiecv/cv/KanaYuuki.jpg",
+    "cvimg": "image/rookiecv/cv/유우키 카나.webp",
     "characters": [
       {
         "animeTitle": "용사 파티에서 쫓겨난 다재무능",
@@ -2290,7 +2290,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 6,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/SouheiHorikane.jpg",
+    "cvimg": "image/rookiecv/cv/호리카네 소헤이.webp",
     "characters": [
       {
         "animeTitle": "뫼비우스 더스트",
@@ -2387,7 +2387,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 111,
       "mediaExposure": 8
     },
-    "cvimg": "image/rookiecv/cv/SahoShirasu.jpg",
+    "cvimg": "image/rookiecv/cv/시라스 사호.webp",
     "characters": [
       {
         "animeTitle": "에리스의 성배",
@@ -2692,7 +2692,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 39,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/NatsukoAbe.jpg",
+    "cvimg": "image/rookiecv/cv/아베 나츠코.webp",
     "characters": [
       {
         "animeTitle": "사망 유희로 밥을 먹는다.",
@@ -2970,7 +2970,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 24,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/KouBonkobara.jpg",
+    "cvimg": "image/rookiecv/cv/본코바라 코우.webp",
     "characters": [
       {
         "animeTitle": "용사 파티에서 쫓겨난 다재무능",
@@ -3211,7 +3211,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 979,
       "mediaExposure": 7
     },
-    "cvimg": "image/rookiecv/cv/NatsumiHaruse.jpg",
+    "cvimg": "image/rookiecv/cv/하루세 나츠미.webp",
     "characters": [
       {
         "animeTitle": "메달리스트 2기",
@@ -3573,7 +3573,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 7019,
       "mediaExposure": 10
     },
-    "cvimg": "image/rookiecv/cv/ShouKarino.jpg",
+    "cvimg": "image/rookiecv/cv/카리노 쇼.webp",
     "characters": [
       {
         "animeTitle": "악역 영애는 이웃나라 왕태자의 사랑을 듬뿍 받는다",
@@ -3656,7 +3656,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 443,
       "mediaExposure": 7
     },
-    "cvimg": "image/rookiecv/cv/SatoshiInomata.jpg",
+    "cvimg": "image/rookiecv/cv/이노마타 사토시.webp",
     "characters": [
       {
         "animeTitle": "어차피, 사랑하고 만다. 2기",
@@ -4209,7 +4209,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 269,
       "mediaExposure": 7
     },
-    "cvimg": "image/rookiecv/cv/HanaHishikawa.jpg",
+    "cvimg": "image/rookiecv/cv/히시카와 하나.webp",
     "characters": [
       {
         "animeTitle": "듀얼마스터즈 LOST ~망각의 태양~",
@@ -4404,7 +4404,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 12,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/TsukinoChikasada.jpg",
+    "cvimg": "image/rookiecv/cv/치카사다 츠키노.webp",
     "characters": [
       {
         "animeTitle": "지옥락 2기",
@@ -4556,7 +4556,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 42,
       "mediaExposure": 6
     },
-    "cvimg": "image/rookiecv/cv/RikoAono.jpg",
+    "cvimg": "image/rookiecv/cv/아오노 리코.webp",
     "characters": [
       {
         "animeTitle": "뒤에 있는 카무이 씨",
@@ -4616,7 +4616,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 39,
       "mediaExposure": 7
     },
-    "cvimg": "image/rookiecv/cv/NiinaHanamiya.jpg",
+    "cvimg": "image/rookiecv/cv/하나미야 니나.webp",
     "characters": [
       {
         "animeTitle": "러브 라이브! 하스노소라 여학원 스쿨 아이돌 클럽 Bloom Garden Party",
@@ -4740,7 +4740,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 10092,
       "mediaExposure": 6
     },
-    "cvimg": "image/rookiecv/cv/YuuHayashi.jpg",
+    "cvimg": "image/rookiecv/cv/하야시 유우.webp",
     "characters": [
       {
         "animeTitle": "#카나가와에 사는 엘프",
@@ -5424,7 +5424,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 90,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/YurinaAmami.jpg",
+    "cvimg": "image/rookiecv/cv/아마미 유리나.webp",
     "characters": [
       {
         "animeTitle": "용사형에 처함",
@@ -5549,7 +5549,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 74,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/YuukiUrushiyama.jpg",
+    "cvimg": "image/rookiecv/cv/우루시야마 유우키.webp",
     "characters": [
       {
         "animeTitle": "지옥락 2기",
@@ -5646,7 +5646,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 16133,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/YuusukeKobayashi.jpg",
+    "cvimg": "image/rookiecv/cv/코바야시 유스케.webp",
     "characters": [
       {
         "animeTitle": "지옥락 2기",
@@ -5902,7 +5902,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 733,
       "mediaExposure": 9
     },
-    "cvimg": "image/rookiecv/cv/ShionWakayama.jpg",
+    "cvimg": "image/rookiecv/cv/와카야마 시온.webp",
     "characters": [
       {
         "animeTitle": "사망 유희로 밥을 먹는다.",
@@ -6111,7 +6111,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 193,
       "mediaExposure": 7
     },
-    "cvimg": "image/rookiecv/cv/HiiroIshibashi.jpg",
+    "cvimg": "image/rookiecv/cv/이시바시 히이로.webp",
     "characters": [
       {
         "animeTitle": "개진전 사무라이 트루퍼",
@@ -6241,7 +6241,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 76,
       "mediaExposure": 7
     },
-    "cvimg": "image/rookiecv/cv/SaeHiratsuka.jpg",
+    "cvimg": "image/rookiecv/cv/히라츠카 사에.webp",
     "characters": [
       {
         "animeTitle": "【최애의 아이】 3기",
@@ -6449,7 +6449,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 3870,
       "mediaExposure": 11
     },
-    "cvimg": "image/rookiecv/cv/SaekoKamijou.jpg",
+    "cvimg": "image/rookiecv/cv/카미죠 사에코.webp",
     "characters": [
       {
         "animeTitle": "불꽃 소방대 3장",
@@ -6532,7 +6532,7 @@ var RookieCVData_2026 = {
       "maxCharacterFavourites": 850,
       "mediaExposure": 10
     },
-    "cvimg": "image/rookiecv/cv/CocoroOomori.jpg",
+    "cvimg": "image/rookiecv/cv/오오모리 코코로.webp",
     "characters": [
       {
         "animeTitle": "정반대의 너와 나",

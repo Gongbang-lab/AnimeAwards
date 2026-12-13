@@ -1,3 +1,5 @@
+@import url("./ticketCard.css");
+
 /* Shared nomination layout, controls and detail-dialog chrome.
    Page CSS owns only its unique data layout; shared measurements belong here. */
 .nominate-ui { --nav-height: 70px; font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif; }
@@ -35,17 +37,18 @@
 .nominate-ui .sidebar .action-buttons > .button-row { margin-top: 0; }
 /* Step 2 grids share widths by image ratio. Step 1 and detail grids keep their layouts. */
 .nominate-ui {
-  --final-card-min-width: 180px;
+  --final-card-min-width: 216px;
+  --ticket-grid-min-width: 216px;
   --final-grid-gap: 15px;
   --final-grid-padding: 20px;
   --final-grid-mobile-columns: repeat(2, minmax(0, 1fr));
 }
 .nominate-ui .content-area #step2-grid:has(> :is(.step2-char-card, .step2-cv-card, .step2-director-card)) {
-  --final-card-min-width: 160px;
+  --final-card-min-width: 192px;
 }
 .nominate-ui .content-area #step2-grid:has(> .step2-song-card),
 .nominate-ui .content-area .step2-meme-grid {
-  --final-card-min-width: 280px;
+  --final-card-min-width: 336px;
   --final-grid-mobile-columns: minmax(0, 1fr);
 }
 .nominate-ui .content-area :is(#step2-grid, #final-nominees-grid, #cards-container, .step2-meme-grid, .final-nominee-grid) {
@@ -66,6 +69,42 @@
   max-width: 100%;
   justify-self: stretch;
 }
+body.nominate-ui[data-ticket-page="cvnominate"],
+body.nominate-ui[data-ticket-page="studionominate"] { --ticket-grid-min-width: 192px; }
+body.nominate-ui[data-ticket-page="charnominate"] { --ticket-grid-min-width: 180px; }
+body.nominate-ui[data-ticket-page="cinemanominate"],
+body.nominate-ui[data-ticket-page="scriptwriternominate"] {
+  --ticket-grid-min-width: 240px;
+  --final-card-min-width: 240px;
+}
+body.nominate-ui[data-ticket-page="directornominate"] {
+  --ticket-grid-min-width: 240px;
+  --final-card-min-width: 240px;
+}
+body.nominate-ui[data-ticket-page="episodenominate"] {
+  --ticket-grid-min-width: 216px;
+  --final-card-min-width: 240px;
+}
+body.nominate-ui[data-ticket-page="directornominate"] .content-area #step2-grid { --final-card-min-width: 240px; }
+body.nominate-ui[data-ticket-page="charnominate"] { --final-card-min-width: 192px; }
+body.nominate-ui[data-ticket-page="cvnominate"] { --final-card-min-width: 192px; }
+body.nominate-ui[data-ticket-page="rookienominate"] {
+  --ticket-grid-min-width: 194px;
+  --final-card-min-width: 194px;
+}
+body.nominate-ui[data-ticket-page="memenominate"] { --final-card-min-width: 336px; }
+body.nominate-ui[data-ticket-page="songnominate"] {
+  --ticket-grid-min-width: 264px;
+  --final-card-min-width: 336px;
+}
+.nominate-ui .content-area :is(.day-content, .day-content-wrapper, .anime-content, .card-grid, .anime-card-grid, .accordion-inner-grid, .director-grid-view, .cinema-vote-grid, .movie-grid, .candidate-grid, .meme-vote-grid, .nominee-list) {
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--ticket-grid-min-width, 216px), 100%), 1fr)) !important;
+  align-items: start;
+}
+.nominate-ui[data-ticket-page="episodenominate"] .content-area .card-grid { --ticket-grid-min-width: 240px; }
+.nominate-ui[data-ticket-page="memenominate"] .content-area .meme-vote-grid:not(.step2-meme-grid) { --ticket-grid-min-width: 378px; }
+.nominate-ui[data-ticket-page="memenominate"] .content-area .step2-meme-grid { --final-card-min-width: 336px; }
+body.nominate-ui[data-ticket-page="bestcouplenominate"] .content-area .nominee-list { --ticket-grid-min-width: 302px; }
 @media (max-width: 600px) {
   .nominate-ui .content-area :is(#step2-grid, #final-nominees-grid, #cards-container, .step2-meme-grid, .final-nominee-grid) {
     grid-template-columns: var(--final-grid-mobile-columns) !important;
@@ -246,6 +285,300 @@
 }
 .nominate-ui .candidate-pool-table-wrap { min-height: 0; }
 .nominate-ui .candidate-pool-footer { grid-template-columns: 1fr; }
+
+/* Ticket layout for candidate cards. Keep page-specific card classes and handlers. */
+.nominate-ui .ticket-card {
+  display: flex !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  background: var(--ticket-bg) !important;
+  color: var(--ticket-gold) !important;
+  box-shadow: none !important;
+  text-align: left !important;
+  isolation: isolate;
+}
+.nominate-ui .ticket-card:hover {
+  transform: translateY(-4px) rotate(-.5deg) !important;
+  border-color: transparent !important;
+  background: var(--ticket-bg) !important;
+  box-shadow: none !important;
+}
+.nominate-ui .content-area .ticket-card {
+  border: 0 !important;
+  border-radius: 6px !important;
+  background: var(--ticket-bg) !important;
+  color: var(--ticket-gold) !important;
+  box-shadow: none !important;
+}
+.nominate-ui .ticket-card.selected,
+.nominate-ui .ticket-card.ticket-card--selected {
+  border: 0 !important;
+  background: var(--ticket-bg) !important;
+  color: var(--ticket-gold) !important;
+  box-shadow: none !important;
+}
+.nominate-ui .ticket-card__media > :not(.ticket-card__image-title):not(.ticket-card__info):not(.ticket-card__action-badge):not(.ticket-card__zoom-action):not(.rank-overlay) {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  aspect-ratio: auto !important;
+  overflow: hidden;
+  border: 0 !important;
+  border-radius: 0 !important;
+  object-fit: cover;
+}
+.nominate-ui .ticket-card__media :is(img, video) {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  aspect-ratio: auto !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  object-fit: cover !important;
+  filter: none !important;
+}
+.nominate-ui .ticket-card__stub > .rank-overlay {
+  position: static !important;
+  inset: auto !important;
+  grid-column: 1 / -1;
+  width: auto !important;
+  height: auto !important;
+  min-height: 0;
+  padding: 0 !important;
+  color: var(--ticket-gold) !important;
+  font-size: 14px !important;
+  line-height: 1.2;
+  text-align: right;
+  text-shadow: none;
+  pointer-events: none;
+}
+.nominate-ui .ticket-card[data-ticket-category="couple"] .ticket-card__media .couple-imgs {
+  display: flex !important;
+  align-items: stretch;
+}
+.nominate-ui .ticket-card[data-ticket-category="couple"] .ticket-card__media .couple-img-wrap {
+  position: relative !important;
+  inset: auto !important;
+  flex: 1 1 50%;
+  width: 50% !important;
+  height: 100% !important;
+  min-width: 0;
+}
+.nominate-ui .ticket-card[data-ticket-category="couple"] .ticket-card__media .couple-img-wrap img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+.nominate-ui .ticket-card__media :is(.play-overlay, .zoom-btn) {
+  position: absolute !important;
+  z-index: 5 !important;
+}
+.nominate-ui .ticket-card__media .ticket-card__action-badge {
+  position: absolute !important;
+  z-index: 6 !important;
+  top: 10px !important;
+  right: 10px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: calc(100% - 20px) !important;
+  padding: 5px 9px !important;
+  border: 1px solid var(--ticket-gold) !important;
+  border-radius: 3px !important;
+  background: var(--ticket-bg) !important;
+  color: var(--ticket-gold) !important;
+  font: inherit !important;
+  font-size: 12px !important;
+  line-height: 1.3 !important;
+  text-align: center !important;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.nominate-ui .ticket-card__media .ticket-card__action-badge:hover {
+  background: var(--ticket-gold) !important;
+  color: var(--ticket-bg) !important;
+}
+.nominate-ui .ticket-card__media .ticket-card__zoom-action {
+  z-index: 7 !important;
+}
+.nominate-ui .ticket-card .ticket-card__stub .ticket-card__title-strip {
+  position: static !important;
+  z-index: auto !important;
+  grid-column: 1 / -1;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  display: block !important;
+  box-sizing: border-box;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0;
+  min-height: 0;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none;
+}
+.nominate-ui .ticket-card .ticket-card__stub .ticket-card__title-strip .ticket-card__image-title {
+  position: static !important;
+  display: -webkit-box !important;
+  box-sizing: border-box;
+  width: 100% !important;
+  height: auto !important;
+  min-width: 0;
+  min-height: 0;
+  max-width: none !important;
+  max-height: calc(1.25em * 2) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--ticket-gold) !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  text-align: left !important;
+  text-shadow: none;
+  text-overflow: ellipsis;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+.nominate-ui .ticket-card__stub .ticket-card__name {
+  display: -webkit-box;
+  grid-column: 1 / -1;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 0;
+  max-height: calc(1.25em * 2);
+  margin: 0;
+  overflow: hidden;
+  color: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+.nominate-ui .ticket-card__stub .ticket-card__detail {
+  grid-column: 1 / -1;
+  min-width: 0;
+  color: var(--ticket-ink);
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.nominate-ui .ticket-card__work-count { grid-column: 1; }
+.nominate-ui .ticket-card .ticket-card__stub .card-badge {
+  position: static !important;
+  grid-column: 1;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0 !important;
+  overflow: hidden;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--ticket-ink) !important;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nominate-ui .ticket-card .ticket-card__stub button.card-badge {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--ticket-gold-dim);
+  text-underline-offset: 3px;
+}
+.nominate-ui .ticket-card__stub .ticket-card__stub-action {
+  position: static !important;
+  grid-column: 1 / -1;
+  justify-self: start;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  padding: 4px 8px !important;
+  border: 1px solid var(--ticket-gold-dim) !important;
+  border-radius: 3px !important;
+  background: transparent !important;
+  color: var(--ticket-ink) !important;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.nominate-ui .ticket-card .ticket-card__stub .card-selection-rate {
+  position: static !important;
+  inset: auto !important;
+  z-index: auto;
+  grid-column: 2;
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--ticket-ink) !important;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.nominate-ui .ticket-card > .ticket-card__stub > .personal-card-actions {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+.nominate-ui .ticket-card__inner-border { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .nominate-ui .ticket-card,
+  .nominate-ui .ticket-card:hover { transform: none !important; }
+}
 @media (max-width: 700px) {
   .nominate-ui .unified-modal-scroll { padding: 0 2px 4px; }
 }
