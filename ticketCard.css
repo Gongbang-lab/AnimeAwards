@@ -14,8 +14,6 @@
 .ticket-card {
   --ticket-paper: var(--ticket-bg);
   --ticket-ink: var(--ticket-gold);
-  --ticket-ink-dim: var(--ticket-gold-dim);
-  --ticket-border-dim: var(--ticket-gold-dim);
   --ticket-cut-y: 78%;
   position: relative;
   display: flex;
@@ -96,7 +94,6 @@
 .ticket-card__stub .ticket-card__title-strip {
   position: static;
   z-index: auto;
-  grid-column: 1 / -1;
   width: 100%;
   min-width: 0;
   pointer-events: none;
@@ -143,17 +140,10 @@
 .ticket-card__stub {
   position: relative;
   z-index: 2;
-  display: grid;
+  display: block;
   min-height: 62px;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 8px;
   box-sizing: border-box;
   padding: 10px 16px 14px;
-}
-
-.ticket-card[data-orientation="landscape"] .ticket-card__stub {
-  grid-template-columns: minmax(0, 1fr) auto;
 }
 
 .ticket-card--no-image[data-orientation="landscape"] .ticket-card__stub {
@@ -166,7 +156,7 @@
 
 .ticket-card .ticket-card__stub .card-badge {
   position: static;
-  grid-column: 1;
+  display: block;
   box-sizing: border-box;
   max-width: 100%;
   min-width: 0;
@@ -184,6 +174,11 @@
   text-align: left;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.ticket-card__stub > .episode-select {
+  display: block;
+  width: 100%;
 }
 
 .ticket-card__info {
@@ -239,6 +234,25 @@
   white-space: nowrap;
 }
 
+.ticket-card__inner-border {
+  position: absolute;
+  z-index: 4;
+  inset: 7px;
+  border: 1px solid var(--ticket-gold-dim);
+  border-radius: 3px;
+  pointer-events: none;
+  transition: border-color 0.2s ease;
+}
+
+.ticket-card:hover .ticket-card__inner-border {
+  border-color: var(--ticket-gold);
+}
+
+.ticket-card.selected .ticket-card__inner-border,
+.ticket-card.ticket-card--selected .ticket-card__inner-border {
+  border-color: var(--ticket-gold);
+}
+
 .ticket-card--stamp-animate .ticket-card__info {
   animation: ticket-stamp-in 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
 }
@@ -269,25 +283,6 @@
   line-height: 1;
   pointer-events: none;
   white-space: nowrap;
-}
-
-.ticket-card__inner-border {
-  position: absolute;
-  z-index: 4;
-  inset: 7px;
-  border: 1px solid var(--ticket-border-dim);
-  border-radius: 3px;
-  pointer-events: none;
-  transition: border-color 0.2s ease;
-}
-
-.ticket-card:hover .ticket-card__inner-border {
-  border-color: var(--ticket-ink);
-}
-
-.ticket-card.selected .ticket-card__inner-border,
-.ticket-card.ticket-card--selected .ticket-card__inner-border {
-  border-color: var(--ticket-gold);
 }
 
 .ticket-card__play {

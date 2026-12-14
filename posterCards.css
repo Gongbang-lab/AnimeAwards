@@ -38,8 +38,8 @@
 /* Episode controls stay below a full-width poster. */
 .poster-nomination .anime-item { padding: 0 0 15px; }
 .poster-nomination .anime-thumb-small { border-radius: 0; }
-.poster-nomination .anime-item > :not(img) { margin-left: 12px; margin-right: 12px; min-width: 0; }
-.poster-nomination .anime-item > select { width: calc(100% - 24px); }
+.poster-nomination .anime-item > :not(img) { min-width: 0; }
+.poster-nomination .anime-item > select { width: 100%; }
 @media (max-width: 600px) {
   .poster-nomination :is(.day-content, #step2-grid, .card-grid, .cinema-vote-grid, .level-2-content.open),
   .poster-works-director .director-works-grid,

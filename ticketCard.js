@@ -306,7 +306,9 @@
     });
     const originalChildren = [...card.children];
     const rate = card.querySelector(".card-selection-rate");
-    const info = card.querySelector(".card-info, .step2-card-info, .card-info-area, .couple-info");
+    const path = global.location.pathname.toLowerCase();
+    const isEpisodeCard = path.includes("episodenominate") && card.classList.contains("anime-item");
+    const info = card.querySelector(".card-info, .step2-card-info, .card-info-area, .couple-info, .anime-info");
     const badges = [...card.querySelectorAll(".card-badge")].filter(badge => !info?.contains(badge));
     const personalActions = info?.querySelector(".personal-card-actions") ?? null;
     if (personalActions) personalActions.remove();
@@ -340,7 +342,6 @@
 
     if (info) {
       if (titleNode) {
-        titleNode.classList.add("ticket-card__image-title");
         titleNode.title = titleNode.textContent.trim();
       }
       info.replaceChildren();
@@ -351,7 +352,6 @@
     media.className = "ticket-card__media";
     mediaNodes.forEach(node => media.appendChild(node));
 
-    const path = global.location.pathname.toLowerCase();
     const hasMedia = mediaNodes.length > 0;
     const preserveBadgeActions = /director|rookie|cvnominate|episodenominate/.test(path);
     const detailActions = badges.filter(badge => {
@@ -395,11 +395,14 @@
     stub.className = "ticket-card__stub ticket-stub";
     const titleBlock = document.createElement("div");
     titleBlock.className = `ticket-card__main${hasMedia ? " ticket-card__title-strip" : ""}`;
-    const imageTitle = titleNode ?? document.createElement("span");
-    if (!titleNode) imageTitle.textContent = name;
-    imageTitle.classList.add(hasMedia ? "ticket-card__image-title" : "ticket-card__name");
-    imageTitle.title = imageTitle.textContent.trim();
-    titleBlock.appendChild(imageTitle);
+    if (!isEpisodeCard) {
+      const imageTitle = titleNode ?? document.createElement("span");
+      if (!titleNode) imageTitle.textContent = name;
+      imageTitle.title = imageTitle.textContent.trim();
+      imageTitle.classList.remove("ticket-card__image-title", "ticket-card__name", "ticket-card__main", "ticket-card__title-strip");
+      imageTitle.classList.add(hasMedia ? "ticket-card__image-title" : "ticket-card__name");
+      titleBlock.appendChild(imageTitle);
+    }
     stub.appendChild(titleBlock);
     if (episodeDetail) {
       episodeDetail.classList.add("ticket-card__detail");
@@ -489,7 +492,7 @@
   function installTicketCardObserver() {
     if (!document.body?.classList.contains("nominate-ui") || typeof global.MutationObserver !== "function") return;
     document.body.dataset.ticketPage = global.location.pathname.split("/").filter(Boolean).at(-1)?.replace(/\.html$/i, "").toLowerCase() || "nominate";
-    const selector = ".card:not(.ticket-card), .song-card:not(.ticket-card), .step2-song-card:not(.ticket-card), .step2-original-card:not(.ticket-card), .step2-char-card:not(.ticket-card), .step2-cv-card:not(.ticket-card), .step2-director-card:not(.ticket-card), .anime-card:not(.ticket-card), .couple-card:not(.ticket-card), .ost-nominee-card:not(.ticket-card), .meme-card:not(.ticket-card)";
+    const selector = ".card:not(.ticket-card), .song-card:not(.ticket-card), .step2-song-card:not(.ticket-card), .step2-original-card:not(.ticket-card), .step2-char-card:not(.ticket-card), .step2-cv-card:not(.ticket-card), .step2-director-card:not(.ticket-card), .anime-item:not(.ticket-card), .anime-card:not(.ticket-card), .couple-card:not(.ticket-card), .ost-nominee-card:not(.ticket-card), .meme-card:not(.ticket-card)";
     const process = root => {
       if (!(root instanceof Element)) return;
       if (root.matches(selector)) decorateExistingTicketCard(root);

@@ -228,3 +228,4 @@ var AnimeMemeData_2026 = [
     "src2": "image/meme/마지막 스퍼트_2.mp4"
   }
 ];
+//"/c/Users/jjg39/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe" "./dataCollector/buildMemeThumbnails.py"
