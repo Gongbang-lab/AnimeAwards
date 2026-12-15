@@ -37,18 +37,15 @@
 .nominate-ui .sidebar .action-buttons > .button-row { margin-top: 0; }
 /* Step 2 grids share widths by image ratio. Step 1 and detail grids keep their layouts. */
 .nominate-ui {
-  --final-card-min-width: 260px;
-  --ticket-grid-min-width: 260px;
+  --final-card-min-width: 180px;
+  --ticket-grid-min-width: 180px;
   --final-grid-gap: 15px;
   --final-grid-padding: 20px;
   --final-grid-mobile-columns: minmax(0, 1fr);
 }
-.nominate-ui .content-area #step2-grid:has(> :is(.step2-char-card, .step2-cv-card, .step2-director-card)) {
-  --final-card-min-width: 230px;
-}
 .nominate-ui .content-area #step2-grid:has(> .step2-song-card),
 .nominate-ui .content-area .step2-meme-grid {
-  --final-card-min-width: 403px;
+  --final-card-min-width: 317px;
   --final-grid-mobile-columns: minmax(0, 1fr);
 }
 .nominate-ui .content-area :is(#step2-grid, #final-nominees-grid, #cards-container, .step2-meme-grid, .final-nominee-grid) {
@@ -69,41 +66,21 @@
   max-width: 100%;
   justify-self: stretch;
 }
-body.nominate-ui[data-ticket-page="cvnominate"],
-body.nominate-ui[data-ticket-page="studionominate"] { --ticket-grid-min-width: 230px; }
-body.nominate-ui[data-ticket-page="charnominate"] { --ticket-grid-min-width: 216px; }
-body.nominate-ui[data-ticket-page="cinemanominate"],
-body.nominate-ui[data-ticket-page="scriptwriternominate"] {
-  --ticket-grid-min-width: 288px;
-  --final-card-min-width: 288px;
-}
-body.nominate-ui[data-ticket-page="directornominate"] {
-  --ticket-grid-min-width: 288px;
-  --final-card-min-width: 288px;
-}
-body.nominate-ui[data-ticket-page="episodenominate"] {
-  --ticket-grid-min-width: 260px;
-  --final-card-min-width: 260px;
-}
-body.nominate-ui[data-ticket-page="directornominate"] .content-area #step2-grid { --final-card-min-width: 288px; }
-body.nominate-ui[data-ticket-page="charnominate"] { --final-card-min-width: 230px; }
-body.nominate-ui[data-ticket-page="cvnominate"] { --final-card-min-width: 230px; }
-body.nominate-ui[data-ticket-page="rookienominate"] {
-  --ticket-grid-min-width: 233px;
-  --final-card-min-width: 233px;
-}
-body.nominate-ui[data-ticket-page="memenominate"] { --final-card-min-width: 403px; }
-body.nominate-ui[data-ticket-page="songnominate"] {
-  --ticket-grid-min-width: 317px;
-  --final-card-min-width: 403px;
-}
 .nominate-ui .content-area :is(.day-content, .day-content-wrapper, .anime-content, .card-grid, .anime-card-grid, .accordion-inner-grid, .director-grid-view, .cinema-vote-grid, .movie-grid, .candidate-grid, .meme-vote-grid, .nominee-list) {
-  grid-template-columns: repeat(auto-fill, minmax(min(var(--ticket-grid-min-width, 260px), 100%), 1fr)) !important;
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--ticket-grid-min-width, 180px), 100%), 1fr)) !important;
   align-items: start;
 }
-.nominate-ui[data-ticket-page="memenominate"] .content-area .meme-vote-grid:not(.step2-meme-grid) { --ticket-grid-min-width: 454px; }
-.nominate-ui[data-ticket-page="memenominate"] .content-area .step2-meme-grid { --final-card-min-width: 403px; }
-body.nominate-ui[data-ticket-page="bestcouplenominate"] .content-area .nominee-list { --ticket-grid-min-width: 362px; }
+.nominate-ui .content-area .day-content:has(> .song-card) {
+  --ticket-grid-min-width: 317px;
+}
+.nominate-ui .content-area .day-content:has(> [data-ticket-category="opening"]),
+.nominate-ui .content-area .day-content:has(> [data-ticket-category="ending"]) {
+  --ticket-grid-min-width: 317px;
+}
+.nominate-ui .content-area .meme-vote-grid:not(.step2-meme-grid) {
+  --ticket-grid-min-width: 317px;
+}
+.nominate-ui .content-area .nominee-list { --ticket-grid-min-width: 362px; }
 @media (max-width: 600px) {
   .nominate-ui .content-area :is(#step2-grid, #final-nominees-grid, #cards-container, .step2-meme-grid, .final-nominee-grid) {
     grid-template-columns: var(--final-grid-mobile-columns) !important;

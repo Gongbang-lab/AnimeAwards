@@ -3639,7 +3639,7 @@ var animeDirectorData_2026 = [
   },
   {
     "director": "요시히라 \"Tady\" 타다히로",
-    "director_img": "image/staff/director/요시히라 \"Tady\" 타다히로.webp",
+    "director_img": "image/staff/director/요시히라 Tady 타다히로.webp",
     "works": [
       {
         "title": "TANK CHAIR -탱크체어-",

@@ -7281,7 +7281,7 @@ var CharacterVoiceData_2026 = [
     "id": 408985,
     "name": "무라타 유키",
     "cvimg": "image/cvimg/무라타 유키.webp",
-    "gender": "male"
+    "gender": "female"
   },
   {
     "id": 148029,
@@ -7465,14 +7465,14 @@ var CharacterVoiceData_2026 = [
   },
   {
     "id": 96521,
-    "name": "오타 신이치로",
-    "cvimg": "image/cvimg/오타 신이치로.webp",
+    "name": "오오타 신이치로",
+    "cvimg": "image/cvimg/오오타 신이치로.webp",
     "gender": "male"
   },
   {
     "id": 192961,
-    "name": "요시유키 마츠우라",
-    "cvimg": "image/cvimg/요시유키 마츠우라.webp",
+    "name": "마츠우라 요시유키",
+    "cvimg": "image/cvimg/마츠우라 요시유키.webp",
     "gender": "male"
   },
   {
