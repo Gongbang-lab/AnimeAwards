@@ -523,6 +523,7 @@ try {
 }
 ostCatalog = createSavedCatalog({
   host: $('#ost-catalog'), searchLabel: '전체 작품 검색',
+  expandSelectedGroups: false, preserveScroll: true,
   records: () => {
     const works = new Map(animeById);
     for (const record of bin) if (!works.has(String(record.id))) works.set(String(record.id), {id: record.id});

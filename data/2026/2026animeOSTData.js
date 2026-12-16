@@ -258,7 +258,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1877818322"
       }
     ]
   },
@@ -568,7 +569,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1890149428"
       }
     ]
   },
@@ -891,7 +893,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1871108926"
       }
     ]
   },
@@ -1172,7 +1175,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1880440345"
       }
     ]
   },
@@ -1459,7 +1463,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1881876730"
       }
     ]
   },
@@ -1506,7 +1511,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6780348079"
       }
     ]
   },
@@ -1906,7 +1912,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1878328202"
       }
     ]
   },
@@ -2241,7 +2248,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1884500331"
       }
     ]
   },
@@ -2540,7 +2548,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1866509468"
       }
     ]
   },
@@ -2833,7 +2842,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1878684618"
       }
     ]
   },
@@ -3101,7 +3111,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6784083385"
       }
     ]
   },
@@ -3387,7 +3398,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1863349834"
       }
     ]
   },
@@ -3721,7 +3733,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1884519869"
       }
     ]
   },
@@ -3888,7 +3901,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1880614055"
       }
     ]
   },
@@ -4145,7 +4159,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1864081063"
       }
     ]
   },
@@ -4652,7 +4667,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1890146659"
       }
     ]
   },
@@ -4908,7 +4924,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6785389803"
       }
     ]
   },
@@ -5123,7 +5140,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1881544064"
       }
     ]
   },
@@ -5452,7 +5470,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1881544213"
       }
     ]
   },
@@ -5601,7 +5620,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1889738202"
       }
     ]
   },
@@ -5648,7 +5668,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1882706063"
       }
     ]
   },
@@ -5869,7 +5890,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1886065490"
       },
       {
         "release_date": "2026-03-29",
@@ -6066,7 +6088,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1886065646"
       }
     ]
   },
@@ -6215,7 +6238,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1886067919"
       }
     ]
   },
@@ -6508,7 +6532,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1884790449"
       }
     ]
   },
@@ -6776,7 +6801,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781721422"
       }
     ]
   },
@@ -6925,7 +6951,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1875847124"
       }
     ]
   },
@@ -7392,7 +7419,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773834769"
       }
     ]
   },
@@ -7643,7 +7671,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781696907"
       }
     ]
   },
@@ -7863,7 +7892,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6768600711"
       }
     ]
   },
@@ -8198,7 +8228,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1882956501"
       }
     ]
   },
@@ -8467,7 +8498,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1872331193"
       }
     ]
   },
@@ -8814,7 +8846,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1863390143"
       }
     ]
   },
@@ -8981,7 +9014,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781957136"
       }
     ]
   },
@@ -9255,7 +9289,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1877842141"
       }
     ]
   },
@@ -9518,7 +9553,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1864130561"
       }
     ]
   },
@@ -9781,7 +9817,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6793438502"
       }
     ]
   },
@@ -10091,7 +10128,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1893563528"
       }
     ]
   },
@@ -10192,7 +10230,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1876741276"
       }
     ]
   },
@@ -10401,7 +10440,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1866498668"
       }
     ]
   },
@@ -10628,7 +10668,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1869857302"
       }
     ]
   },
@@ -10867,7 +10908,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1880320283"
       }
     ]
   },
@@ -10992,7 +11034,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1851132453"
       }
     ]
   },
@@ -11188,7 +11231,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1839175024"
       }
     ]
   },
@@ -11432,7 +11476,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1866489932"
       }
     ]
   },
@@ -11671,7 +11716,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1870195844"
       }
     ]
   },
@@ -11868,7 +11914,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1884128723"
       }
     ]
   },
@@ -12220,7 +12267,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781520055"
       }
     ]
   },
@@ -12548,7 +12596,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6778655183"
       }
     ]
   },
@@ -12793,7 +12842,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773595809"
       }
     ]
   },
@@ -13086,7 +13136,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781515594"
       }
     ]
   },
@@ -13360,7 +13411,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6776581592"
       }
     ]
   },
@@ -13671,7 +13723,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6771202686"
       }
     ]
   },
@@ -13874,7 +13927,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773832800"
       }
     ]
   },
@@ -13987,7 +14041,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6782813739"
       }
     ]
   },
@@ -14124,7 +14179,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773821119"
       }
     ]
   },
@@ -14458,7 +14514,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781197590"
       }
     ]
   },
@@ -14744,7 +14801,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6776596059"
       }
     ]
   },
@@ -14971,7 +15029,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1807905515"
       }
     ]
   },
@@ -15228,7 +15287,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6776990416"
       }
     ]
   },
@@ -15509,7 +15569,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1895581768"
       }
     ]
   },
@@ -15796,7 +15857,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6770424837"
       }
     ]
   },
@@ -16047,7 +16109,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6770814205"
       }
     ]
   },
@@ -16327,7 +16390,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6776157402"
       }
     ]
   },
@@ -16572,7 +16636,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6771611509"
       }
     ]
   },
@@ -16889,7 +16954,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1680103820"
       }
     ]
   },
@@ -17367,7 +17433,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6804928837"
       }
     ]
   },
@@ -17767,7 +17834,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6781622027"
       }
     ]
   },
@@ -18042,7 +18110,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6779259390"
       }
     ]
   },
@@ -18436,7 +18505,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773774427"
       }
     ]
   },
@@ -18806,7 +18876,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6808094370"
       }
     ]
   },
@@ -19099,7 +19170,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6779178856"
       }
     ]
   },
@@ -19404,7 +19476,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773774619"
       }
     ]
   },
@@ -19750,7 +19823,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6773775582"
       }
     ]
   },
@@ -20073,7 +20147,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1888050009"
       }
     ]
   },
@@ -20437,7 +20512,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6803325038"
       }
     ]
   },
@@ -20526,7 +20602,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1868919838"
       }
     ]
   },
@@ -20914,7 +20991,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1735563504"
       }
     ]
   },
@@ -21159,7 +21237,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1872626536"
       }
     ]
   },
@@ -21296,7 +21375,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6812943593"
       }
     ]
   },
@@ -21570,7 +21650,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6809692378"
       }
     ]
   },
@@ -21731,7 +21812,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6789443280"
       }
     ]
   },
@@ -21976,7 +22058,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6809705267"
       }
     ]
   },
@@ -22245,7 +22328,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6790694001"
       }
     ]
   },
@@ -22543,7 +22627,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6804536761"
       }
     ]
   },
@@ -22746,7 +22831,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6798148475"
       }
     ]
   },
@@ -22931,7 +23017,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6812604489"
       }
     ]
   },
@@ -23242,7 +23329,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6805833682"
       }
     ]
   },
@@ -23594,7 +23682,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6805834649"
       }
     ]
   },
@@ -23803,7 +23892,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6810132948"
       }
     ]
   },
@@ -24132,7 +24222,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6778766809"
       }
     ]
   },
@@ -24437,7 +24528,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6799815001"
       }
     ]
   },
@@ -24592,7 +24684,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6803360506"
       }
     ]
   },
@@ -24902,7 +24995,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6809752797"
       }
     ]
   },
@@ -25260,7 +25354,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6811766821"
       }
     ]
   },
@@ -25445,7 +25540,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6807782863"
       }
     ]
   },
@@ -25576,7 +25672,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6801364794"
       }
     ]
   },
@@ -25881,7 +25978,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6795465078"
       }
     ]
   },
@@ -26198,7 +26296,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6814703422"
       }
     ]
   },
@@ -26329,7 +26428,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6815899419"
       }
     ]
   },
@@ -26598,7 +26698,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6804943836"
       }
     ]
   },
@@ -26885,7 +26986,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6810541205"
       }
     ]
   },
@@ -27064,7 +27166,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6798016968"
       }
     ]
   },
@@ -27297,7 +27400,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6798995987"
       }
     ]
   },
@@ -27470,7 +27574,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6792290933"
       },
       {
         "release_date": "2026-07-25",
@@ -27637,7 +27742,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6792293464"
       }
     ]
   },
@@ -27929,7 +28035,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6812659597"
       }
     ]
   },
@@ -28221,7 +28328,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6812619578"
       }
     ]
   },
@@ -28550,7 +28658,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6806903734"
       }
     ]
   },
@@ -28825,7 +28934,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6803827587"
       }
     ]
   },
@@ -29376,7 +29486,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6793360004"
       }
     ]
   },
@@ -29824,7 +29935,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6812641754"
       }
     ]
   },
@@ -30015,7 +30127,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1880608868"
       }
     ]
   },
@@ -30313,7 +30426,8 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "6770414456"
       }
     ]
   },
@@ -30612,7 +30726,7750 @@ var animeOSTData_2026 = [
               }
             ]
           }
-        ]
+        ],
+        "collection_id": "1892653561"
+      }
+    ]
+  },
+  {
+    "id": 58877,
+    "composer": "Hajime Hyakkoku",
+    "albums": [
+      {
+        "release_date": "2026-12-04",
+        "image": "image/ost/58877.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Brand new sky",
+                "itunes_url": "https://music.apple.com/jp/album/brand-new-sky/6835270291?i=6835270292&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Brand%20new%20sky%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Moments of us",
+                "itunes_url": "https://music.apple.com/jp/album/moments-of-us/6835270291?i=6835270294&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Moments%20of%20us%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "With my perfect hero",
+                "itunes_url": "https://music.apple.com/jp/album/with-my-perfect-hero/6835270291?i=6835270298&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20With%20my%20perfect%20hero%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Back and forth",
+                "itunes_url": "https://music.apple.com/jp/album/back-and-forth/6835270291?i=6835270304&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Back%20and%20forth%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Got'em!",
+                "itunes_url": "https://music.apple.com/jp/album/gotem/6835270291?i=6835270486&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Got'em!%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Nasty pitch",
+                "itunes_url": "https://music.apple.com/jp/album/nasty-pitch/6835270291?i=6835270487&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Nasty%20pitch%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Life or death",
+                "itunes_url": "https://music.apple.com/jp/album/life-or-death/6835270291?i=6835270488&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Life%20or%20death%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "All for the win",
+                "itunes_url": "https://music.apple.com/jp/album/all-for-the-win/6835270291?i=6835270493&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20All%20for%20the%20win%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Quiet defeat",
+                "itunes_url": "https://music.apple.com/jp/album/quiet-defeat/6835270291?i=6835270501&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Quiet%20defeat%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "More moves",
+                "itunes_url": "https://music.apple.com/jp/album/more-moves/6835270291?i=6835270503&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20More%20moves%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Shadow",
+                "itunes_url": "https://music.apple.com/jp/album/shadow/6835270291?i=6835270506&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Shadow%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Deep down",
+                "itunes_url": "https://music.apple.com/jp/album/deep-down/6835270291?i=6835270508&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Deep%20down%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Rise higher",
+                "itunes_url": "https://music.apple.com/jp/album/rise-higher/6835270291?i=6835270515&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Rise%20higher%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Wake the fire",
+                "itunes_url": "https://music.apple.com/jp/album/wake-the-fire/6835270291?i=6835270639&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Wake%20the%20fire%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Seido Spirit",
+                "itunes_url": "https://music.apple.com/jp/album/seido-spirit/6835270291?i=6835270641&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Seido%20Spirit%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Sense of emptiness",
+                "itunes_url": "https://music.apple.com/jp/album/sense-of-emptiness/6835270291?i=6835270646&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Sense%20of%20emptiness%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Embers",
+                "itunes_url": "https://music.apple.com/jp/album/embers/6835270291?i=6835270650&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Embers%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "On my way",
+                "itunes_url": "https://music.apple.com/jp/album/on-my-way/6835270291?i=6835270652&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20On%20my%20way%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Inspired",
+                "itunes_url": "https://music.apple.com/jp/album/inspired/6835270291?i=6835270728&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Inspired%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Resolve to rise",
+                "itunes_url": "https://music.apple.com/jp/album/resolve-to-rise/6835270291?i=6835270729&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Resolve%20to%20rise%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "No way we lose",
+                "itunes_url": "https://music.apple.com/jp/album/no-way-we-lose/6835270291?i=6835270731&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20No%20way%20we%20lose%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Last knock",
+                "itunes_url": "https://music.apple.com/jp/album/last-knock/6835270291?i=6835270733&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Last%20knock%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Aura",
+                "itunes_url": "https://music.apple.com/jp/album/aura/6835270291?i=6835270736&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Aura%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Unstoppable",
+                "itunes_url": "https://music.apple.com/jp/album/unstoppable/6835270291?i=6835270743&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Unstoppable%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Nothing less than victory",
+                "itunes_url": "https://music.apple.com/jp/album/nothing-less-than-victory/6835270291?i=6835270744&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Nothing%20less%20than%20victory%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "Still burning",
+                "itunes_url": "https://music.apple.com/jp/album/still-burning/6835270291?i=6835270746&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Still%20burning%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "Relentless effort",
+                "itunes_url": "https://music.apple.com/jp/album/relentless-effort/6835270291?i=6835270752&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Relentless%20effort%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Make or break",
+                "itunes_url": "https://music.apple.com/jp/album/make-or-break/6835270291?i=6835270936&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Make%20or%20break%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "No margin",
+                "itunes_url": "https://music.apple.com/jp/album/no-margin/6835270291?i=6835270941&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20No%20margin%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Victory fanfare",
+                "itunes_url": "https://music.apple.com/jp/album/victory-fanfare/6835270291?i=6835270942&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Victory%20fanfare%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "The pain within",
+                "itunes_url": "https://music.apple.com/jp/album/the-pain-within/6835270291?i=6835270946&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20The%20pain%20within%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "Grow stronger side by side",
+                "itunes_url": "https://music.apple.com/jp/album/grow-stronger-side-by-side/6835270291?i=6835270952&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Diamond%20no%20Ace%20act%20II%3A%20Second%20Season%20Grow%20stronger%20side%20by%20side%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6835270291"
+      }
+    ]
+  },
+  {
+    "id": 59415,
+    "composer": "Sugizo",
+    "albums": [
+      {
+        "release_date": "2026-12-09",
+        "image": "image/ost/59415.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "DARK MACHINE",
+                "itunes_url": "https://music.apple.com/us/album/dark-machine/6837173251?i=6837173255&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20DARK%20MACHINE%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Sonzai Riyu Kai - TV EDIT -",
+                "itunes_url": "https://music.apple.com/us/album/sonzai-riyu-kai-tv-edit/6837173251?i=6837173351&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Sonzai%20Riyu%20Kai%20-%20TV%20EDIT%20-%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "New World",
+                "itunes_url": "https://music.apple.com/us/album/new-world/6837173251?i=6837173354&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20New%20World%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Get Lost!!",
+                "itunes_url": "https://music.apple.com/us/album/get-lost/6837173251?i=6837173355&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Get%20Lost!!%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Battlefield",
+                "itunes_url": "https://music.apple.com/us/album/battlefield/6837173251?i=6837173356&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Battlefield%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "The Aqua City",
+                "itunes_url": "https://music.apple.com/us/album/the-aqua-city/6837173251?i=6837173357&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20The%20Aqua%20City%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Confrontation",
+                "itunes_url": "https://music.apple.com/us/album/confrontation/6837173251?i=6837173358&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Confrontation%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Arudabiru",
+                "itunes_url": "https://music.apple.com/us/album/arudabiru/6837173251?i=6837173359&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Arudabiru%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "CARBUNCLE Losing",
+                "itunes_url": "https://music.apple.com/us/album/carbuncle-losing/6837173251?i=6837173360&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20CARBUNCLE%20Losing%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "CARBUNCLE Dominating",
+                "itunes_url": "https://music.apple.com/us/album/carbuncle-dominating/6837173251?i=6837173361&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20CARBUNCLE%20Dominating%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "CARBUNCLE Victory",
+                "itunes_url": "https://music.apple.com/us/album/carbuncle-victory/6837173251?i=6837173362&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20CARBUNCLE%20Victory%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "GOLDEN VALLEY",
+                "itunes_url": "https://music.apple.com/us/album/golden-valley/6837173251?i=6837173363&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20GOLDEN%20VALLEY%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Strain",
+                "itunes_url": "https://music.apple.com/us/album/strain/6837173251?i=6837173364&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Strain%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Gamers Life",
+                "itunes_url": "https://music.apple.com/us/album/gamers-life/6837173251?i=6837173365&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Gamers%20Life%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Terror",
+                "itunes_url": "https://music.apple.com/us/album/terror/6837173251?i=6837173366&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Terror%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "GREAT CLUSTER",
+                "itunes_url": "https://music.apple.com/us/album/great-cluster/6837173251?i=6837173367&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20GREAT%20CLUSTER%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Defeat",
+                "itunes_url": "https://music.apple.com/us/album/defeat/6837173251?i=6837173368&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Defeat%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Camaraderie",
+                "itunes_url": "https://music.apple.com/us/album/camaraderie/6837173251?i=6837173369&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Camaraderie%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Reminisce",
+                "itunes_url": "https://music.apple.com/us/album/reminisce/6837173251?i=6837173370&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Reminisce%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "NEBA-GIBA",
+                "itunes_url": "https://music.apple.com/us/album/neba-giba/6837173251?i=6837173371&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20NEBA-GIBA%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Theme of Senki Cup",
+                "itunes_url": "https://music.apple.com/us/album/theme-of-senki-cup/6837173251?i=6837173372&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Theme%20of%20Senki%20Cup%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "MUSCULARS",
+                "itunes_url": "https://music.apple.com/us/album/musculars/6837173251?i=6837173375&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20MUSCULARS%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Rebirth",
+                "itunes_url": "https://music.apple.com/us/album/rebirth/6837173251?i=6837173436&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Rebirth%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Pitch Black",
+                "itunes_url": "https://music.apple.com/us/album/pitch-black/6837173251?i=6837173437&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Pitch%20Black%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "What Is Your Purpose?",
+                "itunes_url": "https://music.apple.com/us/album/what-is-your-purpose/6837173251?i=6837173438&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20What%20Is%20Your%20Purpose%3F%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "STELLATUS",
+                "itunes_url": "https://music.apple.com/us/album/stellatus/6837173251?i=6837173441&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20STELLATUS%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Joy",
+                "itunes_url": "https://music.apple.com/us/album/joy/6837173251?i=6837173443&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Joy%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Despair",
+                "itunes_url": "https://music.apple.com/us/album/despair/6837173251?i=6837173444&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Despair%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Melancholia",
+                "itunes_url": "https://music.apple.com/us/album/melancholia/6837173251?i=6837173445&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Melancholia%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Why Are You Here?",
+                "itunes_url": "https://music.apple.com/us/album/why-are-you-here/6837173251?i=6837173446&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Why%20Are%20You%20Here%3F%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Triumph",
+                "itunes_url": "https://music.apple.com/us/album/triumph/6837173251?i=6837173447&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Triumph%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Bon Voyage",
+                "itunes_url": "https://music.apple.com/us/album/bon-voyage/6837173251?i=6837173448&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Bon%20Voyage%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Sentimental",
+                "itunes_url": "https://music.apple.com/us/album/sentimental/6837173251?i=6837173449&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Sentimental%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Rudra",
+                "itunes_url": "https://music.apple.com/us/album/rudra/6837173251?i=6837173450&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Rudra%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Last Fight",
+                "itunes_url": "https://music.apple.com/us/album/last-fight/6837173251?i=6837173451&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Last%20Fight%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "GÜNDËAL",
+                "itunes_url": "https://music.apple.com/us/album/g%C3%BCnd%C3%ABal/6837173251?i=6837173452&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20G%C3%9CND%C3%8BAL%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Flashback",
+                "itunes_url": "https://music.apple.com/us/album/flashback/6837173251?i=6837173454&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Flashback%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Glory",
+                "itunes_url": "https://music.apple.com/us/album/glory/6837173251?i=6837173455&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Glory%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "A Separation~The Finale",
+                "itunes_url": "https://music.apple.com/us/album/a-separation-the-finale/6837173251?i=6837173456&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20A%20Separation~The%20Finale%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Galaxy Mode -TV Size-",
+                "itunes_url": "https://music.apple.com/us/album/galaxy-mode-tv-size/6837173251?i=6837173457&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=DARK%20MACHINE%3A%20The%20Animation%20Galaxy%20Mode%20-TV%20Size-%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6837173251"
+      }
+    ]
+  },
+  {
+    "id": 63181,
+    "composer": "Kouta Yamamoto",
+    "albums": [
+      {
+        "release_date": "2027-02-24",
+        "image": "image/ost/63181.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Dis≠chord",
+                "itunes_url": "https://music.apple.com/jp/album/dis-chord/6835278956?i=6835278957&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Dis%E2%89%A0chord%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Be=Live",
+                "itunes_url": "https://music.apple.com/jp/album/be-live/6835278956?i=6835278959&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Be%3DLive%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "LivID",
+                "itunes_url": "https://music.apple.com/jp/album/livid/6835278956?i=6835278960&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20LivID%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Dis≠chord (Instrumental)",
+                "itunes_url": "https://music.apple.com/jp/album/dis-chord-instrumental/6835278956?i=6835278961&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Dis%E2%89%A0chord%20(Instrumental)%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Be=Live (Instrumental)",
+                "itunes_url": "https://music.apple.com/jp/album/be-live-instrumental/6835278956?i=6835278962&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Be%3DLive%20(Instrumental)%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "LivID (Instrumental)",
+                "itunes_url": "https://music.apple.com/jp/album/livid-instrumental/6835278956?i=6835278964&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20LivID%20(Instrumental)%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "鬼國隊",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AC%BC%E5%9C%8B%E9%9A%8A/6835278956?i=6835278965&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20%E9%AC%BC%E5%9C%8B%E9%9A%8A%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Struggle -Orch-",
+                "itunes_url": "https://music.apple.com/jp/album/struggle-orch/6835278956?i=6835278969&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Struggle%20-Orch-%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "血触解放2",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A1%80%E8%A7%A6%E8%A7%A3%E6%94%BE2/6835278956?i=6835278970&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20%E8%A1%80%E8%A7%A6%E8%A7%A3%E6%94%BE2%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Nothing Wasted",
+                "itunes_url": "https://music.apple.com/jp/album/nothing-wasted/6835278956?i=6835278971&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Nothing%20Wasted%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Kill Like Dancing",
+                "itunes_url": "https://music.apple.com/jp/album/kill-like-dancing/6835278956?i=6835279092&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Kill%20Like%20Dancing%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Why I Was Born",
+                "itunes_url": "https://music.apple.com/jp/album/why-i-was-born/6835278956?i=6835279093&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Why%20I%20Was%20Born%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Ephemeral Jellyfish",
+                "itunes_url": "https://music.apple.com/jp/album/ephemeral-jellyfish/6835278956?i=6835279094&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Ephemeral%20Jellyfish%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "IKARI",
+                "itunes_url": "https://music.apple.com/jp/album/ikari/6835278956?i=6835279095&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20IKARI%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Natural Enemy",
+                "itunes_url": "https://music.apple.com/jp/album/natural-enemy/6835278956?i=6835279096&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Natural%20Enemy%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Interlude -TA4-",
+                "itunes_url": "https://music.apple.com/jp/album/interlude-ta4/6835278956?i=6835279100&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Interlude%20-TA4-%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Live on Stage!",
+                "itunes_url": "https://music.apple.com/jp/album/live-on-stage/6835278956?i=6835279104&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Live%20on%20Stage!%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "MATOI ～Kegon Falls Collection～",
+                "itunes_url": "https://music.apple.com/jp/album/matoi-kegon-falls-collection/6835278956?i=6835279109&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20MATOI%20%EF%BD%9EKegon%20Falls%20Collection%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Romeo and Juliet",
+                "itunes_url": "https://music.apple.com/jp/album/romeo-and-juliet/6835278956?i=6835279110&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Romeo%20and%20Juliet%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Fairy-tale-like Girl",
+                "itunes_url": "https://music.apple.com/jp/album/fairy-tale-like-girl/6835278956?i=6835279113&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Fairy-tale-like%20Girl%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Negative Boy",
+                "itunes_url": "https://music.apple.com/jp/album/negative-boy/6835278956?i=6835279114&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Negative%20Boy%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Cloud 9",
+                "itunes_url": "https://music.apple.com/jp/album/cloud-9/6835278956?i=6835279115&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Cloud%209%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "BAD-MOUTH",
+                "itunes_url": "https://music.apple.com/jp/album/bad-mouth/6835278956?i=6835279116&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20BAD-MOUTH%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Weird People",
+                "itunes_url": "https://music.apple.com/jp/album/weird-people/6835278956?i=6835279117&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Weird%20People%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Golden Home",
+                "itunes_url": "https://music.apple.com/jp/album/golden-home/6835278956?i=6835279118&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Golden%20Home%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Scum Scientist",
+                "itunes_url": "https://music.apple.com/jp/album/scum-scientist/6835278956?i=6835279119&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Scum%20Scientist%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 3,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "華厳の滝跡地研究所",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E5%8E%B3%E3%81%AE%E6%BB%9D%E8%B7%A1%E5%9C%B0%E7%A0%94%E7%A9%B6%E6%89%80/6835278956?i=6835279120&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20%E8%8F%AF%E5%8E%B3%E3%81%AE%E6%BB%9D%E8%B7%A1%E5%9C%B0%E7%A0%94%E7%A9%B6%E6%89%80%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Dark Past",
+                "itunes_url": "https://music.apple.com/jp/album/dark-past/6835278956?i=6835279362&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Dark%20Past%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Under Cover of Darkness",
+                "itunes_url": "https://music.apple.com/jp/album/under-cover-of-darkness/6835278956?i=6835279363&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Under%20Cover%20of%20Darkness%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Silent Analyzer",
+                "itunes_url": "https://music.apple.com/jp/album/silent-analyzer/6835278956?i=6835279364&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Silent%20Analyzer%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "鬼神の伝承",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AC%BC%E7%A5%9E%E3%81%AE%E4%BC%9D%E6%89%BF/6835278956?i=6835279365&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20%E9%AC%BC%E7%A5%9E%E3%81%AE%E4%BC%9D%E6%89%BF%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "大皇帝",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A7%E7%9A%87%E5%B8%9D/6835278956?i=6835279370&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20%E5%A4%A7%E7%9A%87%E5%B8%9D%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Interlude -TA5-",
+                "itunes_url": "https://music.apple.com/jp/album/interlude-ta5/6835278956?i=6835279371&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Interlude%20-TA5-%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Don't Ever Look Back",
+                "itunes_url": "https://music.apple.com/jp/album/dont-ever-look-back/6835278956?i=6835279372&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Don't%20Ever%20Look%20Back%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Raging Heart",
+                "itunes_url": "https://music.apple.com/jp/album/raging-heart/6835278956?i=6835279374&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Raging%20Heart%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Bad Life",
+                "itunes_url": "https://music.apple.com/jp/album/bad-life/6835278956?i=6835279376&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Bad%20Life%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Affection and Diffraction",
+                "itunes_url": "https://music.apple.com/jp/album/affection-and-diffraction/6835278956?i=6835279377&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Affection%20and%20Diffraction%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "My Role",
+                "itunes_url": "https://music.apple.com/jp/album/my-role/6835278956?i=6835279381&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20My%20Role%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Coffee Break",
+                "itunes_url": "https://music.apple.com/jp/album/coffee-break/6835278956?i=6835279383&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Coffee%20Break%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Fork in the Road",
+                "itunes_url": "https://music.apple.com/jp/album/fork-in-the-road/6835278956?i=6835279384&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Fork%20in%20the%20Road%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Interlude -TA6-",
+                "itunes_url": "https://music.apple.com/jp/album/interlude-ta6/6835278956?i=6835279385&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Interlude%20-TA6-%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Struggle -Orch- (Instrumental)",
+                "itunes_url": "https://music.apple.com/jp/album/struggle-orch-instrumental/6835278956?i=6835279387&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tougen%20Anki%3A%20Nikko%E3%83%BBKegon%20no%20Taki-hen%20Struggle%20-Orch-%20(Instrumental)%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6835278956"
+      }
+    ]
+  },
+  {
+    "id": 59088,
+    "composer": "Hiroaki Tsutsumi",
+    "albums": [
+      {
+        "release_date": "2026-11-14",
+        "image": "image/ost/59088.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "This Way",
+                "itunes_url": "https://music.apple.com/jp/album/this-way/6827434206?i=6827434207&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20This%20Way%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Blink and Miss It",
+                "itunes_url": "https://music.apple.com/jp/album/blink-and-miss-it/6827434206?i=6827434209&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Blink%20and%20Miss%20It%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Just Having Fun",
+                "itunes_url": "https://music.apple.com/jp/album/just-having-fun/6827434206?i=6827434210&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Just%20Having%20Fun%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Trinity Land",
+                "itunes_url": "https://music.apple.com/jp/album/trinity-land/6827434206?i=6827434211&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Trinity%20Land%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Wedding March",
+                "itunes_url": "https://music.apple.com/jp/album/wedding-march/6827434206?i=6827434212&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Wedding%20March%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Here's to Us",
+                "itunes_url": "https://music.apple.com/jp/album/heres-to-us/6827434206?i=6827434214&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Here's%20to%20Us%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Here, Together",
+                "itunes_url": "https://music.apple.com/jp/album/here-together/6827434206?i=6827434215&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Here%2C%20Together%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "This Is My Way",
+                "itunes_url": "https://music.apple.com/jp/album/this-is-my-way/6827434206?i=6827434216&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20This%20Is%20My%20Way%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Dark Impulses",
+                "itunes_url": "https://music.apple.com/jp/album/dark-impulses/6827434206?i=6827434607&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Dark%20Impulses%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Theme of Bonten",
+                "itunes_url": "https://music.apple.com/jp/album/theme-of-bonten/6827434206?i=6827434608&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Theme%20of%20Bonten%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Theme of Rokuhara Tandai",
+                "itunes_url": "https://music.apple.com/jp/album/theme-of-rokuhara-tandai/6827434206?i=6827434609&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Theme%20of%20Rokuhara%20Tandai%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Theme of Brahman",
+                "itunes_url": "https://music.apple.com/jp/album/theme-of-brahman/6827434206?i=6827434610&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Theme%20of%20Brahman%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Where the Sun Rises",
+                "itunes_url": "https://music.apple.com/jp/album/where-the-sun-rises/6827434206?i=6827434611&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Where%20the%20Sun%20Rises%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Back Then",
+                "itunes_url": "https://music.apple.com/jp/album/back-then/6827434206?i=6827434615&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Back%20Then%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "South's Frenzy",
+                "itunes_url": "https://music.apple.com/jp/album/souths-frenzy/6827434206?i=6827434618&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20South's%20Frenzy%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "South's Memories",
+                "itunes_url": "https://music.apple.com/jp/album/souths-memories/6827434206?i=6827434619&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20South's%20Memories%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Shake the Ground",
+                "itunes_url": "https://music.apple.com/jp/album/shake-the-ground/6827434206?i=6827434620&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Shake%20the%20Ground%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "In Every Shade",
+                "itunes_url": "https://music.apple.com/jp/album/in-every-shade/6827434206?i=6827434622&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20In%20Every%20Shade%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Born Under New Stars",
+                "itunes_url": "https://music.apple.com/jp/album/born-under-new-stars/6827434206?i=6827434624&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Born%20Under%20New%20Stars%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Twin Dragons",
+                "itunes_url": "https://music.apple.com/jp/album/twin-dragons/6827434206?i=6827434625&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tokyo%20Revengers%3A%20Santen%20Sensou-hen%20Twin%20Dragons%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6827434206"
+      }
+    ]
+  },
+  {
+    "id": 63293,
+    "composer": "Kay, Kouichi Satou, NOGRID, Nic Gitter",
+    "albums": [
+      {
+        "release_date": "2026-10-30",
+        "image": "image/ost/63293.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "ホタルの嫁入り",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%9B%E3%82%BF%E3%83%AB%E3%81%AE%E5%AB%81%E5%85%A5%E3%82%8A/6824797248?i=6824797670&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%83%9B%E3%82%BF%E3%83%AB%E3%81%AE%E5%AB%81%E5%85%A5%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "紗都子の病",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B4%97%E9%83%BD%E5%AD%90%E3%81%AE%E7%97%85/6824797248?i=6824797671&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%B4%97%E9%83%BD%E5%AD%90%E3%81%AE%E7%97%85%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "桐ヶ谷家の朝",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A1%90%E3%83%B6%E8%B0%B7%E5%AE%B6%E3%81%AE%E6%9C%9D/6824797248?i=6824797672&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%A1%90%E3%83%B6%E8%B0%B7%E5%AE%B6%E3%81%AE%E6%9C%9D%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "殺し屋・後藤進平",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AE%BA%E3%81%97%E5%B1%8B-%E5%BE%8C%E8%97%A4%E9%80%B2%E5%B9%B3/6824797248?i=6824797673&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%AE%BA%E3%81%97%E5%B1%8B%E3%83%BB%E5%BE%8C%E8%97%A4%E9%80%B2%E5%B9%B3%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "紗都子の価値",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B4%97%E9%83%BD%E5%AD%90%E3%81%AE%E4%BE%A1%E5%80%A4/6824797248?i=6824797674&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%B4%97%E9%83%BD%E5%AD%90%E3%81%AE%E4%BE%A1%E5%80%A4%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "遊女・紗都子",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%8A%E5%A5%B3-%E7%B4%97%E9%83%BD%E5%AD%90/6824797248?i=6824797675&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E9%81%8A%E5%A5%B3%E3%83%BB%E7%B4%97%E9%83%BD%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "進平の目",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%80%B2%E5%B9%B3%E3%81%AE%E7%9B%AE/6824797248?i=6824797676&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E9%80%B2%E5%B9%B3%E3%81%AE%E7%9B%AE%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "気丈に",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%97%E4%B8%88%E3%81%AB/6824797248?i=6824797677&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%B0%97%E4%B8%88%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "三枝という男",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%89%E6%9E%9D%E3%81%A8%E3%81%84%E3%81%86%E7%94%B7/6824797248?i=6824797678&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E4%B8%89%E6%9E%9D%E3%81%A8%E3%81%84%E3%81%86%E7%94%B7%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "朝霧",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%9D%E9%9C%A7/6824797248?i=6824797679&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%9C%9D%E9%9C%A7%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "平穏",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%B9%B3%E7%A9%8F/6824797248?i=6824797680&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%B9%B3%E7%A9%8F%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "伝言",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BC%9D%E8%A8%80/6824797248?i=6824797681&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E4%BC%9D%E8%A8%80%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "父の願い",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%88%B6%E3%81%AE%E9%A1%98%E3%81%84/6824797248?i=6824797682&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%88%B6%E3%81%AE%E9%A1%98%E3%81%84%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "凶宴",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%87%B6%E5%AE%B4/6824797248?i=6824797683&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%87%B6%E5%AE%B4%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "こんな身体では",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%93%E3%81%AA%E8%BA%AB%E4%BD%93%E3%81%A7%E3%81%AF/6824797248?i=6824797684&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%81%93%E3%82%93%E3%81%AA%E8%BA%AB%E4%BD%93%E3%81%A7%E3%81%AF%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "拗ね心",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%8B%97%E3%81%AD%E5%BF%83/6824797248?i=6824797685&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%8B%97%E3%81%AD%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "守護の刃",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AE%88%E8%AD%B7%E3%81%AE%E5%88%83/6824797248?i=6824797686&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%AE%88%E8%AD%B7%E3%81%AE%E5%88%83%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "幼き日のまま",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%B9%BC%E3%81%8D%E6%97%A5%E3%81%AE%E3%81%BE%E3%81%BE/6824797248?i=6824797687&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%B9%BC%E3%81%8D%E6%97%A5%E3%81%AE%E3%81%BE%E3%81%BE%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "いびつな愛",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%B3%E3%81%A4%E3%81%AA%E6%84%9B/6824797248?i=6824797688&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%81%84%E3%81%B3%E3%81%A4%E3%81%AA%E6%84%9B%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "康太郎の覚悟",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BA%B7%E5%A4%AA%E9%83%8E%E3%81%AE%E8%A6%9A%E6%82%9F/6824797248?i=6824797689&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%BA%B7%E5%A4%AA%E9%83%8E%E3%81%AE%E8%A6%9A%E6%82%9F%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "試金石",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A9%A6%E9%87%91%E7%9F%B3/6824797248?i=6824797690&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E8%A9%A6%E9%87%91%E7%9F%B3%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "純粋な想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B4%94%E7%B2%8B%E3%81%AA%E6%83%B3%E3%81%84/6824797248?i=6824797691&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%B4%94%E7%B2%8B%E3%81%AA%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "静かなる火花",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9D%99%E3%81%8B%E3%81%AA%E3%82%8B%E7%81%AB%E8%8A%B1/6824797248?i=6824797692&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E9%9D%99%E3%81%8B%E3%81%AA%E3%82%8B%E7%81%AB%E8%8A%B1%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "一途",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E9%80%94/6824797248?i=6824797693&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E4%B8%80%E9%80%94%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "ホタル",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%9B%E3%82%BF%E3%83%AB/6824797248?i=6824797694&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%83%9B%E3%82%BF%E3%83%AB%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "浮世の華",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B5%AE%E4%B8%96%E3%81%AE%E8%8F%AF/6824797248?i=6824797695&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%B5%AE%E4%B8%96%E3%81%AE%E8%8F%AF%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "結婚",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B5%90%E5%A9%9A/6824797248?i=6824797696&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%B5%90%E5%A9%9A%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "いつからか",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%82%89%E3%81%8B/6824797248?i=6824797697&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%81%84%E3%81%A4%E3%81%8B%E3%82%89%E3%81%8B%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "見えぬ刃",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A6%8B%E3%81%88%E3%81%AC%E5%88%83/6824797248?i=6824797698&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E8%A6%8B%E3%81%88%E3%81%AC%E5%88%83%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "不快な男",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%8D%E5%BF%AB%E3%81%AA%E7%94%B7/6824797248?i=6824797699&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E4%B8%8D%E5%BF%AB%E3%81%AA%E7%94%B7%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "愛してはいけない人",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%A6%E3%81%AF%E3%81%84%E3%81%91%E3%81%AA%E3%81%84%E4%BA%BA/6824797248?i=6824797760&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%84%9B%E3%81%97%E3%81%A6%E3%81%AF%E3%81%84%E3%81%91%E3%81%AA%E3%81%84%E4%BA%BA%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "ありがとうございます",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99/6824797248?i=6824797761&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "燃え上がる",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%87%83%E3%81%88%E4%B8%8A%E3%81%8C%E3%82%8B/6824797248?i=6824797762&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%87%83%E3%81%88%E4%B8%8A%E3%81%8C%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "酔狂",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%85%94%E7%8B%82/6824797248?i=6824797763&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E9%85%94%E7%8B%82%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "心、動かず",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%83-%E5%8B%95%E3%81%8B%E3%81%9A/6824797248?i=6824797764&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%BF%83%E3%80%81%E5%8B%95%E3%81%8B%E3%81%9A%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "説得",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%AA%AC%E5%BE%97/6824797248?i=6824797765&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E8%AA%AC%E5%BE%97%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "理由が知りたい",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%90%86%E7%94%B1%E3%81%8C%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84/6824797248?i=6824797766&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%90%86%E7%94%B1%E3%81%8C%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "誘拐",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%AA%98%E6%8B%90/6824797248?i=6824797767&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E8%AA%98%E6%8B%90%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "一触即発",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E8%A7%A6%E5%8D%B3%E7%99%BA/6824797248?i=6824797768&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E4%B8%80%E8%A7%A6%E5%8D%B3%E7%99%BA%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "心ほどけて",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%BB%E3%81%A9%E3%81%91%E3%81%A6/6824797248?i=6824797769&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%BF%83%E3%81%BB%E3%81%A9%E3%81%91%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "作戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BD%9C%E6%88%A6/6824797248?i=6824797770&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E4%BD%9C%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "契り",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A5%91%E3%82%8A/6824797248?i=6824797771&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E5%A5%91%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "生きてこの島を出る",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%93%E3%81%AE%E5%B3%B6%E3%82%92%E5%87%BA%E3%82%8B/6824797248?i=6824797772&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%93%E3%81%AE%E5%B3%B6%E3%82%92%E5%87%BA%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 44,
+                "title": "この世の地獄",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E4%B8%96%E3%81%AE%E5%9C%B0%E7%8D%84/6824797248?i=6824797773&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%81%93%E3%81%AE%E4%B8%96%E3%81%AE%E5%9C%B0%E7%8D%84%20OST"
+              },
+              {
+                "track_no": 45,
+                "title": "散る覚悟を",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%95%A3%E3%82%8B%E8%A6%9A%E6%82%9F%E3%82%92/6824797248?i=6824797774&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%95%A3%E3%82%8B%E8%A6%9A%E6%82%9F%E3%82%92%20OST"
+              },
+              {
+                "track_no": 46,
+                "title": "願いを込めて…",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84%E3%82%92%E8%BE%BC%E3%82%81%E3%81%A6/6824797248?i=6824797775&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E9%A1%98%E3%81%84%E3%82%92%E8%BE%BC%E3%82%81%E3%81%A6%E2%80%A6%20OST"
+              },
+              {
+                "track_no": 47,
+                "title": "アドレナリン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%89%E3%83%AC%E3%83%8A%E3%83%AA%E3%83%B3/6824797248?i=6824797776&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E3%82%A2%E3%83%89%E3%83%AC%E3%83%8A%E3%83%AA%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 48,
+                "title": "黒幕",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BB%92%E5%B9%95/6824797248?i=6824797777&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E9%BB%92%E5%B9%95%20OST"
+              },
+              {
+                "track_no": 49,
+                "title": "悲痛な叫び",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%82%B2%E7%97%9B%E3%81%AA%E5%8F%AB%E3%81%B3/6824797248?i=6824797778&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E6%82%B2%E7%97%9B%E3%81%AA%E5%8F%AB%E3%81%B3%20OST"
+              },
+              {
+                "track_no": 50,
+                "title": "紗都子の舞",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B4%97%E9%83%BD%E5%AD%90%E3%81%AE%E8%88%9E/6824797248?i=6824797779&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hotaru%20no%20Yomeiri%20%E7%B4%97%E9%83%BD%E5%AD%90%E3%81%AE%E8%88%9E%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6824797248"
+      }
+    ]
+  },
+  {
+    "id": 63764,
+    "composer": "Nobuaki Nobusawa",
+    "albums": [
+      {
+        "release_date": "2026-10-04",
+        "image": "image/ost/63764.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Engines Ignition!",
+                "itunes_url": "https://music.apple.com/jp/album/engines-ignition/6811766054?i=6811766060&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Engines%20Ignition!%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Power Down",
+                "itunes_url": "https://music.apple.com/jp/album/power-down/6811766054?i=6811766066&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Power%20Down%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Off We Go!",
+                "itunes_url": "https://music.apple.com/jp/album/off-we-go/6811766054?i=6811766067&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Off%20We%20Go!%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Battlenoid",
+                "itunes_url": "https://music.apple.com/jp/album/battlenoid/6811766054?i=6811766068&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Battlenoid%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Spinning Heel Kick",
+                "itunes_url": "https://music.apple.com/jp/album/spinning-heel-kick/6811766054?i=6811766222&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Spinning%20Heel%20Kick%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "ENIA, Light of Hope",
+                "itunes_url": "https://music.apple.com/jp/album/enia-light-of-hope/6811766054?i=6811766223&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20ENIA%2C%20Light%20of%20Hope%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "For My Mother and Father",
+                "itunes_url": "https://music.apple.com/jp/album/for-my-mother-and-father/6811766054?i=6811766224&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20For%20My%20Mother%20and%20Father%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "VERTEX FORCE -Avant Title-",
+                "itunes_url": "https://music.apple.com/jp/album/vertex-force-avant-title/6811766054?i=6811766230&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20VERTEX%20FORCE%20-Avant%20Title-%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "VERTEX FORCE -Next Preview-",
+                "itunes_url": "https://music.apple.com/jp/album/vertex-force-next-preview/6811766054?i=6811766231&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20VERTEX%20FORCE%20-Next%20Preview-%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6811766054"
+      },
+      {
+        "release_date": "2026-11-15",
+        "image": "image/ost/63764-2.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "The Power Within Akira",
+                "itunes_url": "https://music.apple.com/jp/album/the-power-within-akira/6828270847?i=6828270848&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20The%20Power%20Within%20Akira%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Welcome to \"HAITAI\"",
+                "itunes_url": "https://music.apple.com/jp/album/welcome-to-haitai/6828270847?i=6828270849&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Welcome%20to%20%22HAITAI%22%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "The Next Move",
+                "itunes_url": "https://music.apple.com/jp/album/the-next-move/6828270847?i=6828270850&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20The%20Next%20Move%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Alan, High-Spec Multi-Purpose Assistance Module",
+                "itunes_url": "https://music.apple.com/jp/album/alan-high-spec-multi-purpose-assistance-module/6828270847?i=6828270851&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Alan%2C%20High-Spec%20Multi-Purpose%20Assistance%20Module%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Do You Know This Grief",
+                "itunes_url": "https://music.apple.com/jp/album/do-you-know-this-grief/6828270847?i=6828270853&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Do%20You%20Know%20This%20Grief%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Dandelion Coffee",
+                "itunes_url": "https://music.apple.com/jp/album/dandelion-coffee/6828270847?i=6828270854&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Dandelion%20Coffee%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Children Who Carry the Will of the Theians",
+                "itunes_url": "https://music.apple.com/jp/album/children-who-carry-the-will-of-the-theians/6828270847?i=6828270855&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Children%20Who%20Carry%20the%20Will%20of%20the%20Theians%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "A Sense of Foreboding",
+                "itunes_url": "https://music.apple.com/jp/album/a-sense-of-foreboding/6828270847?i=6828270856&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20A%20Sense%20of%20Foreboding%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Abominable Past",
+                "itunes_url": "https://music.apple.com/jp/album/abominable-past/6828270847?i=6828270857&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Abominable%20Past%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Theme of EDVA",
+                "itunes_url": "https://music.apple.com/jp/album/theme-of-edva/6828270847?i=6828270858&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Theme%20of%20EDVA%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Operation: Last Stand",
+                "itunes_url": "https://music.apple.com/jp/album/operation-last-stand/6828270847?i=6828270860&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Vertex%20Force%20Operation%3A%20Last%20Stand%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6828270847"
+      }
+    ]
+  },
+  {
+    "id": 61990,
+    "composer": "Tsuneo Imahori",
+    "albums": [
+      {
+        "release_date": "2026-10-20",
+        "image": "image/ost/61990.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Watson (feat. Oslo Green)",
+                "itunes_url": "https://music.apple.com/jp/album/watson-feat-oslo-green/6823237344?i=6823237558&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Watson%20(feat.%20Oslo%20Green)%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "You Can't Run From Me",
+                "itunes_url": "https://music.apple.com/jp/album/you-cant-run-from-me/6823237344?i=6823237559&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20You%20Can't%20Run%20From%20Me%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Boya",
+                "itunes_url": "https://music.apple.com/jp/album/boya/6823237344?i=6823237561&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Boya%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "High Forever",
+                "itunes_url": "https://music.apple.com/jp/album/high-forever/6823237344?i=6823237564&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20High%20Forever%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Daj Mi Jeszcze Jedną Szansę",
+                "itunes_url": "https://music.apple.com/jp/album/daj-mi-jeszcze-jedn%C4%85-szans%C4%99/6823237344?i=6823237566&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Daj%20Mi%20Jeszcze%20Jedn%C4%85%20Szans%C4%99%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "In Love With Myself",
+                "itunes_url": "https://music.apple.com/jp/album/in-love-with-myself/6823237344?i=6823237567&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20In%20Love%20With%20Myself%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "A Rusty Dream",
+                "itunes_url": "https://music.apple.com/jp/album/a-rusty-dream/6823237344?i=6823237569&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20A%20Rusty%20Dream%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Worth It",
+                "itunes_url": "https://music.apple.com/jp/album/worth-it/6823237344?i=6823237570&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Worth%20It%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6823237344"
+      },
+      {
+        "release_date": "2026-10-20",
+        "image": "image/ost/61990-2.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Welcome Back to Night City",
+                "itunes_url": "https://music.apple.com/jp/album/welcome-back-to-night-city/6822405484?i=6822406022&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Welcome%20Back%20to%20Night%20City%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Zero Warning",
+                "itunes_url": "https://music.apple.com/jp/album/zero-warning/6822405484?i=6822406033&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Zero%20Warning%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Street Psycho",
+                "itunes_url": "https://music.apple.com/jp/album/street-psycho/6822405484?i=6822406034&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Street%20Psycho%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Just Another Day",
+                "itunes_url": "https://music.apple.com/jp/album/just-another-day/6822405484?i=6822406035&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Just%20Another%20Day%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Out of Bounds",
+                "itunes_url": "https://music.apple.com/jp/album/out-of-bounds/6822405484?i=6822406038&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Out%20of%20Bounds%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "The Long Walk Home",
+                "itunes_url": "https://music.apple.com/jp/album/the-long-walk-home/6822405484?i=6822406040&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20The%20Long%20Walk%20Home%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "High Wire",
+                "itunes_url": "https://music.apple.com/jp/album/high-wire/6822405484?i=6822406042&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20High%20Wire%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Slipping Away",
+                "itunes_url": "https://music.apple.com/jp/album/slipping-away/6822405484?i=6822406046&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Slipping%20Away%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Overclocked Killswitch",
+                "itunes_url": "https://music.apple.com/jp/album/overclocked-killswitch/6822405484?i=6822406047&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Overclocked%20Killswitch%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Samba de Santo Domingo",
+                "itunes_url": "https://music.apple.com/jp/album/samba-de-santo-domingo/6822405484?i=6822406204&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Samba%20de%20Santo%20Domingo%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "When We Met",
+                "itunes_url": "https://music.apple.com/jp/album/when-we-met/6822405484?i=6822406209&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20When%20We%20Met%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Digital Ghost",
+                "itunes_url": "https://music.apple.com/jp/album/digital-ghost/6822405484?i=6822406211&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Digital%20Ghost%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Red Spark Disruption",
+                "itunes_url": "https://music.apple.com/jp/album/red-spark-disruption/6822405484?i=6822406215&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Red%20Spark%20Disruption%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "The Unseen",
+                "itunes_url": "https://music.apple.com/jp/album/the-unseen/6822405484?i=6822406217&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20The%20Unseen%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Playground",
+                "itunes_url": "https://music.apple.com/jp/album/playground/6822405484?i=6822406218&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Playground%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Trapped",
+                "itunes_url": "https://music.apple.com/jp/album/trapped/6822405484?i=6822406219&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Trapped%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Rage and Sorrow",
+                "itunes_url": "https://music.apple.com/jp/album/rage-and-sorrow/6822405484?i=6822406221&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Rage%20and%20Sorrow%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "No Way Out",
+                "itunes_url": "https://music.apple.com/jp/album/no-way-out/6822405484?i=6822406222&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20No%20Way%20Out%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Forgiveness",
+                "itunes_url": "https://music.apple.com/jp/album/forgiveness/6822405484?i=6822406224&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Forgiveness%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Dusk Over the Neon",
+                "itunes_url": "https://music.apple.com/jp/album/dusk-over-the-neon/6822405484?i=6822406225&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Dusk%20Over%20the%20Neon%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Rusty Smile",
+                "itunes_url": "https://music.apple.com/jp/album/rusty-smile/6822405484?i=6822406226&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Rusty%20Smile%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Claustrophobia",
+                "itunes_url": "https://music.apple.com/jp/album/claustrophobia/6822405484?i=6822406227&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Claustrophobia%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Analog Solitude",
+                "itunes_url": "https://music.apple.com/jp/album/analog-solitude/6822405484?i=6822406348&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Analog%20Solitude%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Remembering",
+                "itunes_url": "https://music.apple.com/jp/album/remembering/6822405484?i=6822406350&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Remembering%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Stillness",
+                "itunes_url": "https://music.apple.com/jp/album/stillness/6822405484?i=6822406354&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Stillness%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "Rising Panic",
+                "itunes_url": "https://music.apple.com/jp/album/rising-panic/6822405484?i=6822406355&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Rising%20Panic%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "Apex",
+                "itunes_url": "https://music.apple.com/jp/album/apex/6822405484?i=6822406362&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Apex%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Lashing Out",
+                "itunes_url": "https://music.apple.com/jp/album/lashing-out/6822405484?i=6822406363&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Lashing%20Out%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "Vengeance",
+                "itunes_url": "https://music.apple.com/jp/album/vengeance/6822405484?i=6822406364&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Vengeance%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Digital Parasite",
+                "itunes_url": "https://music.apple.com/jp/album/digital-parasite/6822405484?i=6822406365&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Digital%20Parasite%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "The Tag-Along",
+                "itunes_url": "https://music.apple.com/jp/album/the-tag-along/6822405484?i=6822406366&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20The%20Tag-Along%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "Rebooting the Engine",
+                "itunes_url": "https://music.apple.com/jp/album/rebooting-the-engine/6822405484?i=6822406368&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Rebooting%20the%20Engine%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "Reassurance",
+                "itunes_url": "https://music.apple.com/jp/album/reassurance/6822405484?i=6822406371&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Reassurance%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "Pushing Buttons",
+                "itunes_url": "https://music.apple.com/jp/album/pushing-buttons/6822405484?i=6822406372&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Pushing%20Buttons%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "Quiet Paranoia",
+                "itunes_url": "https://music.apple.com/jp/album/quiet-paranoia/6822405484?i=6822406373&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Quiet%20Paranoia%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "Out of Reach",
+                "itunes_url": "https://music.apple.com/jp/album/out-of-reach/6822405484?i=6822406374&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Out%20of%20Reach%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "Bittersweet Neon",
+                "itunes_url": "https://music.apple.com/jp/album/bittersweet-neon/6822405484?i=6822406376&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Bittersweet%20Neon%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "No Future, No Past",
+                "itunes_url": "https://music.apple.com/jp/album/no-future-no-past/6822405484?i=6822406528&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20No%20Future%2C%20No%20Past%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "Leaving the City",
+                "itunes_url": "https://music.apple.com/jp/album/leaving-the-city/6822405484?i=6822406532&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Cyberpunk%3A%20Edgerunners%202%20Leaving%20the%20City%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6822405484"
+      }
+    ]
+  },
+  {
+    "id": 64180,
+    "composer": "Onoken",
+    "albums": [
+      {
+        "release_date": "2026-11-19",
+        "image": "image/ost/64180.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "罪は白日の下に",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%BD%AA%E3%81%AF%E7%99%BD%E6%97%A5%E3%81%AE%E4%B8%8B%E3%81%AB/6834771893?i=6834771894&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E7%BD%AA%E3%81%AF%E7%99%BD%E6%97%A5%E3%81%AE%E4%B8%8B%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "侮辱",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BE%AE%E8%BE%B1/6834771893?i=6834771895&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E4%BE%AE%E8%BE%B1%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "最愛の紅",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%80%E6%84%9B%E3%81%AE%E7%B4%85/6834771893?i=6834771897&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%9C%80%E6%84%9B%E3%81%AE%E7%B4%85%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "悪魔と魔女",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%82%AA%E9%AD%94%E3%81%A8%E9%AD%94%E5%A5%B3/6834771893?i=6834771898&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%82%AA%E9%AD%94%E3%81%A8%E9%AD%94%E5%A5%B3%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "安らげる場所",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AE%89%E3%82%89%E3%81%92%E3%82%8B%E5%A0%B4%E6%89%80/6834771893?i=6834771901&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E5%AE%89%E3%82%89%E3%81%92%E3%82%8B%E5%A0%B4%E6%89%80%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "祝福がありますように",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A5%9D%E7%A6%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%82%88%E3%81%86%E3%81%AB/6834771893?i=6834771911&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E7%A5%9D%E7%A6%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%82%88%E3%81%86%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "君は本当に",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB/6834771893?i=6834771914&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E5%90%9B%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "ビオラのパン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%93%E3%82%AA%E3%83%A9%E3%81%AE%E3%83%91%E3%83%B3/6834771893?i=6834771916&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%83%93%E3%82%AA%E3%83%A9%E3%81%AE%E3%83%91%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "黄華の福音",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BB%84%E8%8F%AF%E3%81%AE%E7%A6%8F%E9%9F%B3/6834771893?i=6834771920&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E9%BB%84%E8%8F%AF%E3%81%AE%E7%A6%8F%E9%9F%B3%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "白日の喝采",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%97%A5%E3%81%AE%E5%96%9D%E9%87%87/6834771893?i=6834772106&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E7%99%BD%E6%97%A5%E3%81%AE%E5%96%9D%E9%87%87%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "妄愛の果て",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A6%84%E6%84%9B%E3%81%AE%E6%9E%9C%E3%81%A6/6834771893?i=6834772107&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E5%A6%84%E6%84%9B%E3%81%AE%E6%9E%9C%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "愛しい夢を",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%84%E5%A4%A2%E3%82%92/6834771893?i=6834772108&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%84%9B%E3%81%97%E3%81%84%E5%A4%A2%E3%82%92%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "ノックは省略",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%8E%E3%83%83%E3%82%AF%E3%81%AF%E7%9C%81%E7%95%A5/6834771893?i=6834772109&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%83%8E%E3%83%83%E3%82%AF%E3%81%AF%E7%9C%81%E7%95%A5%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "思い出のアップルパイ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB%E3%83%91%E3%82%A4/6834771893?i=6834772112&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB%E3%83%91%E3%82%A4%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "パンドラの箱",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9%E3%81%AE%E7%AE%B1/6834771893?i=6834772113&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9%E3%81%AE%E7%AE%B1%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "あの日の景色",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E6%99%AF%E8%89%B2/6834771893?i=6834772119&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E6%99%AF%E8%89%B2%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "悲劇",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%82%B2%E5%8A%87/6834771893?i=6834772120&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%82%B2%E5%8A%87%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "死に至る毒",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AD%BB%E3%81%AB%E8%87%B3%E3%82%8B%E6%AF%92/6834771893?i=6834772125&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%AD%BB%E3%81%AB%E8%87%B3%E3%82%8B%E6%AF%92%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "毒をもって毒を制す",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AF%92%E3%82%92%E3%82%82%E3%81%A3%E3%81%A6%E6%AF%92%E3%82%92%E5%88%B6%E3%81%99/6834771893?i=6834772128&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E6%AF%92%E3%82%92%E3%82%82%E3%81%A3%E3%81%A6%E6%AF%92%E3%82%92%E5%88%B6%E3%81%99%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "白い足跡",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E3%81%84%E8%B6%B3%E8%B7%A1/6834771893?i=6834772131&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E7%99%BD%E3%81%84%E8%B6%B3%E8%B7%A1%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "隠された日記",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E6%97%A5%E8%A8%98/6834771893?i=6834772377&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E6%97%A5%E8%A8%98%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "黒い薔薇の影",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BB%92%E3%81%84%E8%96%94%E8%96%87%E3%81%AE%E5%BD%B1/6834771893?i=6834772383&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E9%BB%92%E3%81%84%E8%96%94%E8%96%87%E3%81%AE%E5%BD%B1%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "ただ前を向いて",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E5%89%8D%E3%82%92%E5%90%91%E3%81%84%E3%81%A6/6834771893?i=6834772386&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%81%9F%E3%81%A0%E5%89%8D%E3%82%92%E5%90%91%E3%81%84%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "待ち合わせはベンチで",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BE%85%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AF%E3%83%99%E3%83%B3%E3%83%81%E3%81%A7/6834771893?i=6834772389&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E5%BE%85%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AF%E3%83%99%E3%83%B3%E3%83%81%E3%81%A7%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "女神の救済",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A5%B3%E7%A5%9E%E3%81%AE%E6%95%91%E6%B8%88/6834771893?i=6834772395&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E5%A5%B3%E7%A5%9E%E3%81%AE%E6%95%91%E6%B8%88%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "ディナーの時間",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%87%E3%82%A3%E3%83%8A%E3%83%BC%E3%81%AE%E6%99%82%E9%96%93/6834771893?i=6834772399&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%83%87%E3%82%A3%E3%83%8A%E3%83%BC%E3%81%AE%E6%99%82%E9%96%93%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "重なる音色",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%87%8D%E3%81%AA%E3%82%8B%E9%9F%B3%E8%89%B2/6834771893?i=6834772400&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E9%87%8D%E3%81%AA%E3%82%8B%E9%9F%B3%E8%89%B2%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "その涙が乾くまで",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E6%B6%99%E3%81%8C%E4%B9%BE%E3%81%8F%E3%81%BE%E3%81%A7/6834771893?i=6834772586&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kizu%20darake%20Seijo%20yori%20Houfuku%20wo%20Komete%20Season2%20%E3%81%9D%E3%81%AE%E6%B6%99%E3%81%8C%E4%B9%BE%E3%81%8F%E3%81%BE%E3%81%A7%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6834771893"
+      }
+    ]
+  },
+  {
+    "id": 63754,
+    "composer": "Shun Narita",
+    "albums": [
+      {
+        "release_date": "2026-10-07",
+        "image": "image/ost/63754.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "The Cold Sato-san is only Sweet to Me",
+                "itunes_url": "https://music.apple.com/jp/album/the-cold-sato-san-is-only-sweet-to-me/6813688608?i=6813688746&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20The%20Cold%20Sato-san%20is%20only%20Sweet%20to%20Me%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Café Tutuji",
+                "itunes_url": "https://music.apple.com/jp/album/caf%C3%A9-tutuji/6813688608?i=6813688749&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Caf%C3%A9%20Tutuji%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Waltz for Koharu",
+                "itunes_url": "https://music.apple.com/jp/album/waltz-for-koharu/6813688608?i=6813688751&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Waltz%20for%20Koharu%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Souta in Spring Light",
+                "itunes_url": "https://music.apple.com/jp/album/souta-in-spring-light/6813688608?i=6813688752&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Souta%20in%20Spring%20Light%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Ren's Light Step",
+                "itunes_url": "https://music.apple.com/jp/album/rens-light-step/6813688608?i=6813688755&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Ren's%20Light%20Step%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Shizuku's Sweet Fizz",
+                "itunes_url": "https://music.apple.com/jp/album/shizukus-sweet-fizz/6813688608?i=6813688756&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Shizuku's%20Sweet%20Fizz%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Maya's Quiet Elegance",
+                "itunes_url": "https://music.apple.com/jp/album/mayas-quiet-elegance/6813688608?i=6813688761&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Maya's%20Quiet%20Elegance%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Precocious Rinka",
+                "itunes_url": "https://music.apple.com/jp/album/precocious-rinka/6813688608?i=6813688891&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Precocious%20Rinka%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Madoka in the Sun",
+                "itunes_url": "https://music.apple.com/jp/album/madoka-in-the-sun/6813688608?i=6813688902&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Madoka%20in%20the%20Sun%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Sha-La-Ru-Latta Tururiya",
+                "itunes_url": "https://music.apple.com/jp/album/sha-la-ru-latta-tururiya/6813688608?i=6813688914&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Sha-La-Ru-Latta%20Tururiya%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Easy Talk - A",
+                "itunes_url": "https://music.apple.com/jp/album/easy-talk-a/6813688608?i=6813688919&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Easy%20Talk%20-%20A%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Lighthearted Outing",
+                "itunes_url": "https://music.apple.com/jp/album/lighthearted-outing/6813688608?i=6813688923&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Lighthearted%20Outing%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Out of Tempo",
+                "itunes_url": "https://music.apple.com/jp/album/out-of-tempo/6813688608?i=6813688927&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Out%20of%20Tempo%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Skip Step Shuffle",
+                "itunes_url": "https://music.apple.com/jp/album/skip-step-shuffle/6813688608?i=6813688931&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Skip%20Step%20Shuffle%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Punchline in Blue",
+                "itunes_url": "https://music.apple.com/jp/album/punchline-in-blue/6813688608?i=6813688940&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Punchline%20in%20Blue%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Between Wrong Notes",
+                "itunes_url": "https://music.apple.com/jp/album/between-wrong-notes/6813688608?i=6813688942&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Between%20Wrong%20Notes%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Some Distant Light",
+                "itunes_url": "https://music.apple.com/jp/album/some-distant-light/6813688608?i=6813688946&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Some%20Distant%20Light%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Sweeten the Salt",
+                "itunes_url": "https://music.apple.com/jp/album/sweeten-the-salt/6813688608?i=6813688948&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Sweeten%20the%20Salt%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "How My Heart Longs",
+                "itunes_url": "https://music.apple.com/jp/album/how-my-heart-longs/6813688608?i=6813689041&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20How%20My%20Heart%20Longs%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "A Step Forward",
+                "itunes_url": "https://music.apple.com/jp/album/a-step-forward/6813688608?i=6813689048&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20A%20Step%20Forward%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Salt & Sugar",
+                "itunes_url": "https://music.apple.com/jp/album/salt-sugar/6813688608?i=6813689051&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Salt%20%26%20Sugar%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Easy Talk - B",
+                "itunes_url": "https://music.apple.com/jp/album/easy-talk-b/6813688608?i=6813689053&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Easy%20Talk%20-%20B%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Smitten and Showing It",
+                "itunes_url": "https://music.apple.com/jp/album/smitten-and-showing-it/6813688608?i=6813689056&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Smitten%20and%20Showing%20It%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Off-Key Mood",
+                "itunes_url": "https://music.apple.com/jp/album/off-key-mood/6813688608?i=6813689065&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Off-Key%20Mood%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Crash Into Swing",
+                "itunes_url": "https://music.apple.com/jp/album/crash-into-swing/6813688608?i=6813689068&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Crash%20Into%20Swing%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Sunny Seascape",
+                "itunes_url": "https://music.apple.com/jp/album/sunny-seascape/6813688608?i=6813689070&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Sunny%20Seascape%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Dressed in Daydreams",
+                "itunes_url": "https://music.apple.com/jp/album/dressed-in-daydreams/6813688608?i=6813689191&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Dressed%20in%20Daydreams%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Koharu in Blue",
+                "itunes_url": "https://music.apple.com/jp/album/koharu-in-blue/6813688608?i=6813689197&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Koharu%20in%20Blue%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Foolish Little Heart",
+                "itunes_url": "https://music.apple.com/jp/album/foolish-little-heart/6813688608?i=6813689200&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Foolish%20Little%20Heart%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Madoka & Koharu",
+                "itunes_url": "https://music.apple.com/jp/album/madoka-koharu/6813688608?i=6813689202&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Madoka%20%26%20Koharu%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Remembering the Little Stars",
+                "itunes_url": "https://music.apple.com/jp/album/remembering-the-little-stars/6813688608?i=6813689204&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Remembering%20the%20Little%20Stars%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "The Lonely Walk",
+                "itunes_url": "https://music.apple.com/jp/album/the-lonely-walk/6813688608?i=6813689207&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20The%20Lonely%20Walk%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Sweet to Me Alone",
+                "itunes_url": "https://music.apple.com/jp/album/sweet-to-me-alone/6813688608?i=6813689218&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Sweet%20to%20Me%20Alone%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "A Serene Moment",
+                "itunes_url": "https://music.apple.com/jp/album/a-serene-moment/6813688608?i=6813689371&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20A%20Serene%20Moment%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Fun Time with Everyone",
+                "itunes_url": "https://music.apple.com/jp/album/fun-time-with-everyone/6813688608?i=6813689373&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Fun%20Time%20with%20Everyone%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Gentle Conversation",
+                "itunes_url": "https://music.apple.com/jp/album/gentle-conversation/6813688608?i=6813689374&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Gentle%20Conversation%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Soft Light Between Us",
+                "itunes_url": "https://music.apple.com/jp/album/soft-light-between-us/6813688608?i=6813689381&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Soft%20Light%20Between%20Us%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Offbeat Heartbeat",
+                "itunes_url": "https://music.apple.com/jp/album/offbeat-heartbeat/6813688608?i=6813689383&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Offbeat%20Heartbeat%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Koharu Tries Her Best",
+                "itunes_url": "https://music.apple.com/jp/album/koharu-tries-her-best/6813688608?i=6813689384&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Koharu%20Tries%20Her%20Best%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Missing the Downbeat",
+                "itunes_url": "https://music.apple.com/jp/album/missing-the-downbeat/6813688608?i=6813689386&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Missing%20the%20Downbeat%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Improper Harmony",
+                "itunes_url": "https://music.apple.com/jp/album/improper-harmony/6813688608?i=6813689395&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Improper%20Harmony%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Midnight Overthinking",
+                "itunes_url": "https://music.apple.com/jp/album/midnight-overthinking/6813688608?i=6813689396&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Midnight%20Overthinking%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Too Late to Play Cool",
+                "itunes_url": "https://music.apple.com/jp/album/too-late-to-play-cool/6813688608?i=6813689397&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Too%20Late%20to%20Play%20Cool%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "One Beat Away",
+                "itunes_url": "https://music.apple.com/jp/album/one-beat-away/6813688608?i=6813689583&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20One%20Beat%20Away%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Tender Beast",
+                "itunes_url": "https://music.apple.com/jp/album/tender-beast/6813688608?i=6813689584&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Tender%20Beast%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Sweets Enthusiasts Club",
+                "itunes_url": "https://music.apple.com/jp/album/sweets-enthusiasts-club/6813688608?i=6813689589&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Sweets%20Enthusiasts%20Club%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Muscle Session",
+                "itunes_url": "https://music.apple.com/jp/album/muscle-session/6813688608?i=6813689590&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Muscle%20Session%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Haunted House",
+                "itunes_url": "https://music.apple.com/jp/album/haunted-house/6813688608?i=6813689592&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Haunted%20House%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Snow and Candlelight",
+                "itunes_url": "https://music.apple.com/jp/album/snow-and-candlelight/6813688608?i=6813689593&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Snow%20and%20Candlelight%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Shioama Eyecatch",
+                "itunes_url": "https://music.apple.com/jp/album/shioama-eyecatch/6813688608?i=6813689594&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20dake%20Amai%20Shioama%20Eyecatch%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6813688608"
+      }
+    ]
+  },
+  {
+    "id": 60601,
+    "composer": "Kujira Yumemi",
+    "albums": [
+      {
+        "release_date": "2026-12-14",
+        "image": "image/ost/60601.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "次なる舞台へ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AC%A1%E3%81%AA%E3%82%8B%E8%88%9E%E5%8F%B0%E3%81%B8/6833330704?i=6833330705&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E6%AC%A1%E3%81%AA%E3%82%8B%E8%88%9E%E5%8F%B0%E3%81%B8%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "密談",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AF%86%E8%AB%87/6833330704?i=6833330706&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E5%AF%86%E8%AB%87%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "火薬の序曲",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%81%AB%E8%96%AC%E3%81%AE%E5%BA%8F%E6%9B%B2/6833330704?i=6833330707&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E7%81%AB%E8%96%AC%E3%81%AE%E5%BA%8F%E6%9B%B2%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "大きな後悔",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A7%E3%81%8D%E3%81%AA%E5%BE%8C%E6%82%94/6833330704?i=6833330708&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E5%A4%A7%E3%81%8D%E3%81%AA%E5%BE%8C%E6%82%94%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "ヨウ国からの来訪者",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A8%E3%82%A6%E5%9B%BD%E3%81%8B%E3%82%89%E3%81%AE%E6%9D%A5%E8%A8%AA%E8%80%85/6833330704?i=6833330709&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E3%83%A8%E3%82%A6%E5%9B%BD%E3%81%8B%E3%82%89%E3%81%AE%E6%9D%A5%E8%A8%AA%E8%80%85%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "故郷の思い出",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%95%85%E9%83%B7%E3%81%AE%E6%80%9D%E3%81%84%E5%87%BA/6833330704?i=6833330710&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E6%95%85%E9%83%B7%E3%81%AE%E6%80%9D%E3%81%84%E5%87%BA%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "洗練された武術",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B4%97%E7%B7%B4%E3%81%95%E3%82%8C%E3%81%9F%E6%AD%A6%E8%A1%93/6833330704?i=6833330711&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E6%B4%97%E7%B7%B4%E3%81%95%E3%82%8C%E3%81%9F%E6%AD%A6%E8%A1%93%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "誇りの重さ",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%AA%87%E3%82%8A%E3%81%AE%E9%87%8D%E3%81%95/6833330704?i=6833330832&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E8%AA%87%E3%82%8A%E3%81%AE%E9%87%8D%E3%81%95%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "お調子者な家臣",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E8%AA%BF%E5%AD%90%E8%80%85%E3%81%AA%E5%AE%B6%E8%87%A3/6833330704?i=6833330834&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E3%81%8A%E8%AA%BF%E5%AD%90%E8%80%85%E3%81%AA%E5%AE%B6%E8%87%A3%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "画家キーフ",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%BB%E5%AE%B6%E3%82%AD%E3%83%BC%E3%83%95/6833330704?i=6833330835&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E7%94%BB%E5%AE%B6%E3%82%AD%E3%83%BC%E3%83%95%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "深まる謎",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B7%B1%E3%81%BE%E3%82%8B%E8%AC%8E/6833330704?i=6833330836&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E6%B7%B1%E3%81%BE%E3%82%8B%E8%AC%8E%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "キーフの正体",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%BC%E3%83%95%E3%81%AE%E6%AD%A3%E4%BD%93/6833330704?i=6833330837&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E3%82%AD%E3%83%BC%E3%83%95%E3%81%AE%E6%AD%A3%E4%BD%93%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "ここにいる理由",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%81%AB%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1/6833330704?i=6833330838&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20%E3%81%93%E3%81%93%E3%81%AB%E3%81%84%E3%82%8B%E7%90%86%E7%94%B1%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Still Water ～ピアノ Ver.～",
+                "itunes_url": "https://music.apple.com/jp/album/still-water-%E3%83%94%E3%82%A2%E3%83%8E-ver/6833330704?i=6833330839&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20Still%20Water%20%EF%BD%9E%E3%83%94%E3%82%A2%E3%83%8E%20Ver.%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Still Water ～オーケストラ Ver.～",
+                "itunes_url": "https://music.apple.com/jp/album/still-water-%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9-ver/6833330704?i=6833330841&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tensei%20Kizoku%2C%20Kantei%20Skill%20de%20Nariagaru%203rd%20Season%20Still%20Water%20%EF%BD%9E%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9%20Ver.%EF%BD%9E%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6833330704"
+      }
+    ]
+  },
+  {
+    "id": 64340,
+    "composer": "Yoshiaki Fujisawa",
+    "albums": [
+      {
+        "release_date": "2026-10-03",
+        "image": "image/ost/64340.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "アイテムの力",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%81%AE%E5%8A%9B/6810990604?i=6810990607&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%81%AE%E5%8A%9B%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "運命",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%8B%E5%91%BD/6810990604?i=6810990609&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%81%8B%E5%91%BD%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "どーなってんだこのゲーム!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%83%BC%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%93%E3%81%A0%E3%81%93%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0/6810990604?i=6810990611&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%A9%E3%83%BC%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%93%E3%81%A0%E3%81%93%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0!%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "サティスファイの世界",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%86%E3%82%A3%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%81%AE%E4%B8%96%E7%95%8C/6810990604?i=6810990613&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%B5%E3%83%86%E3%82%A3%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%81%AE%E4%B8%96%E7%95%8C%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "ようやく見つけた…!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%88%E3%81%86%E3%82%84%E3%81%8F%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F/6810990604?i=6810990938&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%88%E3%81%86%E3%82%84%E3%81%8F%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E2%80%A6!%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "力が、みなぎって…こない?",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8A%9B%E3%81%8C-%E3%81%BF%E3%81%AA%E3%81%8E%E3%81%A3%E3%81%A6-%E3%81%93%E3%81%AA%E3%81%84/6810990604?i=6810990941&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%8A%9B%E3%81%8C%E3%80%81%E3%81%BF%E3%81%AA%E3%81%8E%E3%81%A3%E3%81%A6%E2%80%A6%E3%81%93%E3%81%AA%E3%81%84%3F%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "サティスファイの可能性",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%86%E3%82%A3%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/6810990604?i=6810990944&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%B5%E3%83%86%E3%82%A3%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "理想と現実",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%90%86%E6%83%B3%E3%81%A8%E7%8F%BE%E5%AE%9F/6810990604?i=6810990945&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E7%90%86%E6%83%B3%E3%81%A8%E7%8F%BE%E5%AE%9F%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "血色の魔女",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A1%80%E8%89%B2%E3%81%AE%E9%AD%94%E5%A5%B3/6810990604?i=6810990946&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E8%A1%80%E8%89%B2%E3%81%AE%E9%AD%94%E5%A5%B3%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "もうちょっとだけ根性見せてみるか",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%81%A0%E3%81%91%E6%A0%B9%E6%80%A7%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%BF%E3%82%8B%E3%81%8B/6810990604?i=6810990951&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%82%E3%81%86%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%81%A0%E3%81%91%E6%A0%B9%E6%80%A7%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%BF%E3%82%8B%E3%81%8B%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "エントリー",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC/6810990604?i=6810990954&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "ステータス",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9/6810990604?i=6810991168&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "アイテム出現",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%87%BA%E7%8F%BE/6810990604?i=6810991169&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%87%BA%E7%8F%BE%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "ヤタン教",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A4%E3%82%BF%E3%83%B3%E6%95%99/6810990604?i=6810991173&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%83%A4%E3%82%BF%E3%83%B3%E6%95%99%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "不意打ち",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%8D%E6%84%8F%E6%89%93%E3%81%A1/6810990604?i=6810991181&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E4%B8%8D%E6%84%8F%E6%89%93%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "道は切り開くものだ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%93%E3%81%AF%E5%88%87%E3%82%8A%E9%96%8B%E3%81%8F%E3%82%82%E3%81%AE%E3%81%A0/6810990604?i=6810991183&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%81%93%E3%81%AF%E5%88%87%E3%82%8A%E9%96%8B%E3%81%8F%E3%82%82%E3%81%AE%E3%81%A0!%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "暗黒の女王",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9A%97%E9%BB%92%E3%81%AE%E5%A5%B3%E7%8E%8B/6810990604?i=6810991188&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E6%9A%97%E9%BB%92%E3%81%AE%E5%A5%B3%E7%8E%8B%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "た、助かったぁ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9F-%E5%8A%A9%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%81/6810990604?i=6810991190&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%9F%E3%80%81%E5%8A%A9%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%81%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "ゲー廃",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B2%E3%83%BC%E5%BB%83/6810990604?i=6810991192&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%B2%E3%83%BC%E5%BB%83%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "負け犬人生とはおさらばだ",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%B2%A0%E3%81%91%E7%8A%AC%E4%BA%BA%E7%94%9F%E3%81%A8%E3%81%AF%E3%81%8A%E3%81%95%E3%82%89%E3%81%B0%E3%81%A0/6810990604?i=6810991286&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E8%B2%A0%E3%81%91%E7%8A%AC%E4%BA%BA%E7%94%9F%E3%81%A8%E3%81%AF%E3%81%8A%E3%81%95%E3%82%89%E3%81%B0%E3%81%A0%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "いきなりなんなんだよ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%8D%E3%81%AA%E3%82%8A%E3%81%AA%E3%82%93%E3%81%AA%E3%82%93%E3%81%A0%E3%82%88/6810990604?i=6810991287&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%84%E3%81%8D%E3%81%AA%E3%82%8A%E3%81%AA%E3%82%93%E3%81%AA%E3%82%93%E3%81%A0%E3%82%88!%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "レジェンドアイテム",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0/6810990604?i=6810991289&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "まあ、なんとかしてみるさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%82-%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B%E3%81%95/6810990604?i=6810991291&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%BE%E3%81%82%E3%80%81%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B%E3%81%95%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "やったぜ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%A3%E3%81%9F%E3%81%9C/6810990604?i=6810991292&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%84%E3%81%A3%E3%81%9F%E3%81%9C!%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "クエスト",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/6810990604?i=6810991293&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "あーあ…",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%82%E3%83%BC%E3%81%82/6810990604?i=6810991305&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%82%E3%83%BC%E3%81%82%E2%80%A6%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "旅立ち",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%97%85%E7%AB%8B%E3%81%A1/6810990604?i=6810991308&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E6%97%85%E7%AB%8B%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "街角にて",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A1%97%E8%A7%92%E3%81%AB%E3%81%A6/6810990604?i=6810991309&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E8%A1%97%E8%A7%92%E3%81%AB%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "出会い",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%87%BA%E4%BC%9A%E3%81%84/6810990604?i=6810991311&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%87%BA%E4%BC%9A%E3%81%84%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "トラウマ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%A9%E3%82%A6%E3%83%9E/6810990604?i=6810991312&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%83%88%E3%83%A9%E3%82%A6%E3%83%9E%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "鍛錬",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%8D%9B%E9%8C%AC/6810990604?i=6810991681&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%8D%9B%E9%8C%AC%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "なんだ今の...?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%AA%E3%82%93%E3%81%A0%E4%BB%8A%E3%81%AE/6810990604?i=6810991685&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%AA%E3%82%93%E3%81%A0%E4%BB%8A%E3%81%AE...%3F%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "麗しの弓矢使い",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BA%97%E3%81%97%E3%81%AE%E5%BC%93%E7%9F%A2%E4%BD%BF%E3%81%84/6810990604?i=6810991688&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%BA%97%E3%81%97%E3%81%AE%E5%BC%93%E7%9F%A2%E4%BD%BF%E3%81%84%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "プライド",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89/6810990604?i=6810991691&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "過去の記憶",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%8E%E5%8E%BB%E3%81%AE%E8%A8%98%E6%86%B6/6810990604?i=6810991886&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%81%8E%E5%8E%BB%E3%81%AE%E8%A8%98%E6%86%B6%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "必ず復習してやる",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%85%E3%81%9A%E5%BE%A9%E7%BF%92%E3%81%97%E3%81%A6%E3%82%84%E3%82%8B/6810990604?i=6810991888&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%BF%85%E3%81%9A%E5%BE%A9%E7%BF%92%E3%81%97%E3%81%A6%E3%82%84%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "みんなのスキルが見たいな♡",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%8C%E8%A6%8B%E3%81%9F%E3%81%84%E3%81%AA/6810990604?i=6810991892&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%8C%E8%A6%8B%E3%81%9F%E3%81%84%E3%81%AA%E2%99%A1%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "どうするッ…!?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%83%83/6810990604?i=6810991894&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%83%83%E2%80%A6!%3F%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "クエスト発動",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E7%99%BA%E5%8B%95/6810990604?i=6810991897&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E7%99%BA%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "どうすりゃいいんだッ!?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%99%E3%82%8A%E3%82%83%E3%81%84%E3%81%84%E3%82%93%E3%81%A0%E3%83%83/6810990604?i=6810991910&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%A9%E3%81%86%E3%81%99%E3%82%8A%E3%82%83%E3%81%84%E3%81%84%E3%82%93%E3%81%A0%E3%83%83!%3F%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "どうすんのこれ…",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%99%E3%82%93%E3%81%AE%E3%81%93%E3%82%8C/6810990604?i=6810992137&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%A9%E3%81%86%E3%81%99%E3%82%93%E3%81%AE%E3%81%93%E3%82%8C%E2%80%A6%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "危機",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8D%B1%E6%A9%9F/6810990604?i=6810992140&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%8D%B1%E6%A9%9F%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "レベルアップ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%99%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97/6810990604?i=6810992142&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%83%AC%E3%83%99%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%20OST"
+              },
+              {
+                "track_no": 44,
+                "title": "データ解析",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%87%E3%83%BC%E3%82%BF%E8%A7%A3%E6%9E%90/6810990604?i=6810992146&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%83%87%E3%83%BC%E3%82%BF%E8%A7%A3%E6%9E%90%20OST"
+              },
+              {
+                "track_no": 45,
+                "title": "一気に行くぞ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E6%B0%97%E3%81%AB%E8%A1%8C%E3%81%8F%E3%81%9E/6810990604?i=6810992217&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E4%B8%80%E6%B0%97%E3%81%AB%E8%A1%8C%E3%81%8F%E3%81%9E!%20OST"
+              },
+              {
+                "track_no": 46,
+                "title": "クッ!どうすれば!?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%83-%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0/6810990604?i=6810992223&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%82%AF%E3%83%83!%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0!%3F%20OST"
+              },
+              {
+                "track_no": 47,
+                "title": "王女の品格",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8E%8B%E5%A5%B3%E3%81%AE%E5%93%81%E6%A0%BC/6810990604?i=6810992225&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E7%8E%8B%E5%A5%B3%E3%81%AE%E5%93%81%E6%A0%BC%20OST"
+              },
+              {
+                "track_no": 48,
+                "title": "思惑",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%80%9D%E6%83%91/6810990604?i=6810992229&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E6%80%9D%E6%83%91%20OST"
+              },
+              {
+                "track_no": 49,
+                "title": "囚われの身",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%9B%9A%E3%82%8F%E3%82%8C%E3%81%AE%E8%BA%AB/6810990604?i=6810992244&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%9B%9A%E3%82%8F%E3%82%8C%E3%81%AE%E8%BA%AB%20OST"
+              },
+              {
+                "track_no": 50,
+                "title": "邪教の誘惑",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%82%AA%E6%95%99%E3%81%AE%E8%AA%98%E6%83%91/6810990604?i=6810992489&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%82%AA%E6%95%99%E3%81%AE%E8%AA%98%E6%83%91%20OST"
+              },
+              {
+                "track_no": 51,
+                "title": "あーーーー!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%82%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%BC/6810990604?i=6810992496&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E3%81%82%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%BC!%20OST"
+              },
+              {
+                "track_no": 52,
+                "title": "先に行ってください!",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%85%88%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/6810990604?i=6810992499&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%85%88%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84!%20OST"
+              },
+              {
+                "track_no": 53,
+                "title": "野望",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%87%8E%E6%9C%9B/6810990604?i=6810992507&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%87%8E%E6%9C%9B%20OST"
+              },
+              {
+                "track_no": 54,
+                "title": "侵食",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BE%B5%E9%A3%9F/6810990604?i=6810992514&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E4%BE%B5%E9%A3%9F%20OST"
+              },
+              {
+                "track_no": 55,
+                "title": "出撃準備",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%87%BA%E6%92%83%E6%BA%96%E5%82%99/6810990604?i=6810992697&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%87%BA%E6%92%83%E6%BA%96%E5%82%99%20OST"
+              },
+              {
+                "track_no": 56,
+                "title": "邪神の力",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%82%AA%E7%A5%9E%E3%81%AE%E5%8A%9B/6810990604?i=6810992698&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E9%82%AA%E7%A5%9E%E3%81%AE%E5%8A%9B%20OST"
+              },
+              {
+                "track_no": 57,
+                "title": "妖しい微笑み",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A6%96%E3%81%97%E3%81%84%E5%BE%AE%E7%AC%91%E3%81%BF/6810990604?i=6810992700&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E5%A6%96%E3%81%97%E3%81%84%E5%BE%AE%E7%AC%91%E3%81%BF%20OST"
+              },
+              {
+                "track_no": 58,
+                "title": "俺は伝説の鍛治職人",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BF%BA%E3%81%AF%E4%BC%9D%E8%AA%AC%E3%81%AE%E9%8D%9B%E6%B2%BB%E8%81%B7%E4%BA%BA/6810990604?i=6810992705&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Tempal%3A%20Item%20no%20Chikara%20%E4%BF%BA%E3%81%AF%E4%BC%9D%E8%AA%AC%E3%81%AE%E9%8D%9B%E6%B2%BB%E8%81%B7%E4%BA%BA%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6810990604"
+      }
+    ]
+  },
+  {
+    "id": 63489,
+    "composer": "Yoshihisa Hirano",
+    "albums": [
+      {
+        "release_date": "2026-11-25",
+        "image": "image/ost/63489.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "The Theme: Yuri and Kail",
+                "itunes_url": "https://music.apple.com/jp/album/the-theme-yuri-and-kail/6833317335?i=6833317336&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Theme%3A%20Yuri%20and%20Kail%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "A Bright Smile",
+                "itunes_url": "https://music.apple.com/jp/album/a-bright-smile/6833317335?i=6833317337&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20A%20Bright%20Smile%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Man of Destiny",
+                "itunes_url": "https://music.apple.com/jp/album/man-of-destiny/6833317335?i=6833317338&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Man%20of%20Destiny%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "The Warriors",
+                "itunes_url": "https://music.apple.com/jp/album/the-warriors/6833317335?i=6833317339&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Warriors%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "The Warriors (INST ver.)",
+                "itunes_url": "https://music.apple.com/jp/album/the-warriors-inst-ver/6833317335?i=6833317340&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Warriors%20(INST%20ver.)%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Triumphal March",
+                "itunes_url": "https://music.apple.com/jp/album/triumphal-march/6833317335?i=6833317341&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Triumphal%20March%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Demon",
+                "itunes_url": "https://music.apple.com/jp/album/demon/6833317335?i=6833317342&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Demon%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "An Ominous Feeling",
+                "itunes_url": "https://music.apple.com/jp/album/an-ominous-feeling/6833317335?i=6833317344&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20An%20Ominous%20Feeling%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Affliction",
+                "itunes_url": "https://music.apple.com/jp/album/affliction/6833317335?i=6833317347&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Affliction%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "The Swift Horse",
+                "itunes_url": "https://music.apple.com/jp/album/the-swift-horse/6833317335?i=6833317468&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Swift%20Horse%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Life in the Palace",
+                "itunes_url": "https://music.apple.com/jp/album/life-in-the-palace/6833317335?i=6833317469&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Life%20in%20the%20Palace%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Losing Heart",
+                "itunes_url": "https://music.apple.com/jp/album/losing-heart/6833317335?i=6833317470&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Losing%20Heart%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Hurting Heart",
+                "itunes_url": "https://music.apple.com/jp/album/hurting-heart/6833317335?i=6833317471&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Hurting%20Heart%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Strangeness",
+                "itunes_url": "https://music.apple.com/jp/album/strangeness/6833317335?i=6833317473&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Strangeness%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Close Call",
+                "itunes_url": "https://music.apple.com/jp/album/close-call/6833317335?i=6833317474&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Close%20Call%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Inferior",
+                "itunes_url": "https://music.apple.com/jp/album/inferior/6833317335?i=6833317475&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Inferior%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Eyes of Sorrow",
+                "itunes_url": "https://music.apple.com/jp/album/eyes-of-sorrow/6833317335?i=6833317477&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Eyes%20of%20Sorrow%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Peaceful Life",
+                "itunes_url": "https://music.apple.com/jp/album/peaceful-life/6833317335?i=6833317478&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Peaceful%20Life%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Tomorrow Is Another Day",
+                "itunes_url": "https://music.apple.com/jp/album/tomorrow-is-another-day/6833317335?i=6833317480&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Tomorrow%20Is%20Another%20Day%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Kindness",
+                "itunes_url": "https://music.apple.com/jp/album/kindness/6833317335?i=6833317482&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Kindness%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "The Majestic Land",
+                "itunes_url": "https://music.apple.com/jp/album/the-majestic-land/6833317335?i=6833317483&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Majestic%20Land%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Understanding Each Other",
+                "itunes_url": "https://music.apple.com/jp/album/understanding-each-other/6833317335?i=6833317484&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Understanding%20Each%20Other%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Evil Scheme",
+                "itunes_url": "https://music.apple.com/jp/album/evil-scheme/6833317335?i=6833317485&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Evil%20Scheme%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "The Villainess",
+                "itunes_url": "https://music.apple.com/jp/album/the-villainess/6833317335?i=6833317486&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Villainess%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Entering Battle",
+                "itunes_url": "https://music.apple.com/jp/album/entering-battle/6833317335?i=6833317487&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Entering%20Battle%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "In the Town",
+                "itunes_url": "https://music.apple.com/jp/album/in-the-town/6833317335?i=6833317488&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20In%20the%20Town%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "Compassion",
+                "itunes_url": "https://music.apple.com/jp/album/compassion/6833317335?i=6833317489&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Compassion%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Disheartening",
+                "itunes_url": "https://music.apple.com/jp/album/disheartening/6833317335?i=6833317490&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Disheartening%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "Sad Hug",
+                "itunes_url": "https://music.apple.com/jp/album/sad-hug/6833317335?i=6833317492&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Sad%20Hug%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Dark Clouds",
+                "itunes_url": "https://music.apple.com/jp/album/dark-clouds/6833317335?i=6833317493&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Dark%20Clouds%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "Exotic",
+                "itunes_url": "https://music.apple.com/jp/album/exotic/6833317335?i=6833317494&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Exotic%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "Military Council",
+                "itunes_url": "https://music.apple.com/jp/album/military-council/6833317335?i=6833317496&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Military%20Council%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "Pathetic",
+                "itunes_url": "https://music.apple.com/jp/album/pathetic/6833317335?i=6833317497&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Pathetic%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "The Fate of Two",
+                "itunes_url": "https://music.apple.com/jp/album/the-fate-of-two/6833317335?i=6833317560&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Fate%20of%20Two%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "Reunion",
+                "itunes_url": "https://music.apple.com/jp/album/reunion/6833317335?i=6833317562&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Reunion%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "予告01",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%88%E5%91%8A01/6833317335?i=6833317563&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20%E4%BA%88%E5%91%8A01%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Prologue",
+                "itunes_url": "https://music.apple.com/jp/album/prologue/6833317335?i=6833317564&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Prologue%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Restless",
+                "itunes_url": "https://music.apple.com/jp/album/restless/6833317335?i=6833317565&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Restless%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "In Despair",
+                "itunes_url": "https://music.apple.com/jp/album/in-despair/6833317335?i=6833317566&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20In%20Despair%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Harsh Conditions",
+                "itunes_url": "https://music.apple.com/jp/album/harsh-conditions/6833317335?i=6833317567&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Harsh%20Conditions%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Misconceptions",
+                "itunes_url": "https://music.apple.com/jp/album/misconceptions/6833317335?i=6833317568&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Misconceptions%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Lonesome",
+                "itunes_url": "https://music.apple.com/jp/album/lonesome/6833317335?i=6833317569&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Lonesome%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Goddess Descends",
+                "itunes_url": "https://music.apple.com/jp/album/goddess-descends/6833317335?i=6833317570&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Goddess%20Descends%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "予告03",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%88%E5%91%8A03/6833317335?i=6833317571&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20%E4%BA%88%E5%91%8A03%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Ouch!",
+                "itunes_url": "https://music.apple.com/jp/album/ouch/6833317335?i=6833317572&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Ouch!%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Little Love",
+                "itunes_url": "https://music.apple.com/jp/album/little-love/6833317335?i=6833317573&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Little%20Love%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Warning Signs",
+                "itunes_url": "https://music.apple.com/jp/album/warning-signs/6833317335?i=6833317574&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Warning%20Signs%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Sense of Tension",
+                "itunes_url": "https://music.apple.com/jp/album/sense-of-tension/6833317335?i=6833317575&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Sense%20of%20Tension%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Divinity",
+                "itunes_url": "https://music.apple.com/jp/album/divinity/6833317335?i=6833317576&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Divinity%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Affectionate Smile",
+                "itunes_url": "https://music.apple.com/jp/album/affectionate-smile/6833317335?i=6833317577&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Affectionate%20Smile%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Serenity",
+                "itunes_url": "https://music.apple.com/jp/album/serenity/6833317335?i=6833317578&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Serenity%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Interrupted Words",
+                "itunes_url": "https://music.apple.com/jp/album/interrupted-words/6833317335?i=6833317579&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Interrupted%20Words%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Impatience",
+                "itunes_url": "https://music.apple.com/jp/album/impatience/6833317335?i=6833317580&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Impatience%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Tossed by Fate",
+                "itunes_url": "https://music.apple.com/jp/album/tossed-by-fate/6833317335?i=6833317581&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Tossed%20by%20Fate%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Heartache",
+                "itunes_url": "https://music.apple.com/jp/album/heartache/6833317335?i=6833317582&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Heartache%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "予告02",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%88%E5%91%8A02/6833317335?i=6833317583&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20%E4%BA%88%E5%91%8A02%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Separation",
+                "itunes_url": "https://music.apple.com/jp/album/separation/6833317335?i=6833317584&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Separation%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Alone in the Unknown Land",
+                "itunes_url": "https://music.apple.com/jp/album/alone-in-the-unknown-land/6833317335?i=6833317585&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Alone%20in%20the%20Unknown%20Land%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Sobbing",
+                "itunes_url": "https://music.apple.com/jp/album/sobbing/6833317335?i=6833317586&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20Sobbing%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "The Large-scale Army",
+                "itunes_url": "https://music.apple.com/jp/album/the-large-scale-army/6833317335?i=6833317587&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Large-scale%20Army%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "The Future Together",
+                "itunes_url": "https://music.apple.com/jp/album/the-future-together/6833317335?i=6833317588&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Sora%20wa%20Akai%20Kawa%20no%20Hotori%20The%20Future%20Together%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6833317335"
+      }
+    ]
+  },
+  {
+    "id": 63382,
+    "composer": "Naoki Endou",
+    "albums": [
+      {
+        "release_date": "2026-10-21",
+        "image": "image/ost/63382.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "一輪の花",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E8%BC%AA%E3%81%AE%E8%8A%B1/6818434842?i=6818434843&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E4%B8%80%E8%BC%AA%E3%81%AE%E8%8A%B1%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "聡明な子",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%81%A1%E6%98%8E%E3%81%AA%E5%AD%90/6818434842?i=6818434844&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%81%A1%E6%98%8E%E3%81%AA%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "鋭い子",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%8B%AD%E3%81%84%E5%AD%90/6818434842?i=6818434845&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%8B%AD%E3%81%84%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "強い子",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BC%B7%E3%81%84%E5%AD%90/6818434842?i=6818434846&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%BC%B7%E3%81%84%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "華麗に戦う子",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E9%BA%97%E3%81%AB%E6%88%A6%E3%81%86%E5%AD%90/6818434842?i=6818434847&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8F%AF%E9%BA%97%E3%81%AB%E6%88%A6%E3%81%86%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "圧倒的な子",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%9C%A7%E5%80%92%E7%9A%84%E3%81%AA%E5%AD%90/6818434842?i=6818434848&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%9C%A7%E5%80%92%E7%9A%84%E3%81%AA%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "使命と献身",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BD%BF%E5%91%BD%E3%81%A8%E7%8C%AE%E8%BA%AB/6818434842?i=6818434849&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E4%BD%BF%E5%91%BD%E3%81%A8%E7%8C%AE%E8%BA%AB%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "覚悟",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A6%9A%E6%82%9F/6818434842?i=6818434850&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%A6%9A%E6%82%9F%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "お嬢様。",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E5%AC%A2%E6%A7%98/6818434842?i=6818434851&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%8A%E5%AC%A2%E6%A7%98%E3%80%82%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "お嬢様、、?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E5%AC%A2%E6%A7%98/6818434842?i=6818434852&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%8A%E5%AC%A2%E6%A7%98%E3%80%81%E3%80%81%3F%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "お嬢様!!!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E5%AC%A2%E6%A7%98/6818434842?i=6818434853&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%8A%E5%AC%A2%E6%A7%98!!!%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "どなた様でしょう?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%AA%E3%81%9F%E6%A7%98%E3%81%A7%E3%81%97%E3%82%87%E3%81%86/6818434842?i=6818434854&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%A9%E3%81%AA%E3%81%9F%E6%A7%98%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%3F%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "いざ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%96/6818434842?i=6818434855&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%84%E3%81%96!%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "温かい子",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B8%A9%E3%81%8B%E3%81%84%E5%AD%90/6818434842?i=6818435036&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%B8%A9%E3%81%8B%E3%81%84%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "夢をもつ子",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%82%92%E3%82%82%E3%81%A4%E5%AD%90/6818434842?i=6818435037&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%A4%A2%E3%82%92%E3%82%82%E3%81%A4%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "すすめ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%99%E3%82%81/6818434842?i=6818435038&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%99%E3%81%99%E3%82%81!%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "真っ直ぐな子",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9C%9F%E3%81%A3%E7%9B%B4%E3%81%90%E3%81%AA%E5%AD%90/6818434842?i=6818435039&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%9C%9F%E3%81%A3%E7%9B%B4%E3%81%90%E3%81%AA%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "張り合う子",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BC%B5%E3%82%8A%E5%90%88%E3%81%86%E5%AD%90/6818434842?i=6818435040&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%BC%B5%E3%82%8A%E5%90%88%E3%81%86%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "自虐的な子",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%87%AA%E8%99%90%E7%9A%84%E3%81%AA%E5%AD%90/6818434842?i=6818435041&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%87%AA%E8%99%90%E7%9A%84%E3%81%AA%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "疾走",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%96%BE%E8%B5%B0/6818434842?i=6818435042&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%96%BE%E8%B5%B0%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "対峙",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AF%BE%E5%B3%99/6818434842?i=6818435043&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%AF%BE%E5%B3%99%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "洞察",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B4%9E%E5%AF%9F/6818434842?i=6818435044&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%B4%9E%E5%AF%9F%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "圧倒",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%9C%A7%E5%80%92/6818434842?i=6818435045&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%9C%A7%E5%80%92%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "うずまく暴力",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9A%E3%81%BE%E3%81%8F%E6%9A%B4%E5%8A%9B/6818434842?i=6818435046&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%86%E3%81%9A%E3%81%BE%E3%81%8F%E6%9A%B4%E5%8A%9B%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "華麗で明るい生活",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E9%BA%97%E3%81%A7%E6%98%8E%E3%82%8B%E3%81%84%E7%94%9F%E6%B4%BB/6818434842?i=6818435047&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8F%AF%E9%BA%97%E3%81%A7%E6%98%8E%E3%82%8B%E3%81%84%E7%94%9F%E6%B4%BB%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "だんらん",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A0%E3%82%93%E3%82%89%E3%82%93/6818434842?i=6818435048&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%A0%E3%82%93%E3%82%89%E3%82%93%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "華麗で優雅な生活",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E9%BA%97%E3%81%A7%E5%84%AA%E9%9B%85%E3%81%AA%E7%94%9F%E6%B4%BB/6818434842?i=6818435049&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8F%AF%E9%BA%97%E3%81%A7%E5%84%AA%E9%9B%85%E3%81%AA%E7%94%9F%E6%B4%BB%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "王国の希望に満ちた人たち",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8E%8B%E5%9B%BD%E3%81%AE%E5%B8%8C%E6%9C%9B%E3%81%AB%E6%BA%80%E3%81%A1%E3%81%9F%E4%BA%BA%E3%81%9F%E3%81%A1/6818434842?i=6818435050&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%8E%8B%E5%9B%BD%E3%81%AE%E5%B8%8C%E6%9C%9B%E3%81%AB%E6%BA%80%E3%81%A1%E3%81%9F%E4%BA%BA%E3%81%9F%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "王国の忙しい人たち",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8E%8B%E5%9B%BD%E3%81%AE%E5%BF%99%E3%81%97%E3%81%84%E4%BA%BA%E3%81%9F%E3%81%A1/6818434842?i=6818435051&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%8E%8B%E5%9B%BD%E3%81%AE%E5%BF%99%E3%81%97%E3%81%84%E4%BA%BA%E3%81%9F%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "学び",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AD%A6%E3%81%B3/6818434842?i=6818435052&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%AD%A6%E3%81%B3%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "見渡す",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A6%8B%E6%B8%A1%E3%81%99/6818434842?i=6818435053&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%A6%8B%E6%B8%A1%E3%81%99%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "緊迫",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B7%8A%E8%BF%AB/6818434842?i=6818435054&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%B7%8A%E8%BF%AB%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "黄昏",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BB%84%E6%98%8F/6818434842?i=6818435055&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%BB%84%E6%98%8F%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "近づき",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%BF%91%E3%81%A5%E3%81%8D/6818434842?i=6818435056&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%BF%91%E3%81%A5%E3%81%8D%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "ゴーゴー!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%82%B4%E3%83%BC/6818434842?i=6818435057&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%82%B4%E3%83%BC%E3%82%B4%E3%83%BC!%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "ともだち",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1/6818434842?i=6818435058&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "病弱令嬢に転生した神殺しの武人の華麗なる無双",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%97%85%E5%BC%B1%E4%BB%A4%E5%AC%A2%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E7%A5%9E%E6%AE%BA%E3%81%97%E3%81%AE%E6%AD%A6%E4%BA%BA%E3%81%AE%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E7%84%A1%E5%8F%8C/6818434842?i=6818435059&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%97%85%E5%BC%B1%E4%BB%A4%E5%AC%A2%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E7%A5%9E%E6%AE%BA%E3%81%97%E3%81%AE%E6%AD%A6%E4%BA%BA%E3%81%AE%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E7%84%A1%E5%8F%8C%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "ふしぎな力",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%97%E3%81%8E%E3%81%AA%E5%8A%9B/6818434842?i=6818435060&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%B5%E3%81%97%E3%81%8E%E3%81%AA%E5%8A%9B%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "生きる",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%82%8B/6818434842?i=6818435061&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%94%9F%E3%81%8D%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "氣",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%A3/6818434842?i=6818435062&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%B0%A3%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "王都の街",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8E%8B%E9%83%BD%E3%81%AE%E8%A1%97/6818434842?i=6818435063&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%8E%8B%E9%83%BD%E3%81%AE%E8%A1%97%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "短めのバカンス",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9F%AD%E3%82%81%E3%81%AE%E3%83%90%E3%82%AB%E3%83%B3%E3%82%B9/6818434842?i=6818435064&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%9F%AD%E3%82%81%E3%81%AE%E3%83%90%E3%82%AB%E3%83%B3%E3%82%B9%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "あやしい気",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%84%E3%81%97%E3%81%84%E6%B0%97/6818434842?i=6818435065&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%82%E3%82%84%E3%81%97%E3%81%84%E6%B0%97%20OST"
+              },
+              {
+                "track_no": 44,
+                "title": "魔法映像用自由利用可能音楽①",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E6%98%A0%E5%83%8F%E7%94%A8%E8%87%AA%E7%94%B1%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E9%9F%B3%E6%A5%BD/6818434842?i=6818435096&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%AD%94%E6%B3%95%E6%98%A0%E5%83%8F%E7%94%A8%E8%87%AA%E7%94%B1%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E9%9F%B3%E6%A5%BD%E2%91%A0%20OST"
+              },
+              {
+                "track_no": 45,
+                "title": "魔法映像用自由利用可能音楽②",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E6%98%A0%E5%83%8F%E7%94%A8%E8%87%AA%E7%94%B1%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E9%9F%B3%E6%A5%BD/6818434842?i=6818435097&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%AD%94%E6%B3%95%E6%98%A0%E5%83%8F%E7%94%A8%E8%87%AA%E7%94%B1%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E9%9F%B3%E6%A5%BD%E2%91%A1%20OST"
+              },
+              {
+                "track_no": 46,
+                "title": "魔法映像用自由利用可能音楽③",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E6%98%A0%E5%83%8F%E7%94%A8%E8%87%AA%E7%94%B1%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E9%9F%B3%E6%A5%BD/6818434842?i=6818435098&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%AD%94%E6%B3%95%E6%98%A0%E5%83%8F%E7%94%A8%E8%87%AA%E7%94%B1%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD%E9%9F%B3%E6%A5%BD%E2%91%A2%20OST"
+              },
+              {
+                "track_no": 47,
+                "title": "華麗なピアノ①",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E9%BA%97%E3%81%AA%E3%83%94%E3%82%A2%E3%83%8E/6818434842?i=6818435099&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8F%AF%E9%BA%97%E3%81%AA%E3%83%94%E3%82%A2%E3%83%8E%E2%91%A0%20OST"
+              },
+              {
+                "track_no": 48,
+                "title": "華麗なピアノ②",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E9%BA%97%E3%81%AA%E3%83%94%E3%82%A2%E3%83%8E/6818434842?i=6818435100&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8F%AF%E9%BA%97%E3%81%AA%E3%83%94%E3%82%A2%E3%83%8E%E2%91%A1%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "つわものたち",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A4%E3%82%8F%E3%82%82%E3%81%AE%E3%81%9F%E3%81%A1/6818434842?i=6818435101&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%A4%E3%82%8F%E3%82%82%E3%81%AE%E3%81%9F%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "修行",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BF%AE%E8%A1%8C/6818434842?i=6818435102&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E4%BF%AE%E8%A1%8C%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "達成!",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%94%E6%88%90/6818434842?i=6818435103&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%81%94%E6%88%90!%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "安堵",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AE%89%E5%A0%B5/6818434842?i=6818435104&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%AE%89%E5%A0%B5%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "アルトワール建国記",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%83%88%E3%83%AF%E3%83%BC%E3%83%AB%E5%BB%BA%E5%9B%BD%E8%A8%98/6818434842?i=6818435105&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%82%A2%E3%83%AB%E3%83%88%E3%83%AF%E3%83%BC%E3%83%AB%E5%BB%BA%E5%9B%BD%E8%A8%98%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "きゃっきゃする子",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%83%E3%81%A3%E3%81%8D%E3%82%83%E3%81%99%E3%82%8B%E5%AD%90/6818434842?i=6818435106&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%8D%E3%82%83%E3%81%A3%E3%81%8D%E3%82%83%E3%81%99%E3%82%8B%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "繰り出そう!",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B9%B0%E3%82%8A%E5%87%BA%E3%81%9D%E3%81%86/6818434842?i=6818435107&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%B9%B0%E3%82%8A%E5%87%BA%E3%81%9D%E3%81%86!%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "可愛いプレゼン",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8F%AF%E6%84%9B%E3%81%84%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3/6818434842?i=6818435108&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%8F%AF%E6%84%9B%E3%81%84%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "料理する子",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%96%99%E7%90%86%E3%81%99%E3%82%8B%E5%AD%90/6818434842?i=6818435109&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%96%99%E7%90%86%E3%81%99%E3%82%8B%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "日常を過ごす子",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%97%A5%E5%B8%B8%E3%82%92%E9%81%8E%E3%81%94%E3%81%99%E5%AD%90/6818434842?i=6818435110&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%97%A5%E5%B8%B8%E3%82%92%E9%81%8E%E3%81%94%E3%81%99%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "それぞれの季節",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E5%AD%A3%E7%AF%80/6818434842?i=6818435111&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E5%AD%A3%E7%AF%80%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "訓練だ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A8%93%E7%B7%B4%E3%81%A0/6818434842?i=6818435112&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%A8%93%E7%B7%B4%E3%81%A0!%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "ワナワナ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%8A%E3%83%AF%E3%83%8A/6818434842?i=6818435113&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%83%AF%E3%83%8A%E3%83%AF%E3%83%8A%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "華麗で優雅な夜",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8F%AF%E9%BA%97%E3%81%A7%E5%84%AA%E9%9B%85%E3%81%AA%E5%A4%9C/6818434842?i=6818435114&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8F%AF%E9%BA%97%E3%81%A7%E5%84%AA%E9%9B%85%E3%81%AA%E5%A4%9C%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "不穏",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%8D%E7%A9%8F/6818434842?i=6818435116&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E4%B8%8D%E7%A9%8F%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "王国の星",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8E%8B%E5%9B%BD%E3%81%AE%E6%98%9F/6818434842?i=6818435118&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E7%8E%8B%E5%9B%BD%E3%81%AE%E6%98%9F%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "ビッグなプロジェクト",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%93%E3%83%83%E3%82%B0%E3%81%AA%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88/6818434842?i=6818435119&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%83%93%E3%83%83%E3%82%B0%E3%81%AA%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "成就",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%88%90%E5%B0%B1/6818434842?i=6818435120&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%88%90%E5%B0%B1%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "おめでとう",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86/6818434842?i=6818435121&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "忙しい子",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%99%E3%81%97%E3%81%84%E5%AD%90/6818434842?i=6818435122&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%BF%99%E3%81%97%E3%81%84%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "限界突破!",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%99%90%E7%95%8C%E7%AA%81%E7%A0%B4/6818434842?i=6818435123&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%99%90%E7%95%8C%E7%AA%81%E7%A0%B4!%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "走る子",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%B5%B0%E3%82%8B%E5%AD%90/6818434842?i=6818435124&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%B5%B0%E3%82%8B%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "荘厳",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8D%98%E5%8E%B3/6818434842?i=6818435125&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%8D%98%E5%8E%B3%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "前を見つめて",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%89%8D%E3%82%92%E8%A6%8B%E3%81%A4%E3%82%81%E3%81%A6/6818434842?i=6818435126&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%89%8D%E3%82%92%E8%A6%8B%E3%81%A4%E3%82%81%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "過去",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%8E%E5%8E%BB/6818434842?i=6818435127&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%81%8E%E5%8E%BB%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "裏の世界",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A3%8F%E3%81%AE%E4%B8%96%E7%95%8C/6818434842?i=6818435128&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%A3%8F%E3%81%AE%E4%B8%96%E7%95%8C%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "迫る危険",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%BF%AB%E3%82%8B%E5%8D%B1%E9%99%BA/6818434842?i=6818435129&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E8%BF%AB%E3%82%8B%E5%8D%B1%E9%99%BA%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "開眼",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%96%8B%E7%9C%BC/6818434842?i=6818435130&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%96%8B%E7%9C%BC%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "ハードボイルド",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%89%E3%83%9C%E3%82%A4%E3%83%AB%E3%83%89/6818434842?i=6818435131&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E3%83%8F%E3%83%BC%E3%83%89%E3%83%9C%E3%82%A4%E3%83%AB%E3%83%89%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "哀愁",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%93%80%E6%84%81/6818434842?i=6818435132&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%93%80%E6%84%81%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "強者の日常",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BC%B7%E8%80%85%E3%81%AE%E6%97%A5%E5%B8%B8/6818434842?i=6818435133&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%BC%B7%E8%80%85%E3%81%AE%E6%97%A5%E5%B8%B8%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "戦いの日々",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%88%A6%E3%81%84%E3%81%AE%E6%97%A5%E3%80%85/6818434842?i=6818435134&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%88%A6%E3%81%84%E3%81%AE%E6%97%A5%E3%80%85%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "鼓動",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BC%93%E5%8B%95/6818434842?i=6818435135&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%BC%93%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "再戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%8D%E6%88%A6/6818434842?i=6818435136&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E5%86%8D%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "静と動",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9D%99%E3%81%A8%E5%8B%95/6818434842?i=6818435137&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E9%9D%99%E3%81%A8%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "成長",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%88%90%E9%95%B7/6818434842?i=6818435138&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%88%90%E9%95%B7%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "拳と拳",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%8B%B3%E3%81%A8%E6%8B%B3/6818434842?i=6818435139&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%8B%B3%E3%81%A8%E6%8B%B3%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "果てない夢",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9E%9C%E3%81%A6%E3%81%AA%E3%81%84%E5%A4%A2/6818434842?i=6818435140&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20%E6%9E%9C%E3%81%A6%E3%81%AA%E3%81%84%E5%A4%A2%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "Deux Livres (TV size)",
+                "itunes_url": "https://music.apple.com/jp/album/deux-livres-tv-size/6818434842?i=6818435141&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kyouran%20Reijou%20Nia%20Liston%20Deux%20Livres%20(TV%20size)%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6818434842"
+      }
+    ]
+  },
+  {
+    "id": 59217,
+    "composer": "",
+    "albums": [
+      {
+        "release_date": "2026-11-06",
+        "image": "image/ost/59217.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "星空に憧れを",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%98%9F%E7%A9%BA%E3%81%AB%E6%86%A7%E3%82%8C%E3%82%92/6823568240?i=6823568242&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E6%98%9F%E7%A9%BA%E3%81%AB%E6%86%A7%E3%82%8C%E3%82%92%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "ちゃくち",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1/6823568240?i=6823568245&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "うわー!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%8F%E3%83%BC/6823568240?i=6823568246&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%86%E3%82%8F%E3%83%BC!%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "おいしいごはん",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E3%81%94%E3%81%AF%E3%82%93/6823568240?i=6823568248&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E3%81%94%E3%81%AF%E3%82%93%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "orz",
+                "itunes_url": "https://music.apple.com/jp/album/orz/6823568240?i=6823568249&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20orz%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "ごー!ごー!エリー",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%94%E3%83%BC-%E3%81%94%E3%83%BC-%E3%82%A8%E3%83%AA%E3%83%BC/6823568240?i=6823568520&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%94%E3%83%BC!%E3%81%94%E3%83%BC!%E3%82%A8%E3%83%AA%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "かいぎ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%84%E3%81%8E/6823568240?i=6823568522&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%8B%E3%81%84%E3%81%8E!%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "なにもの?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%AA%E3%81%AB%E3%82%82%E3%81%AE/6823568240?i=6823568523&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%AA%E3%81%AB%E3%82%82%E3%81%AE%3F%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "おともだち作戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1%E4%BD%9C%E6%88%A6/6823568240?i=6823568525&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%8A%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1%E4%BD%9C%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "pavilion",
+                "itunes_url": "https://music.apple.com/jp/album/pavilion/6823568240?i=6823568528&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20pavilion%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Speed Race:TOKYO",
+                "itunes_url": "https://music.apple.com/jp/album/speed-race-tokyo/6823568240?i=6823568529&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Speed%20Race%3ATOKYO%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "ぼうそう",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%BC%E3%81%86%E3%81%9D%E3%81%86/6823568240?i=6823568533&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%BC%E3%81%86%E3%81%9D%E3%81%86%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "ひとりぼっち?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%BC%E3%81%A3%E3%81%A1/6823568240?i=6823568534&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%BC%E3%81%A3%E3%81%A1%3F%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "うちゅうせんそう",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%A1%E3%82%85%E3%81%86%E3%81%9B%E3%82%93%E3%81%9D%E3%81%86/6823568240?i=6823568535&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%86%E3%81%A1%E3%82%85%E3%81%86%E3%81%9B%E3%82%93%E3%81%9D%E3%81%86%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "しんりゃくしゃ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%97%E3%82%93%E3%82%8A%E3%82%83%E3%81%8F%E3%81%97%E3%82%83/6823568240?i=6823568536&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%81%97%E3%82%93%E3%82%8A%E3%82%83%E3%81%8F%E3%81%97%E3%82%83%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "“つながる”",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B/6823568240?i=6823568538&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E2%80%9C%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%E2%80%9D%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "ラブカルチャー",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%96%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC/6823568240?i=6823568540&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%83%A9%E3%83%96%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "TERASE",
+                "itunes_url": "https://music.apple.com/jp/album/terase/6823568240?i=6823568541&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20TERASE%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Shoot Shoot Shoot (GROTESQQQUE Remix)",
+                "itunes_url": "https://music.apple.com/jp/album/shoot-shoot-shoot-grotesqqque-remix/6823568240?i=6823568543&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Shoot%20Shoot%20Shoot%20(GROTESQQQUE%20Remix)%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "City Refrain",
+                "itunes_url": "https://music.apple.com/jp/album/city-refrain/6823568240?i=6823568546&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20City%20Refrain%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "FULL THROTTLE",
+                "itunes_url": "https://music.apple.com/jp/album/full-throttle/6823568240?i=6823568547&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20FULL%20THROTTLE%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "WOLFPACK",
+                "itunes_url": "https://music.apple.com/jp/album/wolfpack/6823568240?i=6823568548&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20WOLFPACK%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "ZUKIZUKI",
+                "itunes_url": "https://music.apple.com/jp/album/zukizuki/6823568240?i=6823568611&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20ZUKIZUKI%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Tokyo Gals",
+                "itunes_url": "https://music.apple.com/jp/album/tokyo-gals/6823568240?i=6823568612&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Tokyo%20Gals%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Game in Progress",
+                "itunes_url": "https://music.apple.com/jp/album/game-in-progress/6823568240?i=6823568613&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Game%20in%20Progress%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "天井の街",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BA%95%E3%81%AE%E8%A1%97/6823568240?i=6823568614&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E5%A4%A9%E4%BA%95%E3%81%AE%E8%A1%97%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "City Refrain Ⅱ",
+                "itunes_url": "https://music.apple.com/jp/album/city-refrain/6823568240?i=6823568616&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20City%20Refrain%20%E2%85%A1%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Dead Flutter",
+                "itunes_url": "https://music.apple.com/jp/album/dead-flutter/6823568240?i=6823568617&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Dead%20Flutter%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Steel My Soul",
+                "itunes_url": "https://music.apple.com/jp/album/steel-my-soul/6823568240?i=6823568618&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Steel%20My%20Soul%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Game in Progress Ⅱ",
+                "itunes_url": "https://music.apple.com/jp/album/game-in-progress/6823568240?i=6823568619&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Game%20in%20Progress%20%E2%85%A1%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "In Ink",
+                "itunes_url": "https://music.apple.com/jp/album/in-ink/6823568240?i=6823568622&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20In%20Ink%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Hidden Route",
+                "itunes_url": "https://music.apple.com/jp/album/hidden-route/6823568240?i=6823568624&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Hidden%20Route%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Salvation",
+                "itunes_url": "https://music.apple.com/jp/album/salvation/6823568240?i=6823568626&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Salvation%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "ヒカリ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%AB%E3%83%AA/6823568240?i=6823568628&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%83%92%E3%82%AB%E3%83%AA%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Have a good one",
+                "itunes_url": "https://music.apple.com/jp/album/have-a-good-one/6823568240?i=6823568630&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Have%20a%20good%20one%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 3,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "When I Met the Night",
+                "itunes_url": "https://music.apple.com/jp/album/when-i-met-the-night/6823568240?i=6823568631&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20When%20I%20Met%20the%20Night%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Strings Vivantes",
+                "itunes_url": "https://music.apple.com/jp/album/strings-vivantes/6823568240?i=6823568634&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Strings%20Vivantes%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Nuit: Rituel",
+                "itunes_url": "https://music.apple.com/jp/album/nuit-rituel/6823568240?i=6823568635&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Nuit%3A%20Rituel%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Reminiscence",
+                "itunes_url": "https://music.apple.com/jp/album/reminiscence/6823568240?i=6823568636&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Reminiscence%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "TINY LUCK",
+                "itunes_url": "https://music.apple.com/jp/album/tiny-luck/6823568240?i=6823568639&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20TINY%20LUCK%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Abandoned Shibuya",
+                "itunes_url": "https://music.apple.com/jp/album/abandoned-shibuya/6823568240?i=6823568794&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Abandoned%20Shibuya%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Displaced",
+                "itunes_url": "https://music.apple.com/jp/album/displaced/6823568240?i=6823568795&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Displaced%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Rainbow Fall",
+                "itunes_url": "https://music.apple.com/jp/album/rainbow-fall/6823568240?i=6823568796&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Rainbow%20Fall%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Low Slide",
+                "itunes_url": "https://music.apple.com/jp/album/low-slide/6823568240?i=6823568797&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Low%20Slide%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Confession",
+                "itunes_url": "https://music.apple.com/jp/album/confession/6823568240?i=6823568800&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Confession%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Pulsion",
+                "itunes_url": "https://music.apple.com/jp/album/pulsion/6823568240?i=6823568802&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Pulsion%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Shion Vertigo",
+                "itunes_url": "https://music.apple.com/jp/album/shion-vertigo/6823568240?i=6823568807&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Shion%20Vertigo%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Eternal Hill",
+                "itunes_url": "https://music.apple.com/jp/album/eternal-hill/6823568240?i=6823568811&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20Eternal%20Hill%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "In the Grotesque Night",
+                "itunes_url": "https://music.apple.com/jp/album/in-the-grotesque-night/6823568240?i=6823568813&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20In%20the%20Grotesque%20Night%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "シャンプー変えたの",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC%E5%A4%89%E3%81%88%E3%81%9F%E3%81%AE/6823568240?i=6823568817&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=GROTESQQQUE%20%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC%E5%A4%89%E3%81%88%E3%81%9F%E3%81%AE%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6823568240"
+      }
+    ]
+  },
+  {
+    "id": 58573,
+    "composer": "",
+    "albums": [
+      {
+        "release_date": "2026-10-04",
+        "image": "image/ost/58573.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "スカイツリー地下、秘密研究所",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%84%E3%83%AA%E3%83%BC%E5%9C%B0%E4%B8%8B-%E7%A7%98%E5%AF%86%E7%A0%94%E7%A9%B6%E6%89%80/6819499974?i=6819499976&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%84%E3%83%AA%E3%83%BC%E5%9C%B0%E4%B8%8B%E3%80%81%E7%A7%98%E5%AF%86%E7%A0%94%E7%A9%B6%E6%89%80%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "偉大な侍、宮本武蔵(尺八)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%81%89%E5%A4%A7%E3%81%AA%E4%BE%8D-%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5-%E5%B0%BA%E5%85%AB/6819499974?i=6819499977&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E5%81%89%E5%A4%A7%E3%81%AA%E4%BE%8D%E3%80%81%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5(%E5%B0%BA%E5%85%AB)%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "偉大な侍、宮本武蔵(能管)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%81%89%E5%A4%A7%E3%81%AA%E4%BE%8D-%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5-%E8%83%BD%E7%AE%A1/6819499974?i=6819499980&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E5%81%89%E5%A4%A7%E3%81%AA%E4%BE%8D%E3%80%81%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5(%E8%83%BD%E7%AE%A1)%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "胡散臭い霊媒師",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%83%A1%E6%95%A3%E8%87%AD%E3%81%84%E9%9C%8A%E5%AA%92%E5%B8%AB/6819499974?i=6819499991&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E8%83%A1%E6%95%A3%E8%87%AD%E3%81%84%E9%9C%8A%E5%AA%92%E5%B8%AB%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "生命誕生 蘇る宮本武蔵",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%9F%E5%91%BD%E8%AA%95%E7%94%9F-%E8%98%87%E3%82%8B%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5/6819499974?i=6819499994&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E7%94%9F%E5%91%BD%E8%AA%95%E7%94%9F%20%E8%98%87%E3%82%8B%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "烈海王、参上",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%83%88%E6%B5%B7%E7%8E%8B-%E5%8F%82%E4%B8%8A/6819499974?i=6819499995&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E7%83%88%E6%B5%B7%E7%8E%8B%E3%80%81%E5%8F%82%E4%B8%8A%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "恐怖、本気の武蔵",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%81%90%E6%80%96-%E6%9C%AC%E6%B0%97%E3%81%AE%E6%AD%A6%E8%94%B5/6819499974?i=6819500337&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E6%81%90%E6%80%96%E3%80%81%E6%9C%AC%E6%B0%97%E3%81%AE%E6%AD%A6%E8%94%B5%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "烈海王、極限の攻撃",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%83%88%E6%B5%B7%E7%8E%8B-%E6%A5%B5%E9%99%90%E3%81%AE%E6%94%BB%E6%92%83/6819499974?i=6819500343&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E7%83%88%E6%B5%B7%E7%8E%8B%E3%80%81%E6%A5%B5%E9%99%90%E3%81%AE%E6%94%BB%E6%92%83%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "烈海王、死す",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%83%88%E6%B5%B7%E7%8E%8B-%E6%AD%BB%E3%81%99/6819499974?i=6819500346&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E7%83%88%E6%B5%B7%E7%8E%8B%E3%80%81%E6%AD%BB%E3%81%99%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "無刀への極地",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%84%A1%E5%88%80%E3%81%B8%E3%81%AE%E6%A5%B5%E5%9C%B0/6819499974?i=6819500349&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E7%84%A1%E5%88%80%E3%81%B8%E3%81%AE%E6%A5%B5%E5%9C%B0%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "つかみ所のない男本部以蔵",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A4%E3%81%8B%E3%81%BF%E6%89%80%E3%81%AE%E3%81%AA%E3%81%84%E7%94%B7%E6%9C%AC%E9%83%A8%E4%BB%A5%E8%94%B5/6819499974?i=6819500351&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E3%81%A4%E3%81%8B%E3%81%BF%E6%89%80%E3%81%AE%E3%81%AA%E3%81%84%E7%94%B7%E6%9C%AC%E9%83%A8%E4%BB%A5%E8%94%B5%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "俺が守護る!",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BF%BA%E3%81%8C%E5%AE%88%E8%AD%B7%E3%82%8B/6819499974?i=6819500570&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E4%BF%BA%E3%81%8C%E5%AE%88%E8%AD%B7%E3%82%8B!%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "機動隊(STAT)の出動",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A9%9F%E5%8B%95%E9%9A%8A-stat-%E3%81%AE%E5%87%BA%E5%8B%95/6819499974?i=6819500580&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E6%A9%9F%E5%8B%95%E9%9A%8A(STAT)%E3%81%AE%E5%87%BA%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "残虐非道な武蔵",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AE%8B%E8%99%90%E9%9D%9E%E9%81%93%E3%81%AA%E6%AD%A6%E8%94%B5/6819499974?i=6819500583&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E6%AE%8B%E8%99%90%E9%9D%9E%E9%81%93%E3%81%AA%E6%AD%A6%E8%94%B5%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "警察とヤクザの仁義",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%AD%A6%E5%AF%9F%E3%81%A8%E3%83%A4%E3%82%AF%E3%82%B6%E3%81%AE%E4%BB%81%E7%BE%A9/6819499974?i=6819500584&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E8%AD%A6%E5%AF%9F%E3%81%A8%E3%83%A4%E3%82%AF%E3%82%B6%E3%81%AE%E4%BB%81%E7%BE%A9%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "警察とヤクザの仁義(アコギ)",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%AD%A6%E5%AF%9F%E3%81%A8%E3%83%A4%E3%82%AF%E3%82%B6%E3%81%AE%E4%BB%81%E7%BE%A9-%E3%82%A2%E3%82%B3%E3%82%AE/6819499974?i=6819500588&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E8%AD%A6%E5%AF%9F%E3%81%A8%E3%83%A4%E3%82%AF%E3%82%B6%E3%81%AE%E4%BB%81%E7%BE%A9(%E3%82%A2%E3%82%B3%E3%82%AE)%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "斬られても尚、花山",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%96%AC%E3%82%89%E3%82%8C%E3%81%A6%E3%82%82%E5%B0%9A-%E8%8A%B1%E5%B1%B1/6819499974?i=6819500589&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E6%96%AC%E3%82%89%E3%82%8C%E3%81%A6%E3%82%82%E5%B0%9A%E3%80%81%E8%8A%B1%E5%B1%B1%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "魂が抜ける",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AD%82%E3%81%8C%E6%8A%9C%E3%81%91%E3%82%8B/6819499974?i=6819500594&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E9%AD%82%E3%81%8C%E6%8A%9C%E3%81%91%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "エピローグその後の武蔵",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%E3%81%9D%E3%81%AE%E5%BE%8C%E3%81%AE%E6%AD%A6%E8%94%B5/6819499974?i=6819500598&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=BAKI-DOU%20%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%E3%81%9D%E3%81%AE%E5%BE%8C%E3%81%AE%E6%AD%A6%E8%94%B5%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6819499974"
+      }
+    ]
+  },
+  {
+    "id": 58524,
+    "composer": "Masaru Yokoyama",
+    "albums": [
+      {
+        "release_date": "2026-10-30",
+        "image": "image/ost/58524.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "'Tis Time for \"Torture,\" Princess",
+                "itunes_url": "https://music.apple.com/jp/album/tis-time-for-torture-princess/6824388927?i=6824388930&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20'Tis%20Time%20for%20%22Torture%2C%22%20Princess%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Open, Iron Maiden!",
+                "itunes_url": "https://music.apple.com/jp/album/open-iron-maiden/6824388927?i=6824388931&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Open%2C%20Iron%20Maiden!%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Commander of the Third Legion",
+                "itunes_url": "https://music.apple.com/jp/album/commander-of-the-third-legion/6824388927?i=6824388932&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Commander%20of%20the%20Third%20Legion%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Lullaby of Wheatland",
+                "itunes_url": "https://music.apple.com/jp/album/lullaby-of-wheatland/6824388927?i=6824388934&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Lullaby%20of%20Wheatland%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Because I'm The…",
+                "itunes_url": "https://music.apple.com/jp/album/because-im-the/6824388927?i=6824388935&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Because%20I'm%20The%E2%80%A6%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Almost Mosaic",
+                "itunes_url": "https://music.apple.com/jp/album/almost-mosaic/6824388927?i=6824389543&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Almost%20Mosaic%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "One Bite to Heaven",
+                "itunes_url": "https://music.apple.com/jp/album/one-bite-to-heaven/6824388927?i=6824389546&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20One%20Bite%20to%20Heaven%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "GEH-HEH-HEH",
+                "itunes_url": "https://music.apple.com/jp/album/geh-heh-heh/6824388927?i=6824389551&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20GEH-HEH-HEH%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "HORYO",
+                "itunes_url": "https://music.apple.com/jp/album/horyo/6824388927?i=6824389554&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20HORYO%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "EX-Caliberation",
+                "itunes_url": "https://music.apple.com/jp/album/ex-caliberation/6824388927?i=6824389565&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20EX-Caliberation%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Otaku in Shining Armor",
+                "itunes_url": "https://music.apple.com/jp/album/otaku-in-shining-armor/6824388927?i=6824389569&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Otaku%20in%20Shining%20Armor%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Hyper Ultimate Legendary Pupil",
+                "itunes_url": "https://music.apple.com/jp/album/hyper-ultimate-legendary-pupil/6824388927?i=6824389944&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Hyper%20Ultimate%20Legendary%20Pupil%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Super Snack Sisters",
+                "itunes_url": "https://music.apple.com/jp/album/super-snack-sisters/6824388927?i=6824389947&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Super%20Snack%20Sisters%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Blood-Strawberry Cake",
+                "itunes_url": "https://music.apple.com/jp/album/blood-strawberry-cake/6824388927?i=6824389949&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Blood-Strawberry%20Cake%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Slash! Splash! Seagull!",
+                "itunes_url": "https://music.apple.com/jp/album/slash-splash-seagull/6824388927?i=6824390023&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Slash!%20Splash!%20Seagull!%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Cellmates Forever",
+                "itunes_url": "https://music.apple.com/jp/album/cellmates-forever/6824388927?i=6824390028&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Cellmates%20Forever%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Days of Mao and Mao",
+                "itunes_url": "https://music.apple.com/jp/album/days-of-mao-and-mao/6824388927?i=6824390032&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Days%20of%20Mao%20and%20Mao%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Marshmallow Pillow",
+                "itunes_url": "https://music.apple.com/jp/album/marshmallow-pillow/6824388927?i=6824390035&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Marshmallow%20Pillow%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Here Comes a New Challenger!",
+                "itunes_url": "https://music.apple.com/jp/album/here-comes-a-new-challenger/6824388927?i=6824390045&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Here%20Comes%20a%20New%20Challenger!%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Exactly What I Wanted",
+                "itunes_url": "https://music.apple.com/jp/album/exactly-what-i-wanted/6824388927?i=6824390048&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Exactly%20What%20I%20Wanted%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Pprinncsss",
+                "itunes_url": "https://music.apple.com/jp/album/pprinncsss/6824388927?i=6824390320&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Pprinncsss%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Allegro Delizioso",
+                "itunes_url": "https://music.apple.com/jp/album/allegro-delizioso/6824388927?i=6824390321&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Allegro%20Delizioso%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Diarrhea by Diary",
+                "itunes_url": "https://music.apple.com/jp/album/diarrhea-by-diary/6824388927?i=6824390325&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Diarrhea%20by%20Diary%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "sugar star attack!",
+                "itunes_url": "https://music.apple.com/jp/album/sugar-star-attack/6824388927?i=6824390344&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20sugar%20star%20attack!%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Pom-pom Hellholm Ondo",
+                "itunes_url": "https://music.apple.com/jp/album/pom-pom-hellholm-ondo/6824388927?i=6824390345&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Pom-pom%20Hellholm%20Ondo%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "Teddy Bear Medalist",
+                "itunes_url": "https://music.apple.com/jp/album/teddy-bear-medalist/6824388927?i=6824390439&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Teddy%20Bear%20Medalist%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "WELLLLL-DONE",
+                "itunes_url": "https://music.apple.com/jp/album/welllll-done/6824388927?i=6824390440&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20WELLLLL-DONE%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Gone with the Drool",
+                "itunes_url": "https://music.apple.com/jp/album/gone-with-the-drool/6824388927?i=6824390444&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Gone%20with%20the%20Drool%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "now drawing…",
+                "itunes_url": "https://music.apple.com/jp/album/now-drawing/6824388927?i=6824390447&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20now%20drawing%E2%80%A6%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Cherry in the Fox",
+                "itunes_url": "https://music.apple.com/jp/album/cherry-in-the-fox/6824388927?i=6824390451&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Cherry%20in%20the%20Fox%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "The Princessian Legend",
+                "itunes_url": "https://music.apple.com/jp/album/the-princessian-legend/6824388927?i=6824390453&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20The%20Princessian%20Legend%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "No Breakfast Passion",
+                "itunes_url": "https://music.apple.com/jp/album/no-breakfast-passion/6824388927?i=6824390457&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20No%20Breakfast%20Passion%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "Ice Cream Walk",
+                "itunes_url": "https://music.apple.com/jp/album/ice-cream-walk/6824388927?i=6824390461&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Ice%20Cream%20Walk%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "MEAT:BEAT",
+                "itunes_url": "https://music.apple.com/jp/album/meat-beat/6824388927?i=6824390465&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20MEAT%3ABEAT%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "Piggyback Please?",
+                "itunes_url": "https://music.apple.com/jp/album/piggyback-please/6824388927?i=6824390806&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Piggyback%20Please%3F%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "Dunk to Black",
+                "itunes_url": "https://music.apple.com/jp/album/dunk-to-black/6824388927?i=6824390809&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Dunk%20to%20Black%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "Thnx zzz…",
+                "itunes_url": "https://music.apple.com/jp/album/thnx-zzz/6824388927?i=6824390815&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Thnx%20zzz%E2%80%A6%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "MOUTH OUCH VACATION",
+                "itunes_url": "https://music.apple.com/jp/album/mouth-ouch-vacation/6824388927?i=6824390821&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20MOUTH%20OUCH%20VACATION%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "Dagashi and Stick",
+                "itunes_url": "https://music.apple.com/jp/album/dagashi-and-stick/6824388927?i=6824390825&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Dagashi%20and%20Stick%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "Vamp n' Paw",
+                "itunes_url": "https://music.apple.com/jp/album/vamp-n-paw/6824388927?i=6824390826&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Vamp%20n'%20Paw%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "Pen & Ham's Express",
+                "itunes_url": "https://music.apple.com/jp/album/pen-hams-express/6824388927?i=6824390828&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Pen%20%26%20Ham's%20Express%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "Side Stitch Victory",
+                "itunes_url": "https://music.apple.com/jp/album/side-stitch-victory/6824388927?i=6824391103&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Side%20Stitch%20Victory%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "WHIPPY HOUR",
+                "itunes_url": "https://music.apple.com/jp/album/whippy-hour/6824388927?i=6824391109&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20WHIPPY%20HOUR%20OST"
+              },
+              {
+                "track_no": 44,
+                "title": "Do Crabs Dream of the Sea?",
+                "itunes_url": "https://music.apple.com/jp/album/do-crabs-dream-of-the-sea/6824388927?i=6824391114&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Do%20Crabs%20Dream%20of%20the%20Sea%3F%20OST"
+              },
+              {
+                "track_no": 45,
+                "title": "Supponpon Transfer",
+                "itunes_url": "https://music.apple.com/jp/album/supponpon-transfer/6824388927?i=6824391121&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Supponpon%20Transfer%20OST"
+              },
+              {
+                "track_no": 46,
+                "title": "Soul Cross Solitude",
+                "itunes_url": "https://music.apple.com/jp/album/soul-cross-solitude/6824388927?i=6824391124&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Soul%20Cross%20Solitude%20OST"
+              },
+              {
+                "track_no": 47,
+                "title": "KUSSI hodai",
+                "itunes_url": "https://music.apple.com/jp/album/kussi-hodai/6824388927?i=6824391294&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20KUSSI%20hodai%20OST"
+              },
+              {
+                "track_no": 48,
+                "title": "Heart Rock Juggler",
+                "itunes_url": "https://music.apple.com/jp/album/heart-rock-juggler/6824388927?i=6824391301&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Heart%20Rock%20Juggler%20OST"
+              },
+              {
+                "track_no": 49,
+                "title": "COMBO IN DA PARK",
+                "itunes_url": "https://music.apple.com/jp/album/combo-in-da-park/6824388927?i=6824391305&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20COMBO%20IN%20DA%20PARK%20OST"
+              },
+              {
+                "track_no": 50,
+                "title": "Happy VV",
+                "itunes_url": "https://music.apple.com/jp/album/happy-vv/6824388927?i=6824391307&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Happy%20VV%20OST"
+              },
+              {
+                "track_no": 51,
+                "title": "I’m Already Defeated!",
+                "itunes_url": "https://music.apple.com/jp/album/im-already-defeated/6824388927?i=6824391580&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20I%E2%80%99m%20Already%20Defeated!%20OST"
+              },
+              {
+                "track_no": 52,
+                "title": "While the Rice Gently Cooks",
+                "itunes_url": "https://music.apple.com/jp/album/while-the-rice-gently-cooks/6824388927?i=6824391585&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20While%20the%20Rice%20Gently%20Cooks%20OST"
+              },
+              {
+                "track_no": 53,
+                "title": "Inquisitors, Assemble!",
+                "itunes_url": "https://music.apple.com/jp/album/inquisitors-assemble/6824388927?i=6824391590&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Inquisitors%2C%20Assemble!%20OST"
+              },
+              {
+                "track_no": 54,
+                "title": "Swords vs Thorns",
+                "itunes_url": "https://music.apple.com/jp/album/swords-vs-thorns/6824388927?i=6824391600&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Hime-sama%2C%20%22Goumon%22%20no%20Jikan%20desu%202nd%20Season%20Swords%20vs%20Thorns%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6824388927"
+      }
+    ]
+  },
+  {
+    "id": 61663,
+    "composer": "Tsubasa Itou",
+    "albums": [
+      {
+        "release_date": "2026-10-21",
+        "image": "image/ost/61663.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "A Beautiful Stranger",
+                "itunes_url": "https://music.apple.com/jp/album/a-beautiful-stranger/6822985526?i=6822985527&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20A%20Beautiful%20Stranger%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Prince and Prince",
+                "itunes_url": "https://music.apple.com/jp/album/prince-and-prince/6822985526?i=6822985528&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Prince%20and%20Prince%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Moonlit Park",
+                "itunes_url": "https://music.apple.com/jp/album/moonlit-park/6822985526?i=6822985529&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Moonlit%20Park%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Rain in Silence",
+                "itunes_url": "https://music.apple.com/jp/album/rain-in-silence/6822985526?i=6822985530&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Rain%20in%20Silence%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Infirmary",
+                "itunes_url": "https://music.apple.com/jp/album/infirmary/6822985526?i=6822985531&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Infirmary%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Could This Be Love?",
+                "itunes_url": "https://music.apple.com/jp/album/could-this-be-love/6822985526?i=6822985532&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Could%20This%20Be%20Love%3F%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "The Contract",
+                "itunes_url": "https://music.apple.com/jp/album/the-contract/6822985526?i=6822985533&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20The%20Contract%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Classmates (I)",
+                "itunes_url": "https://music.apple.com/jp/album/classmates-i/6822985526?i=6822985535&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Classmates%20(I)%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Afterglow",
+                "itunes_url": "https://music.apple.com/jp/album/afterglow/6822985526?i=6822985536&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Afterglow%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "A Proposition",
+                "itunes_url": "https://music.apple.com/jp/album/a-proposition/6822985526?i=6822985537&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20A%20Proposition%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "First Date",
+                "itunes_url": "https://music.apple.com/jp/album/first-date/6822985526?i=6822985539&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20First%20Date%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Classmates (II)",
+                "itunes_url": "https://music.apple.com/jp/album/classmates-ii/6822985526?i=6822985540&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Classmates%20(II)%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Serendipity",
+                "itunes_url": "https://music.apple.com/jp/album/serendipity/6822985526?i=6822985541&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Serendipity%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Unspoken",
+                "itunes_url": "https://music.apple.com/jp/album/unspoken/6822985526?i=6822985542&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Unspoken%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "I'm Just Jealous",
+                "itunes_url": "https://music.apple.com/jp/album/im-just-jealous/6822985526?i=6822985543&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20I'm%20Just%20Jealous%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Unknown Me",
+                "itunes_url": "https://music.apple.com/jp/album/unknown-me/6822985526?i=6822985544&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Unknown%20Me%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Your Eyes Just Gravitate",
+                "itunes_url": "https://music.apple.com/jp/album/your-eyes-just-gravitate/6822985526?i=6822985545&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Your%20Eyes%20Just%20Gravitate%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Summer Twilight",
+                "itunes_url": "https://music.apple.com/jp/album/summer-twilight/6822985526?i=6822985546&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Summer%20Twilight%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Midsummer Night",
+                "itunes_url": "https://music.apple.com/jp/album/midsummer-night/6822985526?i=6822985547&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Midsummer%20Night%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Classmates (III)",
+                "itunes_url": "https://music.apple.com/jp/album/classmates-iii/6822985526?i=6822985548&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Classmates%20(III)%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "KOBE",
+                "itunes_url": "https://music.apple.com/jp/album/kobe/6822985526?i=6822985549&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20KOBE%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "A Goodnight Hug",
+                "itunes_url": "https://music.apple.com/jp/album/a-goodnight-hug/6822985526?i=6822985550&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20A%20Goodnight%20Hug%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Aquarium",
+                "itunes_url": "https://music.apple.com/jp/album/aquarium/6822985526?i=6822985551&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Aquarium%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Earring",
+                "itunes_url": "https://music.apple.com/jp/album/earring/6822985526?i=6822985552&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Earring%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "A Little Detour",
+                "itunes_url": "https://music.apple.com/jp/album/a-little-detour/6822985526?i=6822985553&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20A%20Little%20Detour%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "Another Prince",
+                "itunes_url": "https://music.apple.com/jp/album/another-prince/6822985526?i=6822985554&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Another%20Prince%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "Drawer",
+                "itunes_url": "https://music.apple.com/jp/album/drawer/6822985526?i=6822985555&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Drawer%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Things Left Unsaid",
+                "itunes_url": "https://music.apple.com/jp/album/things-left-unsaid/6822985526?i=6822985556&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Things%20Left%20Unsaid%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "White Walls",
+                "itunes_url": "https://music.apple.com/jp/album/white-walls/6822985526?i=6822985557&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20White%20Walls%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Momentum",
+                "itunes_url": "https://music.apple.com/jp/album/momentum/6822985526?i=6822985558&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20Momentum%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "In the Clear Moonlit Dusk",
+                "itunes_url": "https://music.apple.com/jp/album/in-the-clear-moonlit-dusk/6822985526?i=6822985559&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Uruwashi%20no%20Yoi%20no%20Tsuki%20In%20the%20Clear%20Moonlit%20Dusk%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6822985526"
+      }
+    ]
+  },
+  {
+    "id": 62913,
+    "composer": "",
+    "albums": [
+      {
+        "release_date": "2022-04-05",
+        "image": "image/ost/62913.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Boot",
+                "itunes_url": "https://music.apple.com/jp/album/boot/1617391956?i=1617391961&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Boot%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Approval desire (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/approval-desire-feat-aiobahn-81/1617391956?i=1617391968&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Approval%20desire%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "Angel fall down (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-fall-down-feat-aiobahn-81/1617391956?i=1617391969&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20fall%20down%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "天使の輪の上で (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AE%E8%BC%AA%E3%81%AE%E4%B8%8A%E3%81%A7-feat-aiobahn-81/1617391956?i=1617391976&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E5%A4%A9%E4%BD%BF%E3%81%AE%E8%BC%AA%E3%81%AE%E4%B8%8A%E3%81%A7%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Angel boring (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-boring-feat-aiobahn-81/1617391956?i=1617391981&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20boring%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "天使でも喜んじゃいます (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%A7%E3%82%82%E5%96%9C%E3%82%93%E3%81%98%E3%82%83%E3%81%84%E3%81%BE%E3%81%99-feat-aiobahn-81/1617391956?i=1617391984&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E5%A4%A9%E4%BD%BF%E3%81%A7%E3%82%82%E5%96%9C%E3%82%93%E3%81%98%E3%82%83%E3%81%84%E3%81%BE%E3%81%99%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "天使だって緊張する (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%A0%E3%81%A3%E3%81%A6%E7%B7%8A%E5%BC%B5%E3%81%99%E3%82%8B-feat-aiobahn-81/1617391956?i=1617392320&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E5%A4%A9%E4%BD%BF%E3%81%A0%E3%81%A3%E3%81%A6%E7%B7%8A%E5%BC%B5%E3%81%99%E3%82%8B%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Angel yamu (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-yamu-feat-aiobahn-81/1617391956?i=1617392326&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20yamu%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "INTERNET ANGEL (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/internet-angel-feat-aiobahn-81/1617391956?i=1617392336&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20INTERNET%20ANGEL%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "駄天 (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%A7%84%E5%A4%A9-feat-aiobahn-81/1617391956?i=1617392339&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E9%A7%84%E5%A4%A9%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "天使だから病みます (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%A0%E3%81%8B%E3%82%89%E7%97%85%E3%81%BF%E3%81%BE%E3%81%99-feat-aiobahn-81/1617391956?i=1617392342&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E5%A4%A9%E4%BD%BF%E3%81%A0%E3%81%8B%E3%82%89%E7%97%85%E3%81%BF%E3%81%BE%E3%81%99%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "天使は感動する (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AF%E6%84%9F%E5%8B%95%E3%81%99%E3%82%8B-feat-aiobahn-81/1617391956?i=1617392557&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E5%A4%A9%E4%BD%BF%E3%81%AF%E6%84%9F%E5%8B%95%E3%81%99%E3%82%8B%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Ascension of angel (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/ascension-of-angel-feat-aiobahn-81/1617391956?i=1617392566&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Ascension%20of%20angel%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "ニセモノの幸せだけど (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8E%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%A0%E3%81%91%E3%81%A9-feat-aiobahn-81/1617391956?i=1617392572&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8E%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%A0%E3%81%91%E3%81%A9%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "やっぱり天使なんていなかったね (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%A3%E3%81%B1%E3%82%8A%E5%A4%A9%E4%BD%BF%E3%81%AA%E3%82%93%E3%81%A6%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AD-feat-aiobahn-81/1617391956?i=1617392575&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20%E3%82%84%E3%81%A3%E3%81%B1%E3%82%8A%E5%A4%A9%E4%BD%BF%E3%81%AA%E3%82%93%E3%81%A6%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AD%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Do you love me? (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/do-you-love-me-feat-aiobahn-81/1617391956?i=1617392579&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Do%20you%20love%20me%3F%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "INTERNET OVERDOSE (feat. Aiobahn +81) [8bit]",
+                "itunes_url": "https://music.apple.com/jp/album/internet-overdose-feat-aiobahn-81-8bit/1617391956?i=1617392583&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20INTERNET%20OVERDOSE%20(feat.%20Aiobahn%20%2B81)%20%5B8bit%5D%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Angel rests (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-rests-feat-aiobahn-81/1617391956?i=1617392887&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20rests%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Angel emotion (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-emotion-feat-aiobahn-81/1617391956?i=1617392892&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20emotion%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Angel flight (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-flight-feat-aiobahn-81/1617391956?i=1617392895&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20flight%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Angel computer (feat. Aiobahn +81)",
+                "itunes_url": "https://music.apple.com/jp/album/angel-computer-feat-aiobahn-81/1617391956?i=1617392898&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20Angel%20computer%20(feat.%20Aiobahn%20%2B81)%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "INTERNET OVERDOSE (feat. Aiobahn +81) [instrumental]",
+                "itunes_url": "https://music.apple.com/jp/album/internet-overdose-feat-aiobahn-81-instrumental/1617391956?i=1617392904&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=NEEDY%20GIRL%20OVERDOSE%20INTERNET%20OVERDOSE%20(feat.%20Aiobahn%20%2B81)%20%5Binstrumental%5D%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "1617391956"
+      }
+    ]
+  },
+  {
+    "id": 57592,
+    "composer": "Tatsuya Katou, Hiroaki Tsutsumi, Yukihiro Kanesaka",
+    "albums": [
+      {
+        "release_date": "2026-04-17",
+        "image": "image/ost/57592.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "The Source of All Mysteries",
+                "itunes_url": "https://music.apple.com/jp/album/the-source-of-all-mysteries/1892962178?i=1892962180&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Source%20of%20All%20Mysteries%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "A Handshake",
+                "itunes_url": "https://music.apple.com/jp/album/a-handshake/1892962178?i=1892962183&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20A%20Handshake%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "A New Destination",
+                "itunes_url": "https://music.apple.com/jp/album/a-new-destination/1892962178?i=1892962187&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20A%20New%20Destination%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "The Joy of Science",
+                "itunes_url": "https://music.apple.com/jp/album/the-joy-of-science/1892962178?i=1892962460&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Joy%20of%20Science%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "The Rainforest",
+                "itunes_url": "https://music.apple.com/jp/album/the-rainforest/1892962178?i=1892962469&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Rainforest%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "More What?",
+                "itunes_url": "https://music.apple.com/jp/album/more-what/1892962178?i=1892962474&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20More%20What%3F%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "The Approaching Enemy",
+                "itunes_url": "https://music.apple.com/jp/album/the-approaching-enemy/1892962178?i=1892962476&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Approaching%20Enemy%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Come on, Chelsea!",
+                "itunes_url": "https://music.apple.com/jp/album/come-on-chelsea/1892962178?i=1892962478&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Come%20on%2C%20Chelsea!%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Crazy Chelsea",
+                "itunes_url": "https://music.apple.com/jp/album/crazy-chelsea/1892962178?i=1892962479&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Crazy%20Chelsea%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Get Over",
+                "itunes_url": "https://music.apple.com/jp/album/get-over/1892962178?i=1892962482&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Get%20Over%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Dr. PC",
+                "itunes_url": "https://music.apple.com/jp/album/dr-pc/1892962178?i=1892962485&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Dr.%20PC%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Futuristic Meal",
+                "itunes_url": "https://music.apple.com/jp/album/futuristic-meal/1892962178?i=1892962641&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Futuristic%20Meal%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Sliding Game",
+                "itunes_url": "https://music.apple.com/jp/album/sliding-game/1892962178?i=1892962643&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Sliding%20Game%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "For Team Senku's Victory",
+                "itunes_url": "https://music.apple.com/jp/album/for-team-senkus-victory/1892962178?i=1892962647&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20For%20Team%20Senku's%20Victory%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "The Beacon of Hope",
+                "itunes_url": "https://music.apple.com/jp/album/the-beacon-of-hope/1892962178?i=1892962652&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Beacon%20of%20Hope%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "We Humans Can't Reach",
+                "itunes_url": "https://music.apple.com/jp/album/we-humans-cant-reach/1892962178?i=1892962656&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20We%20Humans%20Can't%20Reach%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "As a Professional",
+                "itunes_url": "https://music.apple.com/jp/album/as-a-professional/1892962178?i=1892962660&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20As%20a%20Professional%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "One in a Million Chance",
+                "itunes_url": "https://music.apple.com/jp/album/one-in-a-million-chance/1892962178?i=1892962910&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20One%20in%20a%20Million%20Chance%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Suika's Adventure",
+                "itunes_url": "https://music.apple.com/jp/album/suikas-adventure/1892962178?i=1892962911&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Suika's%20Adventure%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "I'm All Alone in This World",
+                "itunes_url": "https://music.apple.com/jp/album/im-all-alone-in-this-world/1892962178?i=1892962914&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20I'm%20All%20Alone%20in%20This%20World%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Explorer Suika",
+                "itunes_url": "https://music.apple.com/jp/album/explorer-suika/1892962178?i=1892962916&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Explorer%20Suika%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "The Third Page",
+                "itunes_url": "https://music.apple.com/jp/album/the-third-page/1892962178?i=1892962922&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Third%20Page%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "The Lonely Scientist",
+                "itunes_url": "https://music.apple.com/jp/album/the-lonely-scientist/1892962178?i=1892962924&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Lonely%20Scientist%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Roughly Seven Years",
+                "itunes_url": "https://music.apple.com/jp/album/roughly-seven-years/1892962178?i=1892962931&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Roughly%20Seven%20Years%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "The Start Line",
+                "itunes_url": "https://music.apple.com/jp/album/the-start-line/1892962178?i=1892962934&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Start%20Line%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "Determined Hearts",
+                "itunes_url": "https://music.apple.com/jp/album/determined-hearts/1892962178?i=1892962937&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Determined%20Hearts%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "The Cutting Edge of Science",
+                "itunes_url": "https://music.apple.com/jp/album/the-cutting-edge-of-science/1892962178?i=1892963244&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Cutting%20Edge%20of%20Science%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Watch Ya Watch Out!",
+                "itunes_url": "https://music.apple.com/jp/album/watch-ya-watch-out/1892962178?i=1892963249&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Watch%20Ya%20Watch%20Out!%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "Unexpected Clue",
+                "itunes_url": "https://music.apple.com/jp/album/unexpected-clue/1892962178?i=1892963253&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Unexpected%20Clue%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Assemble and Advance",
+                "itunes_url": "https://music.apple.com/jp/album/assemble-and-advance/1892962178?i=1892963256&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Assemble%20and%20Advance%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "SAI GAME",
+                "itunes_url": "https://music.apple.com/jp/album/sai-game/1892962178?i=1892963258&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20SAI%20GAME%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "Toward the Moon",
+                "itunes_url": "https://music.apple.com/jp/album/toward-the-moon/1892962178?i=1892963266&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Toward%20the%20Moon%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "Pilot Training",
+                "itunes_url": "https://music.apple.com/jp/album/pilot-training/1892962178?i=1892963462&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Pilot%20Training%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "Dr. Dotabata",
+                "itunes_url": "https://music.apple.com/jp/album/dr-dotabata/1892962178?i=1892963464&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Dr.%20Dotabata%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "KRAFT SAI WERK",
+                "itunes_url": "https://music.apple.com/jp/album/kraft-sai-werk/1892962178?i=1892963469&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20KRAFT%20SAI%20WERK%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "Group Photo",
+                "itunes_url": "https://music.apple.com/jp/album/group-photo/1892962178?i=1892963481&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Group%20Photo%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "At Long Last",
+                "itunes_url": "https://music.apple.com/jp/album/at-long-last/1892962178?i=1892963620&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20At%20Long%20Last%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "The Weight of Choice",
+                "itunes_url": "https://music.apple.com/jp/album/the-weight-of-choice/1892962178?i=1892963622&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20The%20Weight%20of%20Choice%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "Co-Lab",
+                "itunes_url": "https://music.apple.com/jp/album/co-lab/1892962178?i=1892963631&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Co-Lab%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "Moonwalk",
+                "itunes_url": "https://music.apple.com/jp/album/moonwalk/1892962178?i=1892963632&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Moonwalk%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "WHY-MAN",
+                "itunes_url": "https://music.apple.com/jp/album/why-man/1892962178?i=1892963634&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20WHY-MAN%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "Inorganic Entity",
+                "itunes_url": "https://music.apple.com/jp/album/inorganic-entity/1892962178?i=1892963636&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Inorganic%20Entity%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "Leave it to you",
+                "itunes_url": "https://music.apple.com/jp/album/leave-it-to-you/1892962178?i=1892963637&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Dr.%20STONE%3A%20SCIENCE%20FUTURE%20Leave%20it%20to%20you%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "1892962178"
+      }
+    ]
+  },
+  {
+    "id": 60852,
+    "composer": "Natsumi Tabuchi, Kanade Sakuma",
+    "albums": [
+      {
+        "release_date": "2026-12-16",
+        "image": "image/ost/60852.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "氷の城壁",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81/6840863522?i=6840863523&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "凍った心",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%87%8D%E3%81%A3%E3%81%9F%E5%BF%83/6840863522?i=6840863524&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%87%8D%E3%81%A3%E3%81%9F%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "孤高の女王",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AD%A4%E9%AB%98%E3%81%AE%E5%A5%B3%E7%8E%8B/6840863522?i=6840863525&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%AD%A4%E9%AB%98%E3%81%AE%E5%A5%B3%E7%8E%8B%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "ドキドキ、オズオズ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD-%E3%82%AA%E3%82%BA%E3%82%AA%E3%82%BA/6840863522?i=6840863526&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD%E3%80%81%E3%82%AA%E3%82%BA%E3%82%AA%E3%82%BA%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "放課後",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%94%BE%E8%AA%B2%E5%BE%8C/6840863522?i=6840863527&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%94%BE%E8%AA%B2%E5%BE%8C%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "小雪の脳内会議",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%B0%8F%E9%9B%AA%E3%81%AE%E8%84%B3%E5%86%85%E4%BC%9A%E8%AD%B0/6840863522?i=6840863528&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%B0%8F%E9%9B%AA%E3%81%AE%E8%84%B3%E5%86%85%E4%BC%9A%E8%AD%B0%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "ゴリラスイッチオン!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%AA%E3%83%A9%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%82%AA%E3%83%B3/6840863522?i=6840863529&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%82%B4%E3%83%AA%E3%83%A9%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%82%AA%E3%83%B3!%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "全力疾走",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%85%A8%E5%8A%9B%E7%96%BE%E8%B5%B0/6840863522?i=6840863530&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%85%A8%E5%8A%9B%E7%96%BE%E8%B5%B0%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "ムードメーカー",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A0%E3%83%BC%E3%83%89%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC/6840863522?i=6840863531&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%A0%E3%83%BC%E3%83%89%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "朝の教室",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%9D%E3%81%AE%E6%95%99%E5%AE%A4/6840863522?i=6840863532&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%9C%9D%E3%81%AE%E6%95%99%E5%AE%A4%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "初対面",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%88%9D%E5%AF%BE%E9%9D%A2/6840863522?i=6840863533&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%88%9D%E5%AF%BE%E9%9D%A2%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "どういう状況?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%84%E3%81%86%E7%8A%B6%E6%B3%81/6840863522?i=6840863534&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%A9%E3%81%86%E3%81%84%E3%81%86%E7%8A%B6%E6%B3%81%3F%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "キリンさん",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%AA%E3%83%B3%E3%81%95%E3%82%93/6840863522?i=6840863535&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%82%AD%E3%83%AA%E3%83%B3%E3%81%95%E3%82%93%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "穏やかな会話",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A9%8F%E3%82%84%E3%81%8B%E3%81%AA%E4%BC%9A%E8%A9%B1/6840863522?i=6840863536&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%A9%8F%E3%82%84%E3%81%8B%E3%81%AA%E4%BC%9A%E8%A9%B1%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "パニックからの自己嫌悪",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%8B%E3%83%83%E3%82%AF%E3%81%8B%E3%82%89%E3%81%AE%E8%87%AA%E5%B7%B1%E5%AB%8C%E6%82%AA/6840863522?i=6840863537&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%91%E3%83%8B%E3%83%83%E3%82%AF%E3%81%8B%E3%82%89%E3%81%AE%E8%87%AA%E5%B7%B1%E5%AB%8C%E6%82%AA%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "気の抜けた勘違い",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%97%E3%81%AE%E6%8A%9C%E3%81%91%E3%81%9F%E5%8B%98%E9%81%95%E3%81%84/6840863522?i=6840863538&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%97%E3%81%AE%E6%8A%9C%E3%81%91%E3%81%9F%E5%8B%98%E9%81%95%E3%81%84%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "はぐらかし",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%90%E3%82%89%E3%81%8B%E3%81%97/6840863522?i=6840863539&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%AF%E3%81%90%E3%82%89%E3%81%8B%E3%81%97%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "モヤモヤする",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%A4%E3%83%A2%E3%83%A4%E3%81%99%E3%82%8B/6840863522?i=6840863540&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%A2%E3%83%A4%E3%83%A2%E3%83%A4%E3%81%99%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "自分の気持ちがわからない",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%87%AA%E5%88%86%E3%81%AE%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84/6840863522?i=6840863541&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%87%AA%E5%88%86%E3%81%AE%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "疑心暗鬼",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%96%91%E5%BF%83%E6%9A%97%E9%AC%BC/6840863522?i=6840863542&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%96%91%E5%BF%83%E6%9A%97%E9%AC%BC%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "触れないでほしいこと",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A7%A6%E3%82%8C%E3%81%AA%E3%81%84%E3%81%A7%E3%81%BB%E3%81%97%E3%81%84%E3%81%93%E3%81%A8/6840863522?i=6840863543&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%A7%A6%E3%82%8C%E3%81%AA%E3%81%84%E3%81%A7%E3%81%BB%E3%81%97%E3%81%84%E3%81%93%E3%81%A8%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "独りの時間",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8B%AC%E3%82%8A%E3%81%AE%E6%99%82%E9%96%93/6840863522?i=6840863544&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%8B%AC%E3%82%8A%E3%81%AE%E6%99%82%E9%96%93%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "いい感じかも!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E6%84%9F%E3%81%98%E3%81%8B%E3%82%82/6840863522?i=6840863545&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%84%E3%81%84%E6%84%9F%E3%81%98%E3%81%8B%E3%82%82!%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "気まずい...",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%97%E3%81%BE%E3%81%9A%E3%81%84/6840863522?i=6840863546&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%97%E3%81%BE%E3%81%9A%E3%81%84...%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "目が合わない",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%AE%E3%81%8C%E5%90%88%E3%82%8F%E3%81%AA%E3%81%84/6840863522?i=6840863547&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%9B%AE%E3%81%8C%E5%90%88%E3%82%8F%E3%81%AA%E3%81%84%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "ふと冷静になる",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%A8%E5%86%B7%E9%9D%99%E3%81%AB%E3%81%AA%E3%82%8B/6840863522?i=6840863578&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%B5%E3%81%A8%E5%86%B7%E9%9D%99%E3%81%AB%E3%81%AA%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "放課後勉強会",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%94%BE%E8%AA%B2%E5%BE%8C%E5%8B%89%E5%BC%B7%E4%BC%9A/6840863522?i=6840863579&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%94%BE%E8%AA%B2%E5%BE%8C%E5%8B%89%E5%BC%B7%E4%BC%9A%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "鍵師の湊",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%8D%B5%E5%B8%AB%E3%81%AE%E6%B9%8A/6840863522?i=6840863580&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E9%8D%B5%E5%B8%AB%E3%81%AE%E6%B9%8A%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "息苦しくて生き苦しい",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%81%AF%E8%8B%A6%E3%81%97%E3%81%8F%E3%81%A6%E7%94%9F%E3%81%8D%E8%8B%A6%E3%81%97%E3%81%84/6840863522?i=6840863581&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%81%AF%E8%8B%A6%E3%81%97%E3%81%8F%E3%81%A6%E7%94%9F%E3%81%8D%E8%8B%A6%E3%81%97%E3%81%84%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "踏み込みすぎた",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%B8%8F%E3%81%BF%E8%BE%BC%E3%81%BF%E3%81%99%E3%81%8E%E3%81%9F/6840863522?i=6840863582&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%B8%8F%E3%81%BF%E8%BE%BC%E3%81%BF%E3%81%99%E3%81%8E%E3%81%9F%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "後悔",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BE%8C%E6%82%94/6840863522?i=6840863583&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%BE%8C%E6%82%94%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "切ない想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%88%87%E3%81%AA%E3%81%84%E6%83%B3%E3%81%84/6840863522?i=6840863584&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%88%87%E3%81%AA%E3%81%84%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "このままじゃダメだから",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%98%E3%82%83%E3%83%80%E3%83%A1%E3%81%A0%E3%81%8B%E3%82%89/6840863522?i=6840863585&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%98%E3%82%83%E3%83%80%E3%83%A1%E3%81%A0%E3%81%8B%E3%82%89%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "滲み出る嬉しさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%BB%B2%E3%81%BF%E5%87%BA%E3%82%8B%E5%AC%89%E3%81%97%E3%81%95/6840863522?i=6840863586&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%BB%B2%E3%81%BF%E5%87%BA%E3%82%8B%E5%AC%89%E3%81%97%E3%81%95%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "沁みわたる嬉しさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B2%81%E3%81%BF%E3%82%8F%E3%81%9F%E3%82%8B%E5%AC%89%E3%81%97%E3%81%95/6840863522?i=6840863587&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B2%81%E3%81%BF%E3%82%8F%E3%81%9F%E3%82%8B%E5%AC%89%E3%81%97%E3%81%95%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "本当の自分",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%AC%E5%BD%93%E3%81%AE%E8%87%AA%E5%88%86/6840863522?i=6840863588&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%9C%AC%E5%BD%93%E3%81%AE%E8%87%AA%E5%88%86%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "文化祭",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%96%87%E5%8C%96%E7%A5%AD/6840863522?i=6840863589&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%96%87%E5%8C%96%E7%A5%AD%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "何気ない会話",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%84%E4%BC%9A%E8%A9%B1/6840863522?i=6840863590&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E4%BD%95%E6%B0%97%E3%81%AA%E3%81%84%E4%BC%9A%E8%A9%B1%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "ふざけ合える仲",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%96%E3%81%91%E5%90%88%E3%81%88%E3%82%8B%E4%BB%B2/6840863522?i=6840863591&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%B5%E3%81%96%E3%81%91%E5%90%88%E3%81%88%E3%82%8B%E4%BB%B2%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "男子高校生の日常",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%B7%E5%AD%90%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%AE%E6%97%A5%E5%B8%B8/6840863522?i=6840863592&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%94%B7%E5%AD%90%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%AE%E6%97%A5%E5%B8%B8%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "ドタバタ解決",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%89%E3%82%BF%E3%83%90%E3%82%BF%E8%A7%A3%E6%B1%BA/6840863522?i=6840863593&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%89%E3%82%BF%E3%83%90%E3%82%BF%E8%A7%A3%E6%B1%BA%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "一件落着",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E4%BB%B6%E8%90%BD%E7%9D%80/6840863522?i=6840863594&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E4%B8%80%E4%BB%B6%E8%90%BD%E7%9D%80%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "氷の城壁 -ほぐれた心 Guitar ver.-",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81-%E3%81%BB%E3%81%90%E3%82%8C%E3%81%9F%E5%BF%83-guitar-ver/6840863522?i=6840863595&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81%20-%E3%81%BB%E3%81%90%E3%82%8C%E3%81%9F%E5%BF%83%20Guitar%20ver.-%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "氷の城壁 -恋心 ver.-",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81-%E6%81%8B%E5%BF%83-ver/6840863522?i=6840863596&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81%20-%E6%81%8B%E5%BF%83%20ver.-%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "氷の城壁 -友情 ver.-",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81-%E5%8F%8B%E6%83%85-ver/6840863522?i=6840863597&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81%20-%E5%8F%8B%E6%83%85%20ver.-%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "きっと私は私のことが大っ嫌いになる",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%A3%E3%81%A8%E7%A7%81%E3%81%AF%E7%A7%81%E3%81%AE%E3%81%93%E3%81%A8%E3%81%8C%E5%A4%A7%E3%81%A3%E5%AB%8C%E3%81%84%E3%81%AB%E3%81%AA%E3%82%8B/6840863522?i=6840863598&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%8D%E3%81%A3%E3%81%A8%E7%A7%81%E3%81%AF%E7%A7%81%E3%81%AE%E3%81%93%E3%81%A8%E3%81%8C%E5%A4%A7%E3%81%A3%E5%AB%8C%E3%81%84%E3%81%AB%E3%81%AA%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "恋...なのか...?",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%81%8B-%E3%81%AA%E3%81%AE%E3%81%8B/6840863522?i=6840863599&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%81%8B...%E3%81%AA%E3%81%AE%E3%81%8B...%3F%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "色々とまちがってる",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%89%B2%E3%80%85%E3%81%A8%E3%81%BE%E3%81%A1%E3%81%8C%E3%81%A3%E3%81%A6%E3%82%8B/6840863522?i=6840863600&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%89%B2%E3%80%85%E3%81%A8%E3%81%BE%E3%81%A1%E3%81%8C%E3%81%A3%E3%81%A6%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "離してあげない",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9B%A2%E3%81%97%E3%81%A6%E3%81%82%E3%81%92%E3%81%AA%E3%81%84/6840863522?i=6840863601&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E9%9B%A2%E3%81%97%E3%81%A6%E3%81%82%E3%81%92%E3%81%AA%E3%81%84%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "特別な人",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%89%B9%E5%88%A5%E3%81%AA%E4%BA%BA/6840863522?i=6840863602&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%89%B9%E5%88%A5%E3%81%AA%E4%BA%BA%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "フランクな仲",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AA%E4%BB%B2/6840863522?i=6840863603&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AA%E4%BB%B2%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "どうしてこうなった...?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%81%93%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F/6840863522?i=6840863604&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%81%93%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F...%3F%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "ミステリアスな子",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%A2%E3%82%B9%E3%81%AA%E5%AD%90/6840863522?i=6840863605&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%A2%E3%82%B9%E3%81%AA%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "うわっつらの仲",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%8F%E3%81%A3%E3%81%A4%E3%82%89%E3%81%AE%E4%BB%B2/6840863522?i=6840863606&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%86%E3%82%8F%E3%81%A3%E3%81%A4%E3%82%89%E3%81%AE%E4%BB%B2%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "過去の苦い思い出",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%8E%E5%8E%BB%E3%81%AE%E8%8B%A6%E3%81%84%E6%80%9D%E3%81%84%E5%87%BA/6840863522?i=6840863607&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E9%81%8E%E5%8E%BB%E3%81%AE%E8%8B%A6%E3%81%84%E6%80%9D%E3%81%84%E5%87%BA%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "張り詰めた空気",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BC%B5%E3%82%8A%E8%A9%B0%E3%82%81%E3%81%9F%E7%A9%BA%E6%B0%97/6840863522?i=6840863608&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%BC%B5%E3%82%8A%E8%A9%B0%E3%82%81%E3%81%9F%E7%A9%BA%E6%B0%97%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "桃香",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A1%83%E9%A6%99/6840863522?i=6840863609&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%A1%83%E9%A6%99%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "仲良くなりたい!",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BB%B2%E8%89%AF%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84/6840863522?i=6840863611&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E4%BB%B2%E8%89%AF%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84!%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "意識しすぎてギコチナイ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%84%8F%E8%AD%98%E3%81%97%E3%81%99%E3%81%8E%E3%81%A6%E3%82%AE%E3%82%B3%E3%83%81%E3%83%8A%E3%82%A4/6840863522?i=6840863612&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%84%8F%E8%AD%98%E3%81%97%E3%81%99%E3%81%8E%E3%81%A6%E3%82%AE%E3%82%B3%E3%83%81%E3%83%8A%E3%82%A4%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "揺れ動きすぎる感情",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%8F%BA%E3%82%8C%E5%8B%95%E3%81%8D%E3%81%99%E3%81%8E%E3%82%8B%E6%84%9F%E6%83%85/6840863522?i=6840863613&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%8F%BA%E3%82%8C%E5%8B%95%E3%81%8D%E3%81%99%E3%81%8E%E3%82%8B%E6%84%9F%E6%83%85%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "月子の恋愛観察",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%88%E5%AD%90%E3%81%AE%E6%81%8B%E6%84%9B%E8%A6%B3%E5%AF%9F/6840863522?i=6840863614&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%9C%88%E5%AD%90%E3%81%AE%E6%81%8B%E6%84%9B%E8%A6%B3%E5%AF%9F%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "心地いい関係",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E9%96%A2%E4%BF%82/6840863522?i=6840863615&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E9%96%A2%E4%BF%82%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "すれ違う恋心",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%99%E3%82%8C%E9%81%95%E3%81%86%E6%81%8B%E5%BF%83/6840863522?i=6840863616&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%99%E3%82%8C%E9%81%95%E3%81%86%E6%81%8B%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "何かあったのかな",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BD%95%E3%81%8B%E3%81%82%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B%E3%81%AA/6840863522?i=6840863617&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E4%BD%95%E3%81%8B%E3%81%82%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B%E3%81%AA%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "静かな緊張感",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9D%99%E3%81%8B%E3%81%AA%E7%B7%8A%E5%BC%B5%E6%84%9F/6840863522?i=6840863618&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E9%9D%99%E3%81%8B%E3%81%AA%E7%B7%8A%E5%BC%B5%E6%84%9F%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "それぞれの恋愛距離感",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E6%81%8B%E6%84%9B%E8%B7%9D%E9%9B%A2%E6%84%9F/6840863522?i=6840863619&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E6%81%8B%E6%84%9B%E8%B7%9D%E9%9B%A2%E6%84%9F%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "私の方が好きなのに",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AE%E6%96%B9%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%AA%E3%81%AE%E3%81%AB/6840863522?i=6840863620&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%A7%81%E3%81%AE%E6%96%B9%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%AA%E3%81%AE%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "これはエゴなのか...?",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%8C%E3%81%AF%E3%82%A8%E3%82%B4%E3%81%AA%E3%81%AE%E3%81%8B/6840863522?i=6840863621&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%93%E3%82%8C%E3%81%AF%E3%82%A8%E3%82%B4%E3%81%AA%E3%81%AE%E3%81%8B...%3F%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "やっぱり好きだ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%A3%E3%81%B1%E3%82%8A%E5%A5%BD%E3%81%8D%E3%81%A0/6840863522?i=6840863622&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%82%84%E3%81%A3%E3%81%B1%E3%82%8A%E5%A5%BD%E3%81%8D%E3%81%A0%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "これで良いはず...なのに",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%8C%E3%81%A7%E8%89%AF%E3%81%84%E3%81%AF%E3%81%9A-%E3%81%AA%E3%81%AE%E3%81%AB/6840863522?i=6840863623&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%81%93%E3%82%8C%E3%81%A7%E8%89%AF%E3%81%84%E3%81%AF%E3%81%9A...%E3%81%AA%E3%81%AE%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "答えられない",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%AD%94%E3%81%88%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84/6840863522?i=6840863624&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%AD%94%E3%81%88%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "私の心は綺麗じゃないから",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AE%E5%BF%83%E3%81%AF%E7%B6%BA%E9%BA%97%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89/6840863522?i=6840863625&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%A7%81%E3%81%AE%E5%BF%83%E3%81%AF%E7%B6%BA%E9%BA%97%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "もどかしい",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%A9%E3%81%8B%E3%81%97%E3%81%84/6840863522?i=6840863626&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%82%82%E3%81%A9%E3%81%8B%E3%81%97%E3%81%84%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "手応えなし",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%89%8B%E5%BF%9C%E3%81%88%E3%81%AA%E3%81%97/6840863522?i=6840863627&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%89%8B%E5%BF%9C%E3%81%88%E3%81%AA%E3%81%97%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "アオハルモーメント!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AA%E3%83%8F%E3%83%AB%E3%83%A2%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%88/6840863522?i=6840863628&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%82%A2%E3%82%AA%E3%83%8F%E3%83%AB%E3%83%A2%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%88!%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "込み上げる想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%BE%BC%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B%E6%83%B3%E3%81%84/6840863522?i=6840863629&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%BE%BC%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "言い合った先に",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A8%80%E3%81%84%E5%90%88%E3%81%A3%E3%81%9F%E5%85%88%E3%81%AB/6840863522?i=6840863630&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%A8%80%E3%81%84%E5%90%88%E3%81%A3%E3%81%9F%E5%85%88%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "私はもう大丈夫だから",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AF%E3%82%82%E3%81%86%E5%A4%A7%E4%B8%88%E5%A4%AB%E3%81%A0%E3%81%8B%E3%82%89/6840863522?i=6840863631&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%A7%81%E3%81%AF%E3%82%82%E3%81%86%E5%A4%A7%E4%B8%88%E5%A4%AB%E3%81%A0%E3%81%8B%E3%82%89%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "独占欲",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8B%AC%E5%8D%A0%E6%AC%B2/6840863522?i=6840863632&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E7%8B%AC%E5%8D%A0%E6%AC%B2%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "氷の城壁 -ほぐれた心 Piano ver.-",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81-%E3%81%BB%E3%81%90%E3%82%8C%E3%81%9F%E5%BF%83-piano-ver/6840863522?i=6840863633&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%B0%B7%E3%81%AE%E5%9F%8E%E5%A3%81%20-%E3%81%BB%E3%81%90%E3%82%8C%E3%81%9F%E5%BF%83%20Piano%20ver.-%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "溶けそう・・・",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%BA%B6%E3%81%91%E3%81%9D%E3%81%86/6840863522?i=6840863634&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%BA%B6%E3%81%91%E3%81%9D%E3%81%86%E3%83%BB%E3%83%BB%E3%83%BB%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "言葉にできない悩み",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A8%80%E8%91%89%E3%81%AB%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%82%A9%E3%81%BF/6840863522?i=6840863635&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%A8%80%E8%91%89%E3%81%AB%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%82%A9%E3%81%BF%20OST"
+              },
+              {
+                "track_no": 40,
+                "title": "思い詰める",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%80%9D%E3%81%84%E8%A9%B0%E3%82%81%E3%82%8B/6840863522?i=6840863636&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E6%80%9D%E3%81%84%E8%A9%B0%E3%82%81%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 41,
+                "title": "虚無感",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%99%9A%E7%84%A1%E6%84%9F/6840863522?i=6840863637&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E8%99%9A%E7%84%A1%E6%84%9F%20OST"
+              },
+              {
+                "track_no": 42,
+                "title": "ピンチ...!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%94%E3%83%B3%E3%83%81/6840863522?i=6840863638&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E3%83%94%E3%83%B3%E3%83%81...!%20OST"
+              },
+              {
+                "track_no": 43,
+                "title": "応援団!",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%9C%E6%8F%B4%E5%9B%A3/6840863522?i=6840863639&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Koori%20no%20Jouheki%20%E5%BF%9C%E6%8F%B4%E5%9B%A3!%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6840863522"
+      }
+    ]
+  },
+  {
+    "id": 61200,
+    "composer": "Yasuharu Takanashi",
+    "albums": [
+      {
+        "release_date": "2026-10-01",
+        "image": "image/ost/61200.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "The First Emperor",
+                "itunes_url": "https://music.apple.com/jp/album/the-first-emperor/6808510647?i=6808510888&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20The%20First%20Emperor%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "Emperor' Dignity",
+                "itunes_url": "https://music.apple.com/jp/album/emperor-dignity/6808510647?i=6808510890&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Emperor'%20Dignity%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "The King of the Underworld",
+                "itunes_url": "https://music.apple.com/jp/album/the-king-of-the-underworld/6808510647?i=6808510891&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20The%20King%20of%20the%20Underworld%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "A Star in the Void",
+                "itunes_url": "https://music.apple.com/jp/album/a-star-in-the-void/6808510647?i=6808510892&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20A%20Star%20in%20the%20Void%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "King of Kings",
+                "itunes_url": "https://music.apple.com/jp/album/king-of-kings/6808510647?i=6808510893&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20King%20of%20Kings%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "Requiem for Hades",
+                "itunes_url": "https://music.apple.com/jp/album/requiem-for-hades/6808510647?i=6808510894&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Requiem%20for%20Hades%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Devil's Laboratory",
+                "itunes_url": "https://music.apple.com/jp/album/devils-laboratory/6808510647?i=6808510895&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Devil's%20Laboratory%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Cursed God",
+                "itunes_url": "https://music.apple.com/jp/album/cursed-god/6808510647?i=6808510896&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Cursed%20God%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Abominable Truth",
+                "itunes_url": "https://music.apple.com/jp/album/abominable-truth/6808510647?i=6808510897&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Abominable%20Truth%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Curses and Prayer",
+                "itunes_url": "https://music.apple.com/jp/album/curses-and-prayer/6808510647?i=6808510898&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Curses%20and%20Prayer%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "The Electric Wizard",
+                "itunes_url": "https://music.apple.com/jp/album/the-electric-wizard/6808510647?i=6808510899&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20The%20Electric%20Wizard%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "Power of Science",
+                "itunes_url": "https://music.apple.com/jp/album/power-of-science/6808510647?i=6808510900&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Power%20of%20Science%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Dazzling Showdown",
+                "itunes_url": "https://music.apple.com/jp/album/dazzling-showdown/6808510647?i=6808510901&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Dazzling%20Showdown%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Solitary Devil",
+                "itunes_url": "https://music.apple.com/jp/album/solitary-devil/6808510647?i=6808510902&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Solitary%20Devil%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "Prank of the Prophet",
+                "itunes_url": "https://music.apple.com/jp/album/prank-of-the-prophet/6808510647?i=6808510903&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Prank%20of%20the%20Prophet%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Beautiful like the Sun",
+                "itunes_url": "https://music.apple.com/jp/album/beautiful-like-the-sun/6808510647?i=6808510904&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Beautiful%20like%20the%20Sun%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "Praise Apollo",
+                "itunes_url": "https://music.apple.com/jp/album/praise-apollo/6808510647?i=6808510905&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Praise%20Apollo%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "King of Sparta",
+                "itunes_url": "https://music.apple.com/jp/album/king-of-sparta/6808510647?i=6808510906&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20King%20of%20Sparta%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Clash of Souls",
+                "itunes_url": "https://music.apple.com/jp/album/clash-of-souls/6808510647?i=6808510907&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20Clash%20of%20Souls%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "The Strongest Swordsman",
+                "itunes_url": "https://music.apple.com/jp/album/the-strongest-swordsman/6808510647?i=6808510908&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Shuumatsu%20no%20Valkyrie%20III%20The%20Strongest%20Swordsman%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6808510647"
+      }
+    ]
+  },
+  {
+    "id": 61316,
+    "composer": "Kenichirou Suehiro",
+    "albums": [
+      {
+        "release_date": "2026-11-27",
+        "image": "image/ost/61316.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Fate Rewritten",
+                "itunes_url": "https://music.apple.com/jp/album/fate-rewritten/6839024835?i=6839024837&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Fate%20Rewritten%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "The Reason I'm Taking You With Me",
+                "itunes_url": "https://music.apple.com/jp/album/the-reason-im-taking-you-with-me/6839024835?i=6839024838&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20The%20Reason%20I'm%20Taking%20You%20With%20Me%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "To the Sage's Tower",
+                "itunes_url": "https://music.apple.com/jp/album/to-the-sages-tower/6839024835?i=6839025204&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20To%20the%20Sage's%20Tower%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "Desert Expedition",
+                "itunes_url": "https://music.apple.com/jp/album/desert-expedition/6839024835?i=6839025209&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Desert%20Expedition%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "Overcome Sand Time",
+                "itunes_url": "https://music.apple.com/jp/album/overcome-sand-time/6839024835?i=6839025211&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Overcome%20Sand%20Time%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "An Unpredictable Journey",
+                "itunes_url": "https://music.apple.com/jp/album/an-unpredictable-journey/6839024835?i=6839025212&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20An%20Unpredictable%20Journey%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "Sage",
+                "itunes_url": "https://music.apple.com/jp/album/sage/6839024835?i=6839025213&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Sage%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "Master",
+                "itunes_url": "https://music.apple.com/jp/album/master/6839024835?i=6839025216&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Master%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "Scent",
+                "itunes_url": "https://music.apple.com/jp/album/scent/6839024835?i=6839025223&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Scent%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "Scorpion Tale",
+                "itunes_url": "https://music.apple.com/jp/album/scorpion-tale/6839024835?i=6839025229&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Scorpion%20Tale%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "Maia",
+                "itunes_url": "https://music.apple.com/jp/album/maia/6839024835?i=6839025232&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Maia%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "The Trials",
+                "itunes_url": "https://music.apple.com/jp/album/the-trials/6839024835?i=6839025475&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20The%20Trials%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "Stick Swinger",
+                "itunes_url": "https://music.apple.com/jp/album/stick-swinger/6839024835?i=6839025476&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Stick%20Swinger%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Overwhelming Strength",
+                "itunes_url": "https://music.apple.com/jp/album/overwhelming-strength/6839024835?i=6839025491&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Overwhelming%20Strength%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "The Forbidden Library",
+                "itunes_url": "https://music.apple.com/jp/album/the-forbidden-library/6839024835?i=6839025495&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20The%20Forbidden%20Library%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "Memories of the Deceased",
+                "itunes_url": "https://music.apple.com/jp/album/memories-of-the-deceased/6839024835?i=6839025501&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Memories%20of%20the%20Deceased%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "The Books of the Dead",
+                "itunes_url": "https://music.apple.com/jp/album/the-books-of-the-dead/6839024835?i=6839025502&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20The%20Books%20of%20the%20Dead%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Bickering",
+                "itunes_url": "https://music.apple.com/jp/album/bickering/6839024835?i=6839025717&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Bickering%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "Inferiority",
+                "itunes_url": "https://music.apple.com/jp/album/inferiority/6839024835?i=6839025718&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Inferiority%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "Repressed Feelings",
+                "itunes_url": "https://music.apple.com/jp/album/repressed-feelings/6839024835?i=6839025723&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Repressed%20Feelings%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "Murder Is a Habit",
+                "itunes_url": "https://music.apple.com/jp/album/murder-is-a-habit/6839024835?i=6839025728&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Murder%20Is%20a%20Habit%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "Lamentation",
+                "itunes_url": "https://music.apple.com/jp/album/lamentation/6839024835?i=6839025730&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Lamentation%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "Recovery",
+                "itunes_url": "https://music.apple.com/jp/album/recovery/6839024835?i=6839025735&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Recovery%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "Return by Death",
+                "itunes_url": "https://music.apple.com/jp/album/return-by-death/6839024835?i=6839025736&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Return%20by%20Death%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "Briefing",
+                "itunes_url": "https://music.apple.com/jp/album/briefing/6839024835?i=6839025984&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Briefing%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "Team",
+                "itunes_url": "https://music.apple.com/jp/album/team/6839024835?i=6839025990&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Team%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "What You Lack Isn't Courage",
+                "itunes_url": "https://music.apple.com/jp/album/what-you-lack-isnt-courage/6839024835?i=6839026006&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20What%20You%20Lack%20Isn't%20Courage%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "Play My Role",
+                "itunes_url": "https://music.apple.com/jp/album/play-my-role/6839024835?i=6839026012&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Play%20My%20Role%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "The Forgotten Knight's Suffering",
+                "itunes_url": "https://music.apple.com/jp/album/the-forgotten-knights-suffering/6839024835?i=6839026043&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20The%20Forgotten%20Knight's%20Suffering%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "Memory Integration",
+                "itunes_url": "https://music.apple.com/jp/album/memory-integration/6839024835?i=6839026047&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Memory%20Integration%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "Fight Together",
+                "itunes_url": "https://music.apple.com/jp/album/fight-together/6839024835?i=6839026055&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Fight%20Together%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "Promise",
+                "itunes_url": "https://music.apple.com/jp/album/promise/6839024835?i=6839026060&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Promise%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "A White Sky Asterism",
+                "itunes_url": "https://music.apple.com/jp/album/a-white-sky-asterism/6839024835?i=6839026066&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20A%20White%20Sky%20Asterism%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "Ram's Awakening",
+                "itunes_url": "https://music.apple.com/jp/album/rams-awakening/6839024835?i=6839026067&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Ram's%20Awakening%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "Gluttony",
+                "itunes_url": "https://music.apple.com/jp/album/gluttony/6839024835?i=6839026071&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Gluttony%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "Shaula",
+                "itunes_url": "https://music.apple.com/jp/album/shaula/6839024835?i=6839026285&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Shaula%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "Their Respective Battles",
+                "itunes_url": "https://music.apple.com/jp/album/their-respective-battles/6839024835?i=6839026296&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Their%20Respective%20Battles%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "Someday",
+                "itunes_url": "https://music.apple.com/jp/album/someday/6839024835?i=6839026300&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20Someday%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "STYX HELIX -Piano ver.-",
+                "itunes_url": "https://music.apple.com/jp/album/styx-helix-piano-ver/6839024835?i=6839026311&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Re%3AZero%20kara%20Hajimeru%20Isekai%20Seikatsu%204th%20Season%20STYX%20HELIX%20-Piano%20ver.-%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6839024835"
+      }
+    ]
+  },
+  {
+    "id": 62856,
+    "composer": "Hitomi Kotou",
+    "albums": [
+      {
+        "release_date": "2026-10-28",
+        "image": "image/ost/62856.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "ユーレカ・エヴリカ (TV size)",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB-%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB-tv-size/6817590986?i=6817590987&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB%E3%83%BB%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB%20(TV%20size)%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "二十世紀電氣目録-ユーレカ・エヴリカ- に寄せて",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E9%9B%BB%E6%B0%A3%E7%9B%AE%E9%8C%B2-%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB-%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB-%E3%81%AB%E5%AF%84%E3%81%9B%E3%81%A6/6817590986?i=6817590988&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E9%9B%BB%E6%B0%A3%E7%9B%AE%E9%8C%B2-%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB%E3%83%BB%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB-%20%E3%81%AB%E5%AF%84%E3%81%9B%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "明滋に見る未来",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%98%8E%E6%BB%8B%E3%81%AB%E8%A6%8B%E3%82%8B%E6%9C%AA%E6%9D%A5/6817590986?i=6817590989&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%98%8E%E6%BB%8B%E3%81%AB%E8%A6%8B%E3%82%8B%E6%9C%AA%E6%9D%A5%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "電氣",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9B%BB%E6%B0%A3/6817590986?i=6817590991&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%9B%BB%E6%B0%A3%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "初動",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%88%9D%E5%8B%95/6817590986?i=6817590992&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%88%9D%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "喜八を尋ねて",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%96%9C%E5%85%AB%E3%82%92%E5%B0%8B%E3%81%AD%E3%81%A6/6817590986?i=6817590993&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%96%9C%E5%85%AB%E3%82%92%E5%B0%8B%E3%81%AD%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "未来視",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5%E8%A6%96/6817590986?i=6817590994&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%9C%AA%E6%9D%A5%E8%A6%96%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "目録",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%AE%E9%8C%B2/6817590986?i=6817591331&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%9B%AE%E9%8C%B2%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "始動",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A7%8B%E5%8B%95/6817590986?i=6817591332&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%A7%8B%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "目録を巡って",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%AE%E9%8C%B2%E3%82%92%E5%B7%A1%E3%81%A3%E3%81%A6/6817590986?i=6817591333&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%9B%AE%E9%8C%B2%E3%82%92%E5%B7%A1%E3%81%A3%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "飛翔",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%A3%9B%E7%BF%94/6817590986?i=6817591334&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%A3%9B%E7%BF%94%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "不穏",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%8D%E7%A9%8F/6817590986?i=6817591335&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%B8%8D%E7%A9%8F%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "二十世紀",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80/6817590986?i=6817591336&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "芸術家の生活",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%8A%B8%E8%A1%93%E5%AE%B6%E3%81%AE%E7%94%9F%E6%B4%BB/6817590986?i=6817591337&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E8%8A%B8%E8%A1%93%E5%AE%B6%E3%81%AE%E7%94%9F%E6%B4%BB%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "目録の謎～疑～",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%AE%E9%8C%B2%E3%81%AE%E8%AC%8E-%E7%96%91/6817590986?i=6817591338&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%9B%AE%E9%8C%B2%E3%81%AE%E8%AC%8E%EF%BD%9E%E7%96%91%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "目録の謎～解～",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%AE%E9%8C%B2%E3%81%AE%E8%AC%8E-%E8%A7%A3/6817590986?i=6817591340&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%9B%AE%E9%8C%B2%E3%81%AE%E8%AC%8E%EF%BD%9E%E8%A7%A3%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "ユーレカ・エヴリカ～流～",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB-%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB-%E6%B5%81/6817590986?i=6817591341&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB%E3%83%BB%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB%EF%BD%9E%E6%B5%81%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "ものづくり",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A/6817590986?i=6817591342&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "目録の力",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%AE%E9%8C%B2%E3%81%AE%E5%8A%9B/6817590986?i=6817591344&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%9B%AE%E9%8C%B2%E3%81%AE%E5%8A%9B%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "電氣満月",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9B%BB%E6%B0%A3%E6%BA%80%E6%9C%88/6817590986?i=6817591345&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%9B%BB%E6%B0%A3%E6%BA%80%E6%9C%88%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "長酔鳥 (Inst ver)",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%95%B7%E9%85%94%E9%B3%A5-inst-ver/6817590986?i=6817591346&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%95%B7%E9%85%94%E9%B3%A5%20(Inst%20ver)%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "長酔鳥",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%95%B7%E9%85%94%E9%B3%A5/6817590986?i=6817591347&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%95%B7%E9%85%94%E9%B3%A5%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "稲子の決意",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A8%B2%E5%AD%90%E3%81%AE%E6%B1%BA%E6%84%8F/6817590986?i=6817591349&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%A8%B2%E5%AD%90%E3%81%AE%E6%B1%BA%E6%84%8F%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "再生",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%8D%E7%94%9F/6817590986?i=6817591350&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%86%8D%E7%94%9F%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "事の顛末",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%8B%E3%81%AE%E9%A1%9B%E6%9C%AB/6817590986?i=6817591351&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%BA%8B%E3%81%AE%E9%A1%9B%E6%9C%AB%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "伊蔵の想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BC%8A%E8%94%B5%E3%81%AE%E6%83%B3%E3%81%84/6817590986?i=6817591352&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%BC%8A%E8%94%B5%E3%81%AE%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "すずとケイト",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%9A%E3%81%A8%E3%82%B1%E3%82%A4%E3%83%88/6817590986?i=6817591354&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%81%99%E3%81%9A%E3%81%A8%E3%82%B1%E3%82%A4%E3%83%88%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "人と電氣",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%BA%E3%81%A8%E9%9B%BB%E6%B0%A3/6817590986?i=6817591355&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%BA%BA%E3%81%A8%E9%9B%BB%E6%B0%A3%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "繋がる想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B9%8B%E3%81%8C%E3%82%8B%E6%83%B3%E3%81%84/6817590986?i=6817591356&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%B9%8B%E3%81%8C%E3%82%8B%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "三添パーク",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%89%E6%B7%BB%E3%83%91%E3%83%BC%E3%82%AF/6817590986?i=6817591357&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%B8%89%E6%B7%BB%E3%83%91%E3%83%BC%E3%82%AF%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "特訓!",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%89%B9%E8%A8%93/6817590986?i=6817591358&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%89%B9%E8%A8%93!%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6817590986"
+      },
+      {
+        "release_date": "2026-10-28",
+        "image": "image/ost/62856-2.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "健吾の想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%81%A5%E5%90%BE%E3%81%AE%E6%83%B3%E3%81%84/6817585586?i=6817585587&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%81%A5%E5%90%BE%E3%81%AE%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "始点",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A7%8B%E7%82%B9/6817585586?i=6817585588&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%A7%8B%E7%82%B9%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "継承",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B6%99%E6%89%BF/6817585586?i=6817585589&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%B6%99%E6%89%BF%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "残されたもの",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AE%8B%E3%81%95%E3%82%8C%E3%81%9F%E3%82%82%E3%81%AE/6817585586?i=6817585590&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%AE%8B%E3%81%95%E3%82%8C%E3%81%9F%E3%82%82%E3%81%AE%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "黙考",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BB%99%E8%80%83/6817585586?i=6817585591&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%BB%99%E8%80%83%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "再生の道程",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%8D%E7%94%9F%E3%81%AE%E9%81%93%E7%A8%8B/6817585586?i=6817585592&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%86%8D%E7%94%9F%E3%81%AE%E9%81%93%E7%A8%8B%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "ユーレカ・エヴリカ～灯～",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB-%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB-%E7%81%AF/6817585586?i=6817585593&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB%E3%83%BB%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB%EF%BD%9E%E7%81%AF%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "出逢い",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%87%BA%E9%80%A2%E3%81%84/6817585586?i=6817585594&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%87%BA%E9%80%A2%E3%81%84%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "愛の挨拶",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E6%8C%A8%E6%8B%B6/6817585586?i=6817586315&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%84%9B%E3%81%AE%E6%8C%A8%E6%8B%B6%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "夢見たもの",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A2%E8%A6%8B%E3%81%9F%E3%82%82%E3%81%AE/6817585586?i=6817586316&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%A4%A2%E8%A6%8B%E3%81%9F%E3%82%82%E3%81%AE%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "喪失",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%96%AA%E5%A4%B1/6817585586?i=6817586317&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%96%AA%E5%A4%B1%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "妄執",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A6%84%E5%9F%B7/6817585586?i=6817586318&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%A6%84%E5%9F%B7%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "美しき青きドナウ",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%BE%8E%E3%81%97%E3%81%8D%E9%9D%92%E3%81%8D%E3%83%89%E3%83%8A%E3%82%A6/6817585586?i=6817586319&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%BE%8E%E3%81%97%E3%81%8D%E9%9D%92%E3%81%8D%E3%83%89%E3%83%8A%E3%82%A6%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "停滞",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%81%9C%E6%BB%9E/6817585586?i=6817586320&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%81%9C%E6%BB%9E%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "銅板の秘密",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%8A%85%E6%9D%BF%E3%81%AE%E7%A7%98%E5%AF%86/6817585586?i=6817586321&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%8A%85%E6%9D%BF%E3%81%AE%E7%A7%98%E5%AF%86%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "停滞との決別",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%81%9C%E6%BB%9E%E3%81%A8%E3%81%AE%E6%B1%BA%E5%88%A5/6817585586?i=6817586322&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%81%9C%E6%BB%9E%E3%81%A8%E3%81%AE%E6%B1%BA%E5%88%A5%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "遺言",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%81%BA%E8%A8%80/6817585586?i=6817586323&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%81%BA%E8%A8%80%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "ユーレカ・エヴリカ～光～",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB-%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB-%E5%85%89/6817585586?i=6817586324&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%83%A6%E3%83%BC%E3%83%AC%E3%82%AB%E3%83%BB%E3%82%A8%E3%83%B4%E3%83%AA%E3%82%AB%EF%BD%9E%E5%85%89%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "明かされる謎",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%98%8E%E3%81%8B%E3%81%95%E3%82%8C%E3%82%8B%E8%AC%8E/6817585586?i=6817586325&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%98%8E%E3%81%8B%E3%81%95%E3%82%8C%E3%82%8B%E8%AC%8E%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "電氣頭脳と未来",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%9B%BB%E6%B0%A3%E9%A0%AD%E8%84%B3%E3%81%A8%E6%9C%AA%E6%9D%A5/6817585586?i=6817586326&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%9B%BB%E6%B0%A3%E9%A0%AD%E8%84%B3%E3%81%A8%E6%9C%AA%E6%9D%A5%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "ものづくりの原点",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E5%8E%9F%E7%82%B9/6817585586?i=6817586327&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E5%8E%9F%E7%82%B9%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "稲子の気付き",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A8%B2%E5%AD%90%E3%81%AE%E6%B0%97%E4%BB%98%E3%81%8D/6817585586?i=6817586328&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%A8%B2%E5%AD%90%E3%81%AE%E6%B0%97%E4%BB%98%E3%81%8D%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "人造人間の脅威",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%BA%E9%80%A0%E4%BA%BA%E9%96%93%E3%81%AE%E8%84%85%E5%A8%81/6817585586?i=6817586329&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E4%BA%BA%E9%80%A0%E4%BA%BA%E9%96%93%E3%81%AE%E8%84%85%E5%A8%81%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "喜八を救え!",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%96%9C%E5%85%AB%E3%82%92%E6%95%91%E3%81%88/6817585586?i=6817586332&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%96%9C%E5%85%AB%E3%82%92%E6%95%91%E3%81%88!%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "洋輔の脅威",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B4%8B%E8%BC%94%E3%81%AE%E8%84%85%E5%A8%81/6817585586?i=6817586334&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%B4%8B%E8%BC%94%E3%81%AE%E8%84%85%E5%A8%81%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "救出作戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%95%91%E5%87%BA%E4%BD%9C%E6%88%A6/6817585586?i=6817586335&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%95%91%E5%87%BA%E4%BD%9C%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "飛翔～電氣～",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%A3%9B%E7%BF%94-%E9%9B%BB%E6%B0%A3/6817585586?i=6817586336&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E9%A3%9B%E7%BF%94%EF%BD%9E%E9%9B%BB%E6%B0%A3%EF%BD%9E%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "洋輔と清六",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B4%8B%E8%BC%94%E3%81%A8%E6%B8%85%E5%85%AD/6817585586?i=6817586337&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E6%B4%8B%E8%BC%94%E3%81%A8%E6%B8%85%E5%85%AD%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "再起、そして未来へ",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%8D%E8%B5%B7-%E3%81%9D%E3%81%97%E3%81%A6%E6%9C%AA%E6%9D%A5%E3%81%B8/6817585586?i=6817586338&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E5%86%8D%E8%B5%B7%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%E6%9C%AA%E6%9D%A5%E3%81%B8%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "エピローグ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0/6817585586?i=6817586339&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "真の未来視",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9C%9F%E3%81%AE%E6%9C%AA%E6%9D%A5%E8%A6%96/6817585586?i=6817586340&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20%E7%9C%9F%E3%81%AE%E6%9C%AA%E6%9D%A5%E8%A6%96%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "Soarin' (TV size)",
+                "itunes_url": "https://music.apple.com/jp/album/soarin-tv-size/6817585586?i=6817586341&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Nijusseiki%20Denki%20Mokuroku%3A%20Eureka%20Evrika%20Soarin'%20(TV%20size)%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6817585586"
+      }
+    ]
+  },
+  {
+    "id": 62542,
+    "composer": "Yukari Hashimoto",
+    "albums": [
+      {
+        "release_date": "2026-10-21",
+        "image": "image/ost/62542.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "Viva Diving 青春の1ページ",
+                "itunes_url": "https://music.apple.com/jp/album/viva-diving-%E9%9D%92%E6%98%A5%E3%81%AE1%E3%83%9A%E3%83%BC%E3%82%B8/6818041825?i=6818041826&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20Viva%20Diving%20%E9%9D%92%E6%98%A5%E3%81%AE1%E3%83%9A%E3%83%BC%E3%82%B8%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "母との確執",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%AF%8D%E3%81%A8%E3%81%AE%E7%A2%BA%E5%9F%B7/6818041825?i=6818041828&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%AF%8D%E3%81%A8%E3%81%AE%E7%A2%BA%E5%9F%B7%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "本音と優しさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%AC%E9%9F%B3%E3%81%A8%E5%84%AA%E3%81%97%E3%81%95/6818041825?i=6818042159&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%9C%AC%E9%9F%B3%E3%81%A8%E5%84%AA%E3%81%97%E3%81%95%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "悪いようにはしないから",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%82%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AB%E3%81%AF%E3%81%97%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89/6818041825?i=6818042160&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%82%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AB%E3%81%AF%E3%81%97%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "いきなりピンチ!!",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%8D%E3%81%AA%E3%82%8A%E3%83%94%E3%83%B3%E3%83%81/6818041825?i=6818042161&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%81%84%E3%81%8D%E3%81%AA%E3%82%8A%E3%83%94%E3%83%B3%E3%83%81!!%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "爽やかな潮風",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%88%BD%E3%82%84%E3%81%8B%E3%81%AA%E6%BD%AE%E9%A2%A8/6818041825?i=6818042162&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E7%88%BD%E3%82%84%E3%81%8B%E3%81%AA%E6%BD%AE%E9%A2%A8%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "気分は南国",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%97%E5%88%86%E3%81%AF%E5%8D%97%E5%9B%BD/6818041825?i=6818042163&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%B0%97%E5%88%86%E3%81%AF%E5%8D%97%E5%9B%BD%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "熱帯とビール",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%86%B1%E5%B8%AF%E3%81%A8%E3%83%93%E3%83%BC%E3%83%AB/6818041825?i=6818042164&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E7%86%B1%E5%B8%AF%E3%81%A8%E3%83%93%E3%83%BC%E3%83%AB%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "危ないビーチバレー",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8D%B1%E3%81%AA%E3%81%84%E3%83%93%E3%83%BC%E3%83%81%E3%83%90%E3%83%AC%E3%83%BC/6818041825?i=6818042165&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E5%8D%B1%E3%81%AA%E3%81%84%E3%83%93%E3%83%BC%E3%83%81%E3%83%90%E3%83%AC%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "LOVEとDIVE",
+                "itunes_url": "https://music.apple.com/jp/album/love%E3%81%A8dive/6818041825?i=6818042166&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20LOVE%E3%81%A8DIVE%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "マッチョ・アルコール・ハードロック",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%83%E3%83%81%E3%83%A7-%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB-%E3%83%8F%E3%83%BC%E3%83%89%E3%83%AD%E3%83%83%E3%82%AF/6818041825?i=6818042167&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%83%9E%E3%83%83%E3%83%81%E3%83%A7%E3%83%BB%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%89%E3%83%AD%E3%83%83%E3%82%AF%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "旅館の和朝食",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%97%85%E9%A4%A8%E3%81%AE%E5%92%8C%E6%9C%9D%E9%A3%9F/6818041825?i=6818042168&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%97%85%E9%A4%A8%E3%81%AE%E5%92%8C%E6%9C%9D%E9%A3%9F%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "パラオの日々",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%A9%E3%82%AA%E3%81%AE%E6%97%A5%E3%80%85/6818041825?i=6818042169&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%83%91%E3%83%A9%E3%82%AA%E3%81%AE%E6%97%A5%E3%80%85%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "Working in Paradise",
+                "itunes_url": "https://music.apple.com/jp/album/working-in-paradise/6818041825?i=6818042170&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20Working%20in%20Paradise%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "限界クルージング",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%99%90%E7%95%8C%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0/6818041825?i=6818042171&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E9%99%90%E7%95%8C%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "ダイビング・インフィニティ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0-%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%86%E3%82%A3/6818041825?i=6818042172&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%86%E3%82%A3%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "沖縄に乾杯",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B2%96%E7%B8%84%E3%81%AB%E4%B9%BE%E6%9D%AF/6818041825?i=6818042173&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%B2%96%E7%B8%84%E3%81%AB%E4%B9%BE%E6%9D%AF%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "Drivin' Days",
+                "itunes_url": "https://music.apple.com/jp/album/drivin-days/6818041825?i=6818042174&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20Drivin'%20Days%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "熱く怪しく燃える",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%86%B1%E3%81%8F%E6%80%AA%E3%81%97%E3%81%8F%E7%87%83%E3%81%88%E3%82%8B/6818041825?i=6818042175&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E7%86%B1%E3%81%8F%E6%80%AA%E3%81%97%E3%81%8F%E7%87%83%E3%81%88%E3%82%8B%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "栞の暗躍",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A0%9E%E3%81%AE%E6%9A%97%E8%BA%8D/6818041825?i=6818042176&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%A0%9E%E3%81%AE%E6%9A%97%E8%BA%8D%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "凪色ハッピーエンド",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%87%AA%E8%89%B2%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89/6818041825?i=6818042177&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E5%87%AA%E8%89%B2%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "のんびり・ドルフィン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A-%E3%83%89%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3/6818041825?i=6818042178&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%81%AE%E3%82%93%E3%81%B3%E3%82%8A%E3%83%BB%E3%83%89%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "波間でリラックス",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B3%A2%E9%96%93%E3%81%A7%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9/6818041825?i=6818042179&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%B3%A2%E9%96%93%E3%81%A7%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "涙ひとしずく",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B6%99%E3%81%B2%E3%81%A8%E3%81%97%E3%81%9A%E3%81%8F/6818041825?i=6818042180&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%B6%99%E3%81%B2%E3%81%A8%E3%81%97%E3%81%9A%E3%81%8F%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "トロピカル・サーフライダー",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%AD%E3%83%94%E3%82%AB%E3%83%AB-%E3%82%B5%E3%83%BC%E3%83%95%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC/6818041825?i=6818042181&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%83%88%E3%83%AD%E3%83%94%E3%82%AB%E3%83%AB%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%95%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "さよなら南の島",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E5%8D%97%E3%81%AE%E5%B3%B6/6818041825?i=6818042182&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E5%8D%97%E3%81%AE%E5%B3%B6%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "調子に乗った人たち",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%AA%BF%E5%AD%90%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%9F%E4%BA%BA%E3%81%9F%E3%81%A1/6818041825?i=6818042183&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E8%AA%BF%E5%AD%90%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%9F%E4%BA%BA%E3%81%9F%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "海と青春と静けさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B5%B7%E3%81%A8%E9%9D%92%E6%98%A5%E3%81%A8%E9%9D%99%E3%81%91%E3%81%95/6818041825?i=6818042184&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Grand%20Blue%20Season%203%20%E6%B5%B7%E3%81%A8%E9%9D%92%E6%98%A5%E3%81%A8%E9%9D%99%E3%81%91%E3%81%95%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6818041825"
+      }
+    ]
+  },
+  {
+    "id": 63347,
+    "composer": "Daisuke Shinoda",
+    "albums": [
+      {
+        "release_date": "2026-12-02",
+        "image": "image/ost/63347.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "ワールド イズ ダンシング - メインテーマ -",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89-%E3%82%A4%E3%82%BA-%E3%83%80%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0-%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%86%E3%83%BC%E3%83%9E/6838575102?i=6838575103&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%20%E3%82%A4%E3%82%BA%20%E3%83%80%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0%20-%20%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%86%E3%83%BC%E3%83%9E%20-%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "盛者必衰",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9B%9B%E8%80%85%E5%BF%85%E8%A1%B0/6838575102?i=6838575104&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%9B%9B%E8%80%85%E5%BF%85%E8%A1%B0%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "自然居士",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB/6838575102?i=6838575105&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "猿楽一座",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8C%BF%E6%A5%BD%E4%B8%80%E5%BA%A7/6838575102?i=6838575106&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%8C%BF%E6%A5%BD%E4%B8%80%E5%BA%A7%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "冴えない日々",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%B4%E3%81%88%E3%81%AA%E3%81%84%E6%97%A5%E3%80%85/6838575102?i=6838575107&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%86%B4%E3%81%88%E3%81%AA%E3%81%84%E6%97%A5%E3%80%85%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "友情",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8F%8B%E6%83%85/6838575102?i=6838575108&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%8F%8B%E6%83%85%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "光と闇の間で",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%A8%E9%97%87%E3%81%AE%E9%96%93%E3%81%A7/6838575102?i=6838575109&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%85%89%E3%81%A8%E9%97%87%E3%81%AE%E9%96%93%E3%81%A7%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "白拍子の唄 - 其の一 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%94%84-%E5%85%B6%E3%81%AE%E4%B8%80/6838575102?i=6838575110&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%94%84%20-%20%E5%85%B6%E3%81%AE%E4%B8%80%20-%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "白拍子の舞 - 艶 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E8%88%9E-%E8%89%B6/6838575102?i=6838575111&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E8%88%9E%20-%20%E8%89%B6%20-%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "白拍子の女",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%A5%B3/6838575102?i=6838575112&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%A5%B3%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "白拍子の唄 - 其の二 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%94%84-%E5%85%B6%E3%81%AE%E4%BA%8C/6838575102?i=6838575113&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%94%84%20-%20%E5%85%B6%E3%81%AE%E4%BA%8C%20-%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "つらい過去の思い",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A4%E3%82%89%E3%81%84%E9%81%8E%E5%8E%BB%E3%81%AE%E6%80%9D%E3%81%84/6838575102?i=6838575114&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E3%81%A4%E3%82%89%E3%81%84%E9%81%8E%E5%8E%BB%E3%81%AE%E6%80%9D%E3%81%84%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "白拍子の舞 - 狂 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E8%88%9E-%E7%8B%82/6838575102?i=6838575115&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E8%88%9E%20-%20%E7%8B%82%20-%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "溢れる怒り",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%BA%A2%E3%82%8C%E3%82%8B%E6%80%92%E3%82%8A/6838575102?i=6838575116&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%BA%A2%E3%82%8C%E3%82%8B%E6%80%92%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "皐の白い花",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9A%90%E3%81%AE%E7%99%BD%E3%81%84%E8%8A%B1/6838575102?i=6838575117&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%9A%90%E3%81%AE%E7%99%BD%E3%81%84%E8%8A%B1%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "白拍子の舞 - 祈 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E8%88%9E-%E7%A5%88/6838575102?i=6838575118&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E8%88%9E%20-%20%E7%A5%88%20-%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "夕暮れを背に",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%95%E6%9A%AE%E3%82%8C%E3%82%92%E8%83%8C%E3%81%AB/6838575102?i=6838575119&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%A4%95%E6%9A%AE%E3%82%8C%E3%82%92%E8%83%8C%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "一世一代の大舞台",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E4%B8%96%E4%B8%80%E4%BB%A3%E3%81%AE%E5%A4%A7%E8%88%9E%E5%8F%B0/6838575102?i=6838575120&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E4%B8%80%E4%B8%96%E4%B8%80%E4%BB%A3%E3%81%AE%E5%A4%A7%E8%88%9E%E5%8F%B0%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "犬王",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8A%AC%E7%8E%8B/6838575102?i=6838575121&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%8A%AC%E7%8E%8B%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "まぐわい",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%90%E3%82%8F%E3%81%84/6838575102?i=6838575122&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E3%81%BE%E3%81%90%E3%82%8F%E3%81%84%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "拳と拳の狭間で",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%8B%B3%E3%81%A8%E6%8B%B3%E3%81%AE%E7%8B%AD%E9%96%93%E3%81%A7/6838575102?i=6838575123&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%8B%B3%E3%81%A8%E6%8B%B3%E3%81%AE%E7%8B%AD%E9%96%93%E3%81%A7%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "飛ぶための形",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%A3%9B%E3%81%B6%E3%81%9F%E3%82%81%E3%81%AE%E5%BD%A2/6838575102?i=6838575124&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E9%A3%9B%E3%81%B6%E3%81%9F%E3%82%81%E3%81%AE%E5%BD%A2%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "哀しみの果てに",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%93%80%E3%81%97%E3%81%BF%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB/6838575102?i=6838575185&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%93%80%E3%81%97%E3%81%BF%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "眠れぬ夜",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%9C%A0%E3%82%8C%E3%81%AC%E5%A4%9C/6838575102?i=6838575186&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%9C%A0%E3%82%8C%E3%81%AC%E5%A4%9C%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "稽古 - 其の一 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A8%BD%E5%8F%A4-%E5%85%B6%E3%81%AE%E4%B8%80/6838575102?i=6838575187&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%A8%BD%E5%8F%A4%20-%20%E5%85%B6%E3%81%AE%E4%B8%80%20-%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "千歳",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8D%83%E6%AD%B3/6838575102?i=6838575188&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%8D%83%E6%AD%B3%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "翁",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%BF%81/6838575102?i=6838575189&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%BF%81%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "高鳴る心",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AB%98%E9%B3%B4%E3%82%8B%E5%BF%83/6838575102?i=6838575190&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E9%AB%98%E9%B3%B4%E3%82%8B%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "将軍・足利義満",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%B0%86%E8%BB%8D-%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%BA%80/6838575102?i=6838575191&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%B0%86%E8%BB%8D%E3%83%BB%E8%B6%B3%E5%88%A9%E7%BE%A9%E6%BA%80%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "田楽",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%B0%E6%A5%BD/6838575102?i=6838575192&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%94%B0%E6%A5%BD%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "ぶんぶん千晴",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%B6%E3%82%93%E3%81%B6%E3%82%93%E5%8D%83%E6%99%B4/6838575102?i=6838575193&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E3%81%B6%E3%82%93%E3%81%B6%E3%82%93%E5%8D%83%E6%99%B4%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "二条良基 - 変なおじさん -",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%8C%E6%9D%A1%E8%89%AF%E5%9F%BA-%E5%A4%89%E3%81%AA%E3%81%8A%E3%81%98%E3%81%95%E3%82%93/6838575102?i=6838575194&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E4%BA%8C%E6%9D%A1%E8%89%AF%E5%9F%BA%20-%20%E5%A4%89%E3%81%AA%E3%81%8A%E3%81%98%E3%81%95%E3%82%93%20-%20OST"
+              }
+            ]
+          },
+          {
+            "disc": 2,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "獅子の舞",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8D%85%E5%AD%90%E3%81%AE%E8%88%9E/6838575102?i=6838575195&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%8D%85%E5%AD%90%E3%81%AE%E8%88%9E%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "獅子舞",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8D%85%E5%AD%90%E8%88%9E/6838575102?i=6838575196&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%8D%85%E5%AD%90%E8%88%9E%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "細川頼之",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B4%B0%E5%B7%9D%E9%A0%BC%E4%B9%8B/6838575102?i=6838575197&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%B4%B0%E5%B7%9D%E9%A0%BC%E4%B9%8B%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "夢うつつ",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%86%E3%81%A4%E3%81%A4/6838575102?i=6838575198&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%A4%A2%E3%81%86%E3%81%A4%E3%81%A4%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "宴",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AE%B4/6838575102?i=6838575199&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%AE%B4%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "能(はたら)きの音",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%83%BD-%E3%81%AF%E3%81%9F%E3%82%89-%E3%81%8D%E3%81%AE%E9%9F%B3/6838575102?i=6838575200&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E8%83%BD(%E3%81%AF%E3%81%9F%E3%82%89)%E3%81%8D%E3%81%AE%E9%9F%B3%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "一将万骨",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E5%B0%86%E4%B8%87%E9%AA%A8/6838575102?i=6838575201&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E4%B8%80%E5%B0%86%E4%B8%87%E9%AA%A8%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "敗者のバラード",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%95%97%E8%80%85%E3%81%AE%E3%83%90%E3%83%A9%E3%83%BC%E3%83%89/6838575102?i=6838575203&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%95%97%E8%80%85%E3%81%AE%E3%83%90%E3%83%A9%E3%83%BC%E3%83%89%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "卒都婆問答",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8D%92%E9%83%BD%E5%A9%86%E5%95%8F%E7%AD%94/6838575102?i=6838575204&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%8D%92%E9%83%BD%E5%A9%86%E5%95%8F%E7%AD%94%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "卒都婆小町",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8D%92%E9%83%BD%E5%A9%86%E5%B0%8F%E7%94%BA/6838575102?i=6838575205&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%8D%92%E9%83%BD%E5%A9%86%E5%B0%8F%E7%94%BA%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "勝者と敗者",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8B%9D%E8%80%85%E3%81%A8%E6%95%97%E8%80%85/6838575102?i=6838575207&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%8B%9D%E8%80%85%E3%81%A8%E6%95%97%E8%80%85%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "田楽の窮地",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%94%B0%E6%A5%BD%E3%81%AE%E7%AA%AE%E5%9C%B0/6838575102?i=6838575208&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%94%B0%E6%A5%BD%E3%81%AE%E7%AA%AE%E5%9C%B0%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "汐汲",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B1%90%E6%B1%B2/6838575102?i=6838575209&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%B1%90%E6%B1%B2%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "一人一人の思い",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%80%E4%BA%BA%E4%B8%80%E4%BA%BA%E3%81%AE%E6%80%9D%E3%81%84/6838575102?i=6838575210&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E4%B8%80%E4%BA%BA%E4%B8%80%E4%BA%BA%E3%81%AE%E6%80%9D%E3%81%84%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "海へ",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B5%B7%E3%81%B8/6838575102?i=6838575211&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%B5%B7%E3%81%B8%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "改作「汐汲」 - 石也と千晴のお稽古 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%94%B9%E4%BD%9C-%E6%B1%90%E6%B1%B2-%E7%9F%B3%E4%B9%9F%E3%81%A8%E5%8D%83%E6%99%B4%E3%81%AE%E3%81%8A%E7%A8%BD%E5%8F%A4/6838575102?i=6838575212&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%94%B9%E4%BD%9C%E3%80%8C%E6%B1%90%E6%B1%B2%E3%80%8D%20-%20%E7%9F%B3%E4%B9%9F%E3%81%A8%E5%8D%83%E6%99%B4%E3%81%AE%E3%81%8A%E7%A8%BD%E5%8F%A4%20-%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "後戻り出来ない道",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BE%8C%E6%88%BB%E3%82%8A%E5%87%BA%E6%9D%A5%E3%81%AA%E3%81%84%E9%81%93/6838575102?i=6838575213&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%BE%8C%E6%88%BB%E3%82%8A%E5%87%BA%E6%9D%A5%E3%81%AA%E3%81%84%E9%81%93%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "改作「汐汲」",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%94%B9%E4%BD%9C-%E6%B1%90%E6%B1%B2/6838575102?i=6838575214&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%94%B9%E4%BD%9C%E3%80%8C%E6%B1%90%E6%B1%B2%E3%80%8D%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "世の価値は勝敗ばかりにあらず",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%96%E3%81%AE%E4%BE%A1%E5%80%A4%E3%81%AF%E5%8B%9D%E6%95%97%E3%81%B0%E3%81%8B%E3%82%8A%E3%81%AB%E3%81%82%E3%82%89%E3%81%9A/6838575102?i=6838575245&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E4%B8%96%E3%81%AE%E4%BE%A1%E5%80%A4%E3%81%AF%E5%8B%9D%E6%95%97%E3%81%B0%E3%81%8B%E3%82%8A%E3%81%AB%E3%81%82%E3%82%89%E3%81%9A%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "それぞれの道",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E9%81%93/6838575102?i=6838575246&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E9%81%93%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "稽古 - 其の二 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A8%BD%E5%8F%A4-%E5%85%B6%E3%81%AE%E4%BA%8C/6838575102?i=6838575247&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%A8%BD%E5%8F%A4%20-%20%E5%85%B6%E3%81%AE%E4%BA%8C%20-%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "たくらみ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%8F%E3%82%89%E3%81%BF/6838575102?i=6838575248&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E3%81%9F%E3%81%8F%E3%82%89%E3%81%BF%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "孤独なものたち",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC%E3%81%AA%E3%82%82%E3%81%AE%E3%81%9F%E3%81%A1/6838575102?i=6838575249&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%AD%A4%E7%8B%AC%E3%81%AA%E3%82%82%E3%81%AE%E3%81%9F%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "犬王 - 天人 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8A%AC%E7%8E%8B-%E5%A4%A9%E4%BA%BA/6838575102?i=6838575250&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%8A%AC%E7%8E%8B%20-%20%E5%A4%A9%E4%BA%BA%20-%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "千晴の笛",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8D%83%E6%99%B4%E3%81%AE%E7%AC%9B/6838575102?i=6838575251&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E5%8D%83%E6%99%B4%E3%81%AE%E7%AC%9B%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "白拍子の唄 - 石也 Ver. -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%94%84-%E7%9F%B3%E4%B9%9F-ver/6838575102?i=6838575252&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%99%BD%E6%8B%8D%E5%AD%90%E3%81%AE%E5%94%84%20-%20%E7%9F%B3%E4%B9%9F%20Ver.%20-%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "犬王 - 至上の花 -",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8A%AC%E7%8E%8B-%E8%87%B3%E4%B8%8A%E3%81%AE%E8%8A%B1/6838575102?i=6838575253&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E7%8A%AC%E7%8E%8B%20-%20%E8%87%B3%E4%B8%8A%E3%81%AE%E8%8A%B1%20-%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "自然居士 〜 つらぬく願い 『序』 〜",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB-%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F%E9%A1%98%E3%81%84-%E5%BA%8F/6838575102?i=6838575254&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB%20%E3%80%9C%20%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F%E9%A1%98%E3%81%84%20%E3%80%8E%E5%BA%8F%E3%80%8F%20%E3%80%9C%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "自然居士 〜 つらぬく願い 『破』 〜",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB-%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F%E9%A1%98%E3%81%84-%E7%A0%B4/6838575102?i=6838575256&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB%20%E3%80%9C%20%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F%E9%A1%98%E3%81%84%20%E3%80%8E%E7%A0%B4%E3%80%8F%20%E3%80%9C%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "自然居士 〜 つらぬく願い 『急』 〜",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB-%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F%E9%A1%98%E3%81%84-%E6%80%A5/6838575102?i=6838575257&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E8%87%AA%E7%84%B6%E5%B1%85%E5%A3%AB%20%E3%80%9C%20%E3%81%A4%E3%82%89%E3%81%AC%E3%81%8F%E9%A1%98%E3%81%84%20%E3%80%8E%E6%80%A5%E3%80%8F%20%E3%80%9C%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "未来永劫枯れぬ花",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5%E6%B0%B8%E5%8A%AB%E6%9E%AF%E3%82%8C%E3%81%AC%E8%8A%B1/6838575102?i=6838575258&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=World%20Is%20Dancing%20%E6%9C%AA%E6%9D%A5%E6%B0%B8%E5%8A%AB%E6%9E%AF%E3%82%8C%E3%81%AC%E8%8A%B1%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6838575102"
+      }
+    ]
+  },
+  {
+    "id": 62936,
+    "composer": "Harumi Fuuki",
+    "albums": [
+      {
+        "release_date": "2026-10-27",
+        "image": "image/ost/62936.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "透明な夜に駆ける君と、目に見えない恋をした。",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%80%8F%E6%98%8E%E3%81%AA%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B%E5%90%9B%E3%81%A8-%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E6%81%8B%E3%82%92%E3%81%97%E3%81%9F/6815904616?i=6815904827&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E9%80%8F%E6%98%8E%E3%81%AA%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B%E5%90%9B%E3%81%A8%E3%80%81%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E6%81%8B%E3%82%92%E3%81%97%E3%81%9F%E3%80%82%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "4人の夏",
+                "itunes_url": "https://music.apple.com/jp/album/4%E4%BA%BA%E3%81%AE%E5%A4%8F/6815904616?i=6815904828&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%204%E4%BA%BA%E3%81%AE%E5%A4%8F%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "冬月",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%AC%E6%9C%88/6815904616?i=6815904829&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%86%AC%E6%9C%88%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "空野",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A9%BA%E9%87%8E/6815904616?i=6815904830&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E7%A9%BA%E9%87%8E%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "打ち上げ花火、してみたいんですよね",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%E8%8A%B1%E7%81%AB-%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD/6815904616?i=6815904831&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%E8%8A%B1%E7%81%AB%E3%80%81%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "抑えきれない想い",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%8A%91%E3%81%88%E3%81%8D%E3%82%8C%E3%81%AA%E3%81%84%E6%83%B3%E3%81%84/6815904616?i=6815904832&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%8A%91%E3%81%88%E3%81%8D%E3%82%8C%E3%81%AA%E3%81%84%E6%83%B3%E3%81%84%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "優子",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%84%AA%E5%AD%90/6815904616?i=6815904833&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%84%AA%E5%AD%90%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "アラビアの海",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2%E3%81%AE%E6%B5%B7/6815904616?i=6815904834&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2%E3%81%AE%E6%B5%B7%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "きみの横顔",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%AE%E6%A8%AA%E9%A1%94/6815904616?i=6815904835&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%81%8D%E3%81%BF%E3%81%AE%E6%A8%AA%E9%A1%94%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "ひかり",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%8B%E3%82%8A/6815904616?i=6815904836&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%81%B2%E3%81%8B%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "栞の願い",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A0%9E%E3%81%AE%E9%A1%98%E3%81%84/6815904616?i=6815904837&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%A0%9E%E3%81%AE%E9%A1%98%E3%81%84%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "夕暮れの帰り道",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%95%E6%9A%AE%E3%82%8C%E3%81%AE%E5%B8%B0%E3%82%8A%E9%81%93/6815904616?i=6815904838&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%A4%95%E6%9A%AE%E3%82%8C%E3%81%AE%E5%B8%B0%E3%82%8A%E9%81%93%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "透明な世界",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%80%8F%E6%98%8E%E3%81%AA%E4%B8%96%E7%95%8C/6815904616?i=6815904839&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E9%80%8F%E6%98%8E%E3%81%AA%E4%B8%96%E7%95%8C%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "愛おしくて",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%8A%E3%81%97%E3%81%8F%E3%81%A6/6815904616?i=6815904840&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%84%9B%E3%81%8A%E3%81%97%E3%81%8F%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "見えない瞳",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E7%9E%B3/6815904616?i=6815904841&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E7%9E%B3%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "夜空に咲く",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%9C%E7%A9%BA%E3%81%AB%E5%92%B2%E3%81%8F/6815904616?i=6815904842&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%A4%9C%E7%A9%BA%E3%81%AB%E5%92%B2%E3%81%8F%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "曇り空",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9B%87%E3%82%8A%E7%A9%BA/6815904616?i=6815904843&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%9B%87%E3%82%8A%E7%A9%BA%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "友のあたたかさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%8F%8B%E3%81%AE%E3%81%82%E3%81%9F%E3%81%9F%E3%81%8B%E3%81%95/6815904616?i=6815904844&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%8F%8B%E3%81%AE%E3%81%82%E3%81%9F%E3%81%9F%E3%81%8B%E3%81%95%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "ときめき",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D/6815904616?i=6815904845&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "淡い期待",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B7%A1%E3%81%84%E6%9C%9F%E5%BE%85/6815904616?i=6815904846&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%B7%A1%E3%81%84%E6%9C%9F%E5%BE%85%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "届かない日々",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%B1%8A%E3%81%8B%E3%81%AA%E3%81%84%E6%97%A5%E3%80%85/6815904616?i=6815904847&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%B1%8A%E3%81%8B%E3%81%AA%E3%81%84%E6%97%A5%E3%80%85%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "迷い道",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%BF%B7%E3%81%84%E9%81%93/6815904616?i=6815904848&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E8%BF%B7%E3%81%84%E9%81%93%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "とおい記憶",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8A%E3%81%84%E8%A8%98%E6%86%B6/6815904616?i=6815904850&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%81%A8%E3%81%8A%E3%81%84%E8%A8%98%E6%86%B6%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "君といる午後",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E3%81%84%E3%82%8B%E5%8D%88%E5%BE%8C/6815904616?i=6815904851&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%90%9B%E3%81%A8%E3%81%84%E3%82%8B%E5%8D%88%E5%BE%8C%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "やりたいことリスト",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%84%E3%82%8A%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%83%AA%E3%82%B9%E3%83%88/6815904616?i=6815904852&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%82%84%E3%82%8A%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%83%AA%E3%82%B9%E3%83%88%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "鳴海",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%B3%B4%E6%B5%B7/6815904616?i=6815904853&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E9%B3%B4%E6%B5%B7%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "現実",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%8F%BE%E5%AE%9F/6815904616?i=6815904854&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E7%8F%BE%E5%AE%9F%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "白杖",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%99%BD%E6%9D%96/6815904616?i=6815904855&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E7%99%BD%E6%9D%96%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "心に咲く花火",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%AB%E5%92%B2%E3%81%8F%E8%8A%B1%E7%81%AB/6815904616?i=6815904856&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%BF%83%E3%81%AB%E5%92%B2%E3%81%8F%E8%8A%B1%E7%81%AB%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "胸の奥",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%83%B8%E3%81%AE%E5%A5%A5/6815904616?i=6815904887&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E8%83%B8%E3%81%AE%E5%A5%A5%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "打ち明けた夜",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%89%93%E3%81%A1%E6%98%8E%E3%81%91%E3%81%9F%E5%A4%9C/6815904616?i=6815904889&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%89%93%E3%81%A1%E6%98%8E%E3%81%91%E3%81%9F%E5%A4%9C%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "君を探して",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%90%9B%E3%82%92%E6%8E%A2%E3%81%97%E3%81%A6/6815904616?i=6815904890&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%90%9B%E3%82%92%E6%8E%A2%E3%81%97%E3%81%A6%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "見守るふたり",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A6%8B%E5%AE%88%E3%82%8B%E3%81%B5%E3%81%9F%E3%82%8A/6815904616?i=6815904891&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E8%A6%8B%E5%AE%88%E3%82%8B%E3%81%B5%E3%81%9F%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 34,
+                "title": "胸騒ぎ",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%83%B8%E9%A8%92%E3%81%8E/6815904616?i=6815904892&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E8%83%B8%E9%A8%92%E3%81%8E%20OST"
+              },
+              {
+                "track_no": 35,
+                "title": "冗談",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%86%97%E8%AB%87/6815904616?i=6815904893&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E5%86%97%E8%AB%87%20OST"
+              },
+              {
+                "track_no": 36,
+                "title": "ためらい",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9F%E3%82%81%E3%82%89%E3%81%84/6815904616?i=6815904894&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%81%9F%E3%82%81%E3%82%89%E3%81%84%20OST"
+              },
+              {
+                "track_no": 37,
+                "title": "もどかしさ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%A9%E3%81%8B%E3%81%97%E3%81%95/6815904616?i=6815904895&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%82%82%E3%81%A9%E3%81%8B%E3%81%97%E3%81%95%20OST"
+              },
+              {
+                "track_no": 38,
+                "title": "そばにいたい",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%B0%E3%81%AB%E3%81%84%E3%81%9F%E3%81%84/6815904616?i=6815904896&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E3%81%9D%E3%81%B0%E3%81%AB%E3%81%84%E3%81%9F%E3%81%84%20OST"
+              },
+              {
+                "track_no": 39,
+                "title": "永遠",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0/6815904616?i=6815904897&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20%E6%B0%B8%E9%81%A0%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6815904616"
+      }
+    ]
+  },
+  {
+    "id": 57612,
+    "composer": "Kenta Higashiooji",
+    "albums": [
+      {
+        "release_date": "2026-08-26",
+        "image": "image/ost/57612.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "影の世界",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BD%B1%E3%81%AE%E4%B8%96%E7%95%8C/6801112930?i=6801112941&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E5%BD%B1%E3%81%AE%E4%B8%96%E7%95%8C%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "ボロミア・ナポール",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%AD%E3%83%9F%E3%82%A2-%E3%83%8A%E3%83%9D%E3%83%BC%E3%83%AB/6801112930?i=6801113097&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%9C%E3%83%AD%E3%83%9F%E3%82%A2%E3%83%BB%E3%83%8A%E3%83%9D%E3%83%BC%E3%83%AB%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "エピローグ",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0/6801112930?i=6801113098&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "世界の終焉",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%AE%E7%B5%82%E7%84%89/6801112930?i=6801113099&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E4%B8%96%E7%95%8C%E3%81%AE%E7%B5%82%E7%84%89%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "ヘブリオン学園",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%98%E3%83%96%E3%83%AA%E3%82%AA%E3%83%B3%E5%AD%A6%E5%9C%92/6801112930?i=6801113100&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%98%E3%83%96%E3%83%AA%E3%82%AA%E3%83%B3%E5%AD%A6%E5%9C%92%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "慟哭の雨",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%85%9F%E5%93%AD%E3%81%AE%E9%9B%A8/6801112930?i=6801113102&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%85%9F%E5%93%AD%E3%81%AE%E9%9B%A8%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "デジール・アルマン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB-%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%B3/6801112930?i=6801113103&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%9E%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "デジールの孤独",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E5%AD%A4%E7%8B%AC/6801112930?i=6801113104&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E5%AD%A4%E7%8B%AC%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "対峙",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AF%BE%E5%B3%99/6801112930?i=6801113107&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E5%AF%BE%E5%B3%99%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "デジールの追憶",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E8%BF%BD%E6%86%B6/6801112930?i=6801113108&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E8%BF%BD%E6%86%B6%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "擦れ違う心",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%93%A6%E3%82%8C%E9%81%95%E3%81%86%E5%BF%83/6801112930?i=6801113109&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%93%A6%E3%82%8C%E9%81%95%E3%81%86%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "作戦会議",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BD%9C%E6%88%A6%E4%BC%9A%E8%AD%B0/6801112930?i=6801113112&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E4%BD%9C%E6%88%A6%E4%BC%9A%E8%AD%B0%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "強襲",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BC%B7%E8%A5%B2/6801112930?i=6801113116&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E5%BC%B7%E8%A5%B2%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "絶体絶命",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B5%B6%E4%BD%93%E7%B5%B6%E5%91%BD/6801112930?i=6801113118&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E7%B5%B6%E4%BD%93%E7%B5%B6%E5%91%BD%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "逆算開始",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%80%86%E7%AE%97%E9%96%8B%E5%A7%8B/6801112930?i=6801113119&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E9%80%86%E7%AE%97%E9%96%8B%E5%A7%8B%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "カウントダウン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3/6801112930?i=6801113120&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "戦闘開始",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%88%A6%E9%97%98%E9%96%8B%E5%A7%8B/6801112930?i=6801113122&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%88%A6%E9%97%98%E9%96%8B%E5%A7%8B%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "ロマンティカ・エル",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%82%AB-%E3%82%A8%E3%83%AB/6801112930?i=6801113123&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%82%AB%E3%83%BB%E3%82%A8%E3%83%AB%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "学園生活",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%AD%A6%E5%9C%92%E7%94%9F%E6%B4%BB/6801112930?i=6801113124&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E5%AD%A6%E5%9C%92%E7%94%9F%E6%B4%BB%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "アルファの日常",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%81%AE%E6%97%A5%E5%B8%B8/6801112930?i=6801113125&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%81%AE%E6%97%A5%E5%B8%B8%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "ボロボロの部屋",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%AD%E3%83%9C%E3%83%AD%E3%81%AE%E9%83%A8%E5%B1%8B/6801112930?i=6801113126&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%9C%E3%83%AD%E3%83%9C%E3%83%AD%E3%81%AE%E9%83%A8%E5%B1%8B%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "穏やかな時間",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%A9%8F%E3%82%84%E3%81%8B%E3%81%AA%E6%99%82%E9%96%93/6801112930?i=6801113187&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E7%A9%8F%E3%82%84%E3%81%8B%E3%81%AA%E6%99%82%E9%96%93%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "予兆",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BA%88%E5%85%86/6801112930?i=6801113190&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E4%BA%88%E5%85%86%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "ランキング戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E6%88%A6/6801112930?i=6801113191&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E6%88%A6%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6801112930"
+      },
+      {
+        "release_date": "2026-09-09",
+        "image": "image/ost/57612-2.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "ロマンティカとプラム",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%82%AB%E3%81%A8%E3%83%97%E3%83%A9%E3%83%A0/6805792913?i=6805792917&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%82%AB%E3%81%A8%E3%83%97%E3%83%A9%E3%83%A0%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "プラム・シュナイザー",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%A0-%E3%82%B7%E3%83%A5%E3%83%8A%E3%82%A4%E3%82%B6%E3%83%BC/6805792913?i=6805792919&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%97%E3%83%A9%E3%83%A0%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%8A%E3%82%A4%E3%82%B6%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "ベータの日常",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%99%E3%83%BC%E3%82%BF%E3%81%AE%E6%97%A5%E5%B8%B8/6805792913?i=6805792922&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%99%E3%83%BC%E3%82%BF%E3%81%AE%E6%97%A5%E5%B8%B8%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "トラブル発生",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E7%99%BA%E7%94%9F/6805792913?i=6805792924&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E7%99%BA%E7%94%9F%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "淡い恋心",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%B7%A1%E3%81%84%E6%81%8B%E5%BF%83/6805792913?i=6805792925&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%B7%A1%E3%81%84%E6%81%8B%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "跳ねる気持ち",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%B7%B3%E3%81%AD%E3%82%8B%E6%B0%97%E6%8C%81%E3%81%A1/6805792913?i=6805792930&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E8%B7%B3%E3%81%AD%E3%82%8B%E6%B0%97%E6%8C%81%E3%81%A1%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "プラムの過去",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%A0%E3%81%AE%E9%81%8E%E5%8E%BB/6805792913?i=6805792931&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%97%E3%83%A9%E3%83%A0%E3%81%AE%E9%81%8E%E5%8E%BB%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "骨董品屋",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AA%A8%E8%91%A3%E5%93%81%E5%B1%8B/6805792913?i=6805792932&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E9%AA%A8%E8%91%A3%E5%93%81%E5%B1%8B%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "悪意の陰",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%82%AA%E6%84%8F%E3%81%AE%E9%99%B0/6805792913?i=6805792933&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%82%AA%E6%84%8F%E3%81%AE%E9%99%B0%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "心理戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%BF%83%E7%90%86%E6%88%A6/6805792913?i=6805792936&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E5%BF%83%E7%90%86%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "拮抗する戦い",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%8B%AE%E6%8A%97%E3%81%99%E3%82%8B%E6%88%A6%E3%81%84/6805792913?i=6805792937&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%8B%AE%E6%8A%97%E3%81%99%E3%82%8B%E6%88%A6%E3%81%84%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "A Returner's Magic",
+                "itunes_url": "https://music.apple.com/jp/album/a-returners-magic/6805792913?i=6805792938&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20A%20Returner's%20Magic%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "怒り",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%80%92%E3%82%8A/6805792913?i=6805793091&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%80%92%E3%82%8A%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "ドネータ戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%8D%E3%83%BC%E3%82%BF%E6%88%A6/6805792913?i=6805793093&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%89%E3%83%8D%E3%83%BC%E3%82%BF%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "アゼスト・キングスクラウン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%BC%E3%82%B9%E3%83%88-%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3/6805792913?i=6805793099&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%82%A2%E3%82%BC%E3%82%B9%E3%83%88%E3%83%BB%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "時計塔",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%99%82%E8%A8%88%E5%A1%94/6805792913?i=6805793100&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%99%82%E8%A8%88%E5%A1%94%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "行動開始",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%A1%8C%E5%8B%95%E9%96%8B%E5%A7%8B/6805792913?i=6805793104&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E8%A1%8C%E5%8B%95%E9%96%8B%E5%A7%8B%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "クライケン",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%B1%E3%83%B3/6805792913?i=6805793106&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%B1%E3%83%B3%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "思い出の中に",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AE%E4%B8%AD%E3%81%AB/6805792913?i=6805793110&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AE%E4%B8%AD%E3%81%AB%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "デジールの眼差し",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E7%9C%BC%E5%B7%AE%E3%81%97/6805792913?i=6805793111&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%83%87%E3%82%B8%E3%83%BC%E3%83%AB%E3%81%AE%E7%9C%BC%E5%B7%AE%E3%81%97%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "教授会議",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%95%99%E6%8E%88%E4%BC%9A%E8%AD%B0/6805792913?i=6805793112&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%95%99%E6%8E%88%E4%BC%9A%E8%AD%B0%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "迫り来る危機",
+                "itunes_url": "https://music.apple.com/jp/album/%E8%BF%AB%E3%82%8A%E6%9D%A5%E3%82%8B%E5%8D%B1%E6%A9%9F/6805792913?i=6805793113&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E8%BF%AB%E3%82%8A%E6%9D%A5%E3%82%8B%E5%8D%B1%E6%A9%9F%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "アゼスト戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%BC%E3%82%B9%E3%83%88%E6%88%A6/6805792913?i=6805793115&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E3%82%A2%E3%82%BC%E3%82%B9%E3%83%88%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "暗躍するアウター",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%9A%97%E8%BA%8D%E3%81%99%E3%82%8B%E3%82%A2%E3%82%A6%E3%82%BF%E3%83%BC/6805792913?i=6805793116&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%9A%97%E8%BA%8D%E3%81%99%E3%82%8B%E3%82%A2%E3%82%A6%E3%82%BF%E3%83%BC%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "魔塔",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%AD%94%E5%A1%94/6805792913?i=6805793239&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E9%AD%94%E5%A1%94%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "新たな旅立ち",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%96%B0%E3%81%9F%E3%81%AA%E6%97%85%E7%AB%8B%E3%81%A1/6805792913?i=6805793240&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%202nd%20Season%20%E6%96%B0%E3%81%9F%E3%81%AA%E6%97%85%E7%AB%8B%E3%81%A1%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6805792913"
+      }
+    ]
+  },
+  {
+    "id": 63801,
+    "composer": "Kaoru Wada",
+    "albums": [
+      {
+        "release_date": "2026-12-16",
+        "image": "image/ost/63801.webp",
+        "discs": [
+          {
+            "disc": 1,
+            "tracks": [
+              {
+                "track_no": 1,
+                "title": "格闘演芸会",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A0%BC%E9%97%98%E6%BC%94%E8%8A%B8%E4%BC%9A/6840940978?i=6840940979&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E6%A0%BC%E9%97%98%E6%BC%94%E8%8A%B8%E4%BC%9A%20OST"
+              },
+              {
+                "track_no": 2,
+                "title": "乱馬参戦",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B9%B1%E9%A6%AC%E5%8F%82%E6%88%A6/6840940978?i=6840940980&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%B9%B1%E9%A6%AC%E5%8F%82%E6%88%A6%20OST"
+              },
+              {
+                "track_no": 3,
+                "title": "大乱闘",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A7%E4%B9%B1%E9%97%98/6840940978?i=6840940981&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E5%A4%A7%E4%B9%B1%E9%97%98%20OST"
+              },
+              {
+                "track_no": 4,
+                "title": "”邪悪”の復活",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%82%AA%E6%82%AA-%E3%81%AE%E5%BE%A9%E6%B4%BB/6840940978?i=6840940982&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E2%80%9D%E9%82%AA%E6%82%AA%E2%80%9D%E3%81%AE%E5%BE%A9%E6%B4%BB%20OST"
+              },
+              {
+                "track_no": 5,
+                "title": "コロンの企み",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%AD%E3%83%B3%E3%81%AE%E4%BC%81%E3%81%BF/6840940978?i=6840940983&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%B3%E3%83%AD%E3%83%B3%E3%81%AE%E4%BC%81%E3%81%BF%20OST"
+              },
+              {
+                "track_no": 6,
+                "title": "驚異の技",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%A9%9A%E7%95%B0%E3%81%AE%E6%8A%80/6840940978?i=6840940984&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E9%A9%9A%E7%95%B0%E3%81%AE%E6%8A%80%20OST"
+              },
+              {
+                "track_no": 7,
+                "title": "爆砕点穴",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%88%86%E7%A0%95%E7%82%B9%E7%A9%B4/6840940978?i=6840940985&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E7%88%86%E7%A0%95%E7%82%B9%E7%A9%B4%20OST"
+              },
+              {
+                "track_no": 8,
+                "title": "乱馬ピンチ!",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B9%B1%E9%A6%AC%E3%83%94%E3%83%B3%E3%83%81/6840940978?i=6840940986&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%B9%B1%E9%A6%AC%E3%83%94%E3%83%B3%E3%83%81!%20OST"
+              },
+              {
+                "track_no": 9,
+                "title": "逆転",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%80%86%E8%BB%A2/6840940978?i=6840940988&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E9%80%86%E8%BB%A2%20OST"
+              },
+              {
+                "track_no": 10,
+                "title": "乱馬的追っかけ",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B9%B1%E9%A6%AC%E7%9A%84%E8%BF%BD%E3%81%A3%E3%81%8B%E3%81%91/6840940978?i=6840940989&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%B9%B1%E9%A6%AC%E7%9A%84%E8%BF%BD%E3%81%A3%E3%81%8B%E3%81%91%20OST"
+              },
+              {
+                "track_no": 11,
+                "title": "乱馬的日常",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B9%B1%E9%A6%AC%E7%9A%84%E6%97%A5%E5%B8%B8/6840940978?i=6840940990&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%B9%B1%E9%A6%AC%E7%9A%84%E6%97%A5%E5%B8%B8%20OST"
+              },
+              {
+                "track_no": 12,
+                "title": "仏の八宝斉",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%BB%8F%E3%81%AE%E5%85%AB%E5%AE%9D%E6%96%89/6840940978?i=6840940991&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%BB%8F%E3%81%AE%E5%85%AB%E5%AE%9D%E6%96%89%20OST"
+              },
+              {
+                "track_no": 13,
+                "title": "八宝斉の罠",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%85%AB%E5%AE%9D%E6%96%89%E3%81%AE%E7%BD%A0/6840940978?i=6840940992&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E5%85%AB%E5%AE%9D%E6%96%89%E3%81%AE%E7%BD%A0%20OST"
+              },
+              {
+                "track_no": 14,
+                "title": "純愛哀歌",
+                "itunes_url": "https://music.apple.com/jp/album/%E7%B4%94%E6%84%9B%E5%93%80%E6%AD%8C/6840940978?i=6840940993&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E7%B4%94%E6%84%9B%E5%93%80%E6%AD%8C%20OST"
+              },
+              {
+                "track_no": 15,
+                "title": "黒バラの恋",
+                "itunes_url": "https://music.apple.com/jp/album/%E9%BB%92%E3%83%90%E3%83%A9%E3%81%AE%E6%81%8B/6840940978?i=6840940994&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E9%BB%92%E3%83%90%E3%83%A9%E3%81%AE%E6%81%8B%20OST"
+              },
+              {
+                "track_no": 16,
+                "title": "格闘的恋心",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%A0%BC%E9%97%98%E7%9A%84%E6%81%8B%E5%BF%83/6840940978?i=6840940995&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E6%A0%BC%E9%97%98%E7%9A%84%E6%81%8B%E5%BF%83%20OST"
+              },
+              {
+                "track_no": 17,
+                "title": "恋の円舞曲(ワルツ)",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E5%86%86%E8%88%9E%E6%9B%B2-%E3%83%AF%E3%83%AB%E3%83%84/6840940978?i=6840940996&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E6%81%8B%E3%81%AE%E5%86%86%E8%88%9E%E6%9B%B2(%E3%83%AF%E3%83%AB%E3%83%84)%20OST"
+              },
+              {
+                "track_no": 18,
+                "title": "恋の予感",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E4%BA%88%E6%84%9F/6840940978?i=6840940997&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E6%81%8B%E3%81%AE%E4%BA%88%E6%84%9F%20OST"
+              },
+              {
+                "track_no": 19,
+                "title": "和風男溺泉",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%92%8C%E9%A2%A8%E7%94%B7%E6%BA%BA%E6%B3%89/6840940978?i=6840940998&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E5%92%8C%E9%A2%A8%E7%94%B7%E6%BA%BA%E6%B3%89%20OST"
+              },
+              {
+                "track_no": 20,
+                "title": "お調子者",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%81%8A%E8%AA%BF%E5%AD%90%E8%80%85/6840940978?i=6840940999&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%81%8A%E8%AA%BF%E5%AD%90%E8%80%85%20OST"
+              },
+              {
+                "track_no": 21,
+                "title": "不穏な空気",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B8%8D%E7%A9%8F%E3%81%AA%E7%A9%BA%E6%B0%97/6840940978?i=6840941000&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%B8%8D%E7%A9%8F%E3%81%AA%E7%A9%BA%E6%B0%97%20OST"
+              },
+              {
+                "track_no": 22,
+                "title": "恐怖の夜",
+                "itunes_url": "https://music.apple.com/jp/album/%E6%81%90%E6%80%96%E3%81%AE%E5%A4%9C/6840940978?i=6840941001&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E6%81%90%E6%80%96%E3%81%AE%E5%A4%9C%20OST"
+              },
+              {
+                "track_no": 23,
+                "title": "乱馬的復活",
+                "itunes_url": "https://music.apple.com/jp/album/%E4%B9%B1%E9%A6%AC%E7%9A%84%E5%BE%A9%E6%B4%BB/6840940978?i=6840941002&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E4%B9%B1%E9%A6%AC%E7%9A%84%E5%BE%A9%E6%B4%BB%20OST"
+              },
+              {
+                "track_no": 24,
+                "title": "大騒動",
+                "itunes_url": "https://music.apple.com/jp/album/%E5%A4%A7%E9%A8%92%E5%8B%95/6840940978?i=6840941003&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E5%A4%A7%E9%A8%92%E5%8B%95%20OST"
+              },
+              {
+                "track_no": 25,
+                "title": "らんま的ブリッジ1",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B81/6840940978?i=6840941004&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B81%20OST"
+              },
+              {
+                "track_no": 26,
+                "title": "らんま的ブリッジ2",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B82/6840940978?i=6840941005&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B82%20OST"
+              },
+              {
+                "track_no": 27,
+                "title": "らんま的ブリッジ3",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B83/6840940978?i=6840941067&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B83%20OST"
+              },
+              {
+                "track_no": 28,
+                "title": "らんま的ブリッジ4",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B84/6840940978?i=6840941069&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B84%20OST"
+              },
+              {
+                "track_no": 29,
+                "title": "らんま的ブリッジ5",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B85/6840940978?i=6840941070&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B85%20OST"
+              },
+              {
+                "track_no": 30,
+                "title": "らんま的ブリッジ6",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B86/6840940978?i=6840941071&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B86%20OST"
+              },
+              {
+                "track_no": 31,
+                "title": "らんま的ブリッジ7",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B87/6840940978?i=6840941072&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B87%20OST"
+              },
+              {
+                "track_no": 32,
+                "title": "らんま的ブリッジ8",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B88/6840940978?i=6840941073&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B88%20OST"
+              },
+              {
+                "track_no": 33,
+                "title": "らんま的ブリッジ9",
+                "itunes_url": "https://music.apple.com/jp/album/%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B89/6840940978?i=6840941074&uo=4",
+                "youtube_url": "https://www.youtube.com/results?search_query=Ranma%201%2F2%20(2024)%203rd%20Season%20%E3%82%89%E3%82%93%E3%81%BE%E7%9A%84%E3%83%96%E3%83%AA%E3%83%83%E3%82%B89%20OST"
+              }
+            ]
+          }
+        ],
+        "collection_id": "6840940978"
       }
     ]
   }
