@@ -72,11 +72,19 @@
                 await load(new URL('ticketCard.js', root).href);
             }
             const scripts = [...document.querySelectorAll('script[data-year-src], script[data-app-src]')];
+            const dataEntries = scripts.filter(entry => entry.dataset.yearSrc);
+            const appEntries = scripts.filter(entry => entry.dataset.appSrc);
             const modules = [];
-            for (const entry of scripts) {
-                let src = entry.dataset.yearSrc || entry.dataset.appSrc;
-                if (entry.dataset.yearSrc) src = src.replace(/\{year\}/g, loadedYear);
-                const url = new URL(src, document.baseURI).href;
+            const resolveUrl = entry => {
+                const src = (entry.dataset.yearSrc || entry.dataset.appSrc).replace(/\{year\}/g, loadedYear);
+                return new URL(src, document.baseURI).href;
+            };
+
+            // Year data files declare independent globals, so fetch and evaluate them together.
+            await Promise.all(dataEntries.map(entry => load(resolveUrl(entry))));
+            // App scripts still run in document order because they depend on earlier helpers.
+            for (const entry of appEntries) {
+                const url = resolveUrl(entry);
                 if (entry.dataset.module === 'true') modules.push(url);
                 else await load(url);
             }
@@ -90,8 +98,7 @@
                 const url = new URL(anchor.href, document.baseURI);
                 if (url.href.split('?')[0] === new URL('index.html', root).href) anchor.href = AwardPage.homeUrl();
             });
-            const dataEntries = scripts.filter(s => s.dataset.yearSrc);
-            if (dataEntries.length && window.YearDataEmpty) {
+            if (!isMain && dataEntries.length && window.YearDataEmpty) {
                 notice(`${loadedYear}년 데이터는 아직 등록되지 않았습니다. 데이터를 추가하면 이 페이지에 후보가 표시됩니다.`);
             }
             // Voting is optional: network failure must not prevent local nominations.

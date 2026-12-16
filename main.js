@@ -325,11 +325,20 @@ function renderAwards() {
         mainContainer.appendChild(section);
     });
 
-    setTimeout(() => { AOS.refresh(); }, 200);
+    setTimeout(() => { window.AOS?.refresh(); }, 200);
 }
 
 function initAOS() {
-    AOS.init({
+    if (!window.AOS?.init) {
+        if (!initAOS.waitingForAOS) {
+            initAOS.waitingForAOS = true;
+            window.addEventListener("load", () => {
+                if (window.AOS?.init) initAOS();
+            }, { once: true });
+        }
+        return;
+    }
+    window.AOS.init({
         duration: 800, 
         easing: 'ease-in-out',
         once: false,

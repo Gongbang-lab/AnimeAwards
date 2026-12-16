@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script async src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <link rel="stylesheet" href="./palette-components.css">
 </head>
 <body data-main-page>
@@ -160,18 +160,8 @@
 <script type="text/plain" data-app-src="./data/awardData.js"></script>
 
 <!-- 3. 선택한 연도의 데이터 경로: pageLoader.js가 로딩합니다. -->
-<script type="text/plain" data-year-src="./data/{year}/{year}animeData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeCharacterData.js"></script>
+<!-- 메인 화면은 성우 수상작의 최신 이미지 경로 보정에만 CV 데이터가 필요합니다. -->
 <script type="text/plain" data-year-src="./data/{year}/{year}animeCVData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeSongsData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeStudioData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeDirectorData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeAdaptorData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeRookieCVData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeEPData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animeMemeData.js"></script>
-<script type="text/plain" data-year-src="./data/{year}/{year}animescriptwriterData.js"></script>
-<!-- 새 연도 데이터도 TVA와 Cinema를 묶은 animeData.js 하나로 불러옵니다. -->
 
 <!-- 4. 별칭 매핑 (반드시 데이터 로드 뒤, 로직 스크립트 앞) -->
 <script type="text/plain" data-app-src="./data/resolveYear.js"></script>
