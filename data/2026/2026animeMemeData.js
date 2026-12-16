@@ -1,13 +1,19 @@
 var AnimeMemeData_2026 = [
   {
     "id": "meme_001",
-    "name": "나오야 전투씬",
+    "name": "나오야 머리넘기기",
     "origin": "주술회전 3기",
     "quarter": "1분기",
     "year": 2026,
-    "src1": "image/meme/나오야 전투.gif",
-    "src2": "image/meme/나오야 마사지.gif",
-    "src2_title": "전투씬 2"
+    "src1": "image/meme/나오야 전투.gif"
+  },
+  {
+    "id": "meme_002",
+    "name": "사람의 마음 같은 것도 없는 기가",
+    "origin": "주술회전 3기",
+    "quarter": "1분기",
+    "year": 2026,
+    "src1": "image/meme/사람의 마음 같은 것도 없는 기가.mp4"
   },
   {
     "id": "meme_003",
@@ -226,6 +232,80 @@ var AnimeMemeData_2026 = [
     "year": 2026,
     "src1": "image/meme/마지막 스퍼트_1.mp4",
     "src2": "image/meme/마지막 스퍼트_2.mp4"
+  },
+  {
+    "id": "meme_033",
+    "name": "버텍스 메구밍 익스플로전",
+    "origin": "버텍스 포스",
+    "quarter": "4분기",
+    "year": 2026,
+    "src1": "image/meme/버텍스 포스 메구밍.mp4"
+  },
+  {
+    "id": "meme_035",
+    "name": "오마에와 모 신데이루 리마스터",
+    "origin": "북두의 권 -FIST OF THE NORTH STAR-",
+    "quarter": "2분기",
+    "year": 2026,
+    "src1": "image/meme/오마에와 모 신데이루 리마스터.mp4"
+  },
+  {
+    "id": "meme_036",
+    "name": "질문에 질문으로 대답하지마",
+    "origin": "스틸 볼 런: 죠죠의 기묘한 모험",
+    "quarter": "4분기",
+    "year": 2026,
+    "src1": "image/meme/질문질문.mp4"
+  },
+  {
+    "id": "meme_037",
+    "name": "압둘, 슈트로하임 등장",
+    "origin": "스틸 볼 런: 죠죠의 기묘한 모험",
+    "quarter": "4분기",
+    "year": 2026,
+    "src1": "image/meme/압둘 등장.mp4",
+    "src2": "image/meme/슈트로하임 등장.mp4"
+  },
+  {
+    "id": "meme_038",
+    "name": "킬빌 오마주",
+    "origin": "주술회전 3기",
+    "quarter": "1분기",
+    "year": 2026,
+    "src1": "image/meme/킬빌 오마주.mp4"
+  },
+  {
+    "id": "meme_039",
+    "name": "쿠루미의 절규",
+    "origin": "FX 전사 쿠루미",
+    "quarter": "4분기",
+    "year": 2026,
+    "src1": "image/meme/쿠루미의 절규.mp4"
+  },
+  {
+    "id": "meme_040",
+    "name": "오를 거면 내려가질 말든가",
+    "origin": "FX 전사 쿠루미",
+    "quarter": "4분기",
+    "year": 2026,
+    "src1": "image/meme/오를 거면 내려가질 말든가.mp4"
+  },
+  {
+    "id": "meme_041",
+    "name": "스테이지 3 도착",
+    "origin": "스틸 볼 런: 죠죠의 기묘한 모험",
+    "quarter": "4분기",
+    "year": 2026,
+    "src1": "image/meme/스테이지 3 도착.mp4"
+  },
+  {
+    "id": "meme_042",
+    "name": "만복 전투",
+    "origin": "주술회전 3기",
+    "quarter": "1분기",
+    "year": 2026,
+    "src1": "image/meme/만복 전투.mp4"
   }
 ];
+
 //"/c/Users/jjg39/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe" "./dataCollector/buildMemeThumbnails.py"
