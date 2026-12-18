@@ -216,7 +216,7 @@ function renderStep1(searchTerm = "") {
         if (showQuarterAccordion) left.appendChild(qSection);
     });
 
-  window.NominateCommon.applyVoteBadges(charState.step === 2 ? "stage2" : "stage1");
+    window.NominateCommon.applyVoteBadges();
 }
 
 /**
@@ -271,7 +271,6 @@ function updatePreview() {
  * 3. Step 2 (최종 선택)
  */
 function goStep2() {
-    window.submitNominationStageToDB?.(charState.awardName, charState.selectedItems);
     charState.step = 2;
     toggleUI(2);
 
@@ -310,7 +309,7 @@ function goStep2() {
         grid.appendChild(card);
     });
 
-    window.NominateCommon.applyVoteBadges("stage2");
+    window.NominateCommon.applyVoteBadges();
 }
 
 function selectFinalWinner(char, cardElement) {

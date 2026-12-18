@@ -105,7 +105,7 @@ function renderStep1(filterText = "") {
                 button.setAttribute("aria-pressed", String(active));
             });
             grid.replaceChildren(...targetList.filter(a => a.day === day).map(createCard));
-            window.NominateCommon.applyVoteBadges(nominateState.step === 2 ? "stage2" : "stage1");
+            window.NominateCommon.applyVoteBadges();
         };
         days.forEach(day => {
             const button = document.createElement("button");
@@ -341,7 +341,6 @@ function updatePreview() {
 // 4. Step 전환 및 검색
 // ──────────────────────────────────────────────────────────
 function goStep2() {
-    window.submitNominationStageToDB?.(nominateState.awardName, nominateState.selectedItems);
     nominateState.step = 2;
     
     toggleElement("nav-home-btn", false);
@@ -370,7 +369,7 @@ function goStep2() {
         gridDiv.appendChild(createCard(anime));
     });
     leftArea.appendChild(gridDiv);
-    window.NominateCommon.applyVoteBadges("stage2");
+    window.NominateCommon.applyVoteBadges();
 }
 
 function goStep1() {

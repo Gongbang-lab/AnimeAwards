@@ -1,6 +1,6 @@
 const crypto = require("node:crypto");
 const { initializeApp } = require("firebase-admin/app");
-const { getDatabase, ServerValue } = require("firebase-admin/database");
+const { getDatabase } = require("firebase-admin/database");
 const { HttpsError, onCall } = require("firebase-functions/v2/https");
 const voteOptions = require("./vote-options.json");
 
@@ -42,16 +42,11 @@ function getAllowedCandidates(seasonKey, awardName) {
   return candidates.length ? [...new Set(candidates)] : null;
 }
 
-async function handleSubmitVote(request) {
+exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, async request => {
   const uid = request.auth && request.auth.uid;
   if (!uid) throw new HttpsError("unauthenticated", "익명 사용자 인증이 필요합니다.");
 
   const { seasonKey, awardName, candidateIds } = request.data || {};
-  const requestedStage = request.data?.stage;
-  if (requestedStage !== undefined && !["stage1", "stage2"].includes(requestedStage)) {
-    throw new HttpsError("invalid-argument", "투표 단계 값이 올바르지 않습니다.");
-  }
-  const stage = requestedStage || "stage2";
   if (typeof seasonKey !== "string" || typeof awardName !== "string" || !Array.isArray(candidateIds)) {
     throw new HttpsError("invalid-argument", "투표 정보 형식이 올바르지 않습니다.");
   }
@@ -61,8 +56,7 @@ async function handleSubmitVote(request) {
     throw new HttpsError("invalid-argument", "선택한 시즌 또는 시상 부문이 유효하지 않습니다.");
   }
 
-  const maxCandidates = stage === "stage1" ? 2000 : 3;
-  if (candidateIds.length < 1 || candidateIds.length > maxCandidates || candidateIds.some(id => typeof id !== "string" || !id.trim())) {
+  if (candidateIds.length < 1 || candidateIds.length > 3 || candidateIds.some(id => typeof id !== "string" || !id.trim())) {
     throw new HttpsError("invalid-argument", "후보 수 또는 후보 ID가 올바르지 않습니다.");
   }
 
@@ -74,62 +68,32 @@ async function handleSubmitVote(request) {
   }
 
   const voterKey = crypto.createHash("sha256")
-    .update(`${seasonKey}\n${awardName}\n${stage}\n${uid}`)
+    .update(`${seasonKey}\n${awardName}\n${uid}`)
     .digest("hex");
-  const categoryPath = `${seasonKey}/${firebaseKey(awardName)}`;
-  // 공개 집계(후보별 득표수, _participants)와 투표자 영수증을 분리한다.
-  // votes/categories/** 는 누구나 읽을 수 있으므로 영수증은 읽기 규칙이 없는 votes/receipts/** 에 둔다.
-  const countsRef = database.ref(`votes/categories/${categoryPath}/stages/${stage}`);
-  const receiptRef = database.ref(`votes/receipts/${categoryPath}/${stage}/${voterKey}`);
+  const categoryRef = database.ref(`votes/categories/${seasonKey}/${firebaseKey(awardName)}`);
+  let alreadyVoted = false;
 
-  // 배포 이전에 공개 집계 노드 안(_voters)에 저장된 영수증도 인정한다. 성공 시 그 자리에서 지워 점진 이전한다.
-  const legacySnap = await countsRef.child(`_voters/${voterKey}`).get();
-  const legacyReceipt = legacySnap.exists() ? legacySnap.val() : null;
+  const result = await categoryRef.transaction(current => {
+    const category = current && typeof current === "object" && !Array.isArray(current) ? current : {};
+    const voters = category._voters && typeof category._voters === "object" && !Array.isArray(category._voters)
+      ? category._voters
+      : {};
 
-  let outcome = "new";
-  let priorReceipt = null;
-  const claim = await receiptRef.transaction(current => {
-    priorReceipt = current ?? null;
-    const previous = current ?? legacyReceipt;
-    if (!previous) {
-      outcome = "new";
-      return stage === "stage1" ? candidateKeys : true;
-    }
-    // 2차는 1회만, 1차는 같은 선택의 재전송이면 중복 처리한다.
-    if (stage !== "stage1" || !Array.isArray(previous) ||
-        (previous.length === candidateKeys.length && previous.every(id => candidateKeys.includes(id)))) {
-      outcome = "already";
+    if (voters[voterKey]) {
+      alreadyVoted = true;
       return;
     }
-    outcome = "update";
-    return candidateKeys;
-  }, undefined, false);
 
-  if (!claim.committed || outcome === "already") return { accepted: false, alreadyVoted: true };
+    for (const id of candidateKeys) {
+      const count = category[id];
+      category[id] = Number.isSafeInteger(count) && count >= 0 ? count + 1 : 1;
+    }
+    const participants = category._participants;
+    category._participants = Number.isSafeInteger(participants) && participants >= 0 ? participants + 1 : 1;
+    voters[voterKey] = true;
+    category._voters = voters;
+    return category;
+  });
 
-  // 영수증을 선점한 뒤 집계만 원자적으로 증감한다. 집계 노드에는 이제 작은 숫자들만 있다.
-  const updates = {};
-  if (outcome === "new") {
-    for (const id of candidateKeys) updates[id] = ServerValue.increment(1);
-    updates._participants = ServerValue.increment(1);
-  } else {
-    const previous = priorReceipt ?? legacyReceipt;
-    for (const id of previous) if (!candidateKeys.includes(id)) updates[id] = ServerValue.increment(-1);
-    for (const id of candidateKeys) if (!previous.includes(id)) updates[id] = ServerValue.increment(1);
-  }
-  if (legacyReceipt !== null) updates[`_voters/${voterKey}`] = null;
-
-  try {
-    await countsRef.update(updates);
-  } catch (error) {
-    // 집계에 실패했으면 영수증을 되돌려 사용자가 다시 투표할 수 있게 한다.
-    await receiptRef.set(priorReceipt).catch(rollbackError => console.error("receipt rollback failed", rollbackError));
-    throw new HttpsError("internal", "투표 집계에 실패했습니다. 잠시 후 다시 시도해주세요.");
-  }
-
-  return { accepted: true, alreadyVoted: false, updated: outcome === "update" };
-}
-
-// Both nomination phases share validation but use distinct counters and voter locks.
-exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, handleSubmitVote);
-exports.submitAwardStageVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, handleSubmitVote);
+  return { accepted: result.committed, alreadyVoted: alreadyVoted || !result.committed };
+});

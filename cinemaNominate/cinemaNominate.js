@@ -72,7 +72,7 @@ function renderCards(data, searchTerm = "") {
         `;
     }).join('');
 
-    NominateCommon.applyVoteBadges("stage2");
+    NominateCommon.applyVoteBadges();
 }
 
 function highlightSearchTerm(text, searchTerm) {

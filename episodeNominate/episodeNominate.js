@@ -35,7 +35,6 @@ function init() {
     const groupedData = groupData(seasonFilteredList);
     renderAccordion(groupedData);
     setupSearch();
-    NominateCommon.waitForFirebaseAndListen(() => episodeState.awardName);
 }
 
 function groupData(list) {
@@ -92,7 +91,6 @@ function renderAccordion(data, searching = false) {
             els.accordion.append(...qContent.children);
         }
     });
-    NominateCommon.applyVoteBadges("stage1");
 }
 
 function createAccHeader(text, headerClass) {
@@ -227,8 +225,6 @@ function proceedToStep2() {
         alert("후보를 선택해주세요."); 
         return; 
     }
-    const voteIds = Object.values(episodeState.selectedList).map(item => `episode:${item.id}:${item.episodeNo}`);
-    window.submitNominationStageToDB?.(episodeState.awardName, voteIds);
 
     els.step1.classList.add('hidden');
     els.step2.classList.remove('hidden');
@@ -285,12 +281,9 @@ function renderStep2Cards() {
     list.forEach(item => {
         const card = document.createElement('div');
         card.className = 'anime-card';
-        card.dataset.category = episodeState.awardName;
-        card.dataset.animeId = `episode:${item.id}:${item.episodeNo}`;
         const thumbPath = `../${item.thumbnail}`;
 
         card.innerHTML = `
-            <div class="card-selection-rate" style="display:none;">0/0</div>
             <div class="card-badge">${item.episodeNo}</div>
             <div class="card-thumb-wrapper">
                 <img src="${thumbPath}" class="card-thumb">
@@ -316,7 +309,6 @@ function renderStep2Cards() {
 
         els.cardsContainer.appendChild(card);
     });
-    NominateCommon.applyVoteBadges("stage2");
 }
 
 function showEpisodePreview(item) {
@@ -355,10 +347,10 @@ function confirmFinalWinner() {
     saveData(winner);
 }
 
-// ✅ 예전 방식 대신 ResultStorage를 사용하고, 1차 후보 집계와 최종 수상 집계를 분리한다.
+// ✅ 수정: 예전 방식(anime_awards_result 직접 읽고 쓰기) 잔재 제거, ResultStorage로 일원화
+//         득표율 뱃지 표시 기능은 추가하지 않되, 투표 집계 제출(submitSingleAwardToDB)만 다른 부문과 통일
 function saveData(winner) {
     ResultStorage.saveOne(episodeState.awardName, { 
-        voteId: `episode:${winner.id}:${winner.episodeNo}`,
         title: winner.title, 
         thumbnail: winner.thumbnail, 
         episodeNo: winner.episodeNo,      

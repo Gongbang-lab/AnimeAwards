@@ -85,7 +85,7 @@ function renderDirectorGrid(searchTerm = "") {
         });
         container.appendChild(finalGrid);
 
-        NominateCommon.applyVoteBadges("stage2");   // Step2 진입 시에도 2차 집계 표시
+        NominateCommon.applyVoteBadges();   // Step2 진입 시에도 뱃지 반영
         return;
     }
 
@@ -128,7 +128,7 @@ function renderDirectorGrid(searchTerm = "") {
         container.appendChild(qSection);
     });
 
-    NominateCommon.applyVoteBadges(dirState.step === 2 ? "stage2" : "stage1");
+    NominateCommon.applyVoteBadges();
 }
 
 /**
@@ -295,7 +295,6 @@ function removeDirector(name) {
  */
 function goStep2() {
     if (dirState.step === 1) {
-        window.submitNominationStageToDB?.(dirState.awardName, dirState.selectedDirectors);
         dirState.step = 2;
         document.getElementById("step-title").textContent = `${SeasonFilter.toDisplayAwardName("올해의 감독상")} 부문`;
         document.getElementById("btn-back").textContent = "이전 단계";

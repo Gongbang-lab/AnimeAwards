@@ -57,7 +57,6 @@ AwardPage.onReady(() => {
 
     document.getElementById("step1-next-btn").onclick = () => {
         if(songNominateState.selectedItems.length === 0) return;
-        window.submitNominationStageToDB?.(songNominateState.awardName, songNominateState.selectedItems);
         songNominateState.step = 2;
         toggleSongStepUI();
         renderSongStep2();
@@ -168,7 +167,7 @@ function renderFilteredList(query) {
             if (showQuarterAccordion) listContainer.appendChild(quarterSection);
         }
     });
-    window.NominateCommon.applyVoteBadges(songNominateState.step === 2 ? "stage2" : "stage1");
+    window.NominateCommon.applyVoteBadges();
 }
 
 function createSongCard(song) {
@@ -277,13 +276,11 @@ function renderSongStep2() {
         const card = document.createElement("div");
         card.className = "step2-song-card";
         card.dataset.candidateId = String(song.id);
-        card.dataset.animeId = song.title;
         card.dataset.ticketCategory = songNominateState.theme === "ending" ? "ending" : "opening";
 
         const displayQuarter = song.displayQuarter ? song.displayQuarter.replace("Q", "") : "";
 
         card.innerHTML = `
-            <div class="card-selection-rate" style="display:none;">0/0</div>
             <div class="card-badge">${displayQuarter}</div>
             <div class="card-thumb">
                 <img src="${song.thumbnail}" alt="thumbnail" onerror="this.onerror=null;this.src='../image/no-image.svg'">
@@ -310,7 +307,6 @@ function renderSongStep2() {
         grid.appendChild(card);
     });
     container.appendChild(grid);
-    NominateCommon.applyVoteBadges("stage2");
 }
 
 function toggleSongStepUI() {
