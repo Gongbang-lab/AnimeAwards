@@ -51,13 +51,13 @@ var AnimeMemeData_2026 = [
   },
   {
     "id": "meme_007",
-    "name": "히구루마 히로미 판결",
+    "name": "히구루마 히로미",
     "origin": "주술회전 3기",
     "quarter": "1분기",
     "year": 2026,
     "src1": "image/meme/히구루마 히로미 판결.mp4",
-    "src2": "image/meme/컨피스케이션.mp4",
-    "src2_title": "길티 컨피스케이션"
+    "src2": "image/meme/히구루마 눈빛.mp4",
+    "src3": "image/meme/컨피스케이션.mp4",
   },
   {
     "id": "meme_008",
