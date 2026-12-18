@@ -5800,6 +5800,12 @@ var AnimeSongs_2026 = [
         "title": "$・¥・€(Dollar Yen Euro)",
         "artist": "후쿠가 쿠루미",
         "youtube": "https://youtu.be/dU2hqgFyXqY?si=NmoZNAEhWx0gfbJS"
+      },
+      {
+        "type": "ed",
+        "title": "$・¥・€(Dollar Yen Euro) 〜Death Hardcore Remix〜 ver.",
+        "artist": "후쿠가 쿠루미",
+        "youtube": "https://youtu.be/yNEEX2x1zx0?si=rQq68Lr0UEAC5Uq_"
       }
     ]
   },
