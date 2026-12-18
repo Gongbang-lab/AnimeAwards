@@ -22,7 +22,8 @@ const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
 const auth = getAuth(app);
 const functions = getFunctions(app, "asia-southeast1");
-const submitVoteCallable = httpsCallable(functions, "submitVote");
+const submitVoteCallable = httpsCallable(functions, "submitAwardStageVote");
+const pendingNominationVotes = new Map();
 
 window.fbDB = db;
 window.fbRef = ref;
@@ -62,7 +63,9 @@ window.getVoteCandidateKey = function(value) {
 
 window.getWinnerIdentifier = function(awardData) {
   if (!awardData || typeof awardData !== "object") return "";
-  return awardData.title || awardData.name || (awardData.name1 && awardData.name2 ? `${awardData.name1}_${awardData.name2}` : "unknown");
+  return awardData.voteId || awardData.title || awardData.name || awardData.director || awardData.studio || awardData.composer ||
+    (awardData.name1 && awardData.name2 ? `${awardData.name1}_${awardData.name2}` :
+      (awardData.char1?.name && awardData.char2?.name ? `${awardData.char1.name}_${awardData.char2.name}` : "unknown"));
 };
 
 // ✅ [신규] 시즌(연도+분기) 키 생성 — 모든 Firebase 경로에서 이걸 통해서만 시즌을 조합
@@ -72,43 +75,31 @@ window.getSeasonPathKey = function() {
 
 // ✅ [신규] 특정 상(awardName)의 투표 카테고리 경로를 만드는 공통 함수
 // 각 nominate.js의 listenToVoteRates()에서 이 함수로 경로를 통일해서 씀
-window.getVotesCategoryPath = function(awardName) {
-  return `votes/categories/${window.getSeasonPathKey()}/${window.getVoteCandidateKey(awardName)}`;
+window.getVotesCategoryPath = function(awardName, stage = "stage2") {
+  const voteStage = stage === "stage1" ? "stage1" : "stage2";
+  return `votes/categories/${window.getSeasonPathKey()}/${window.getVoteCandidateKey(awardName)}/stages/${voteStage}`;
 };
 
-// 3. 결과 저장소에서 선택한 후보를 읽고 서버 함수에 익명 UID와 함께 제출한다.
-window.submitSingleAwardToDB = async function(awardName) {
+async function submitAwardStageToDB(awardName, stage, candidateIds) {
   try {
     if (typeof awardName !== "string" || !awardName.trim()) return { ok: false, reason: "invalid-award" };
     const seasonKey = window.getSeasonPathKey();
-    const savedData = window.ResultStorage ? window.ResultStorage.getResults() : null;
-    if (!savedData) return { ok: false, reason: "missing-results" };
-
-    let winnerData = savedData[awardName];
-    // 일반 Nominate 페이지가 저장하는 TOP3 rank 결과도 기존 저장 형식 그대로 읽는다.
-    if (!winnerData && ["대상", "최우수상", "우수상"].includes(awardName)) {
-      winnerData = (savedData.TOP3_Awards || savedData["올해의 애니메이션"] || []).find(item => item.rank === awardName);
-    }
-    if (!winnerData) return { ok: false, reason: "missing-winner" };
-
-    const winners = Array.isArray(winnerData) ? winnerData : [winnerData];
-    if (winners.some(winner => winner?.isPersonal || winner?.personalMemeId)) {
-      return { ok: false, reason: "personal-meme-excluded" };
-    }
-    const candidateIds = winners.map(window.getWinnerIdentifier);
-    if (candidateIds.some(id => typeof id !== "string" || !id.trim())) {
+    const normalizedStage = stage === "stage1" ? "stage1" : "stage2";
+    const uniqueCandidateIds = [...new Set((Array.isArray(candidateIds) ? candidateIds : [])
+      .map(value => String(value ?? "").trim()).filter(Boolean))];
+    if (!uniqueCandidateIds.length || uniqueCandidateIds.some(id => id === "unknown")) {
       return { ok: false, reason: "invalid-candidate" };
     }
 
     await anonymousUserReady;
-    const response = await submitVoteCallable({ seasonKey, awardName, candidateIds });
+    const response = await submitVoteCallable({ seasonKey, awardName, stage: normalizedStage, candidateIds: uniqueCandidateIds });
     if (response.data?.alreadyVoted) {
-      console.info(`[Firebase] 이 익명 계정은 ${awardName}에 이미 제출했습니다.`);
+      console.info(`[Firebase] 이 익명 계정은 ${awardName} ${normalizedStage} 투표를 이미 제출했습니다.`);
       return { ok: true, alreadyVoted: true };
     }
-    return { ok: true, alreadyVoted: false };
+    return { ok: true, alreadyVoted: false, updated: Boolean(response.data?.updated) };
   } catch (error) {
-    console.error("Firebase 투표 제출 실패:", error);
+    console.error(`Firebase ${stage} 투표 제출 실패:`, error);
     if (window.SeasonFilter.getSelectedSeason().quarter.includes(",")) {
       let notice = document.getElementById("season-vote-error");
       if (!notice) {
@@ -122,10 +113,47 @@ window.submitSingleAwardToDB = async function(awardName) {
         });
         document.body.appendChild(notice);
       }
-      notice.textContent = "수상 결과는 이 브라우저에 저장됐지만 투표 집계에는 반영되지 않았습니다. 복수 분기 서버 반영 또는 연결 상태를 확인해주세요.";
+      notice.textContent = "투표가 Firebase 집계에 반영되지 않았습니다. 연결 상태와 서버 함수 배포 상태를 확인해주세요.";
       clearTimeout(window.seasonVoteErrorTimer);
       window.seasonVoteErrorTimer = setTimeout(() => notice.remove(), 12000);
     }
+    return { ok: false, error };
+  }
+}
+
+// Step 1의 후보 묶음을 제출한다. 같은 익명 UID의 재전송은 서버에서 중복 처리한다.
+window.submitNominationStageToDB = function(awardName, candidates) {
+  const items = Array.isArray(candidates) ? candidates : [];
+  if (items.some(item => item?.isPersonal || item?.personalMemeId)) {
+    return Promise.resolve({ ok: false, reason: "personal-meme-excluded" });
+  }
+  const candidateIds = items.map(item => typeof item === "string" ? item : window.getWinnerIdentifier(item));
+  const task = submitAwardStageToDB(awardName, "stage1", candidateIds);
+  pendingNominationVotes.set(`${window.getSeasonPathKey()}\n${awardName}`, task);
+  return task;
+};
+
+// 3. 결과 저장소의 최종 수상자/순위 후보를 Step 2 투표로 제출한다.
+window.submitSingleAwardToDB = async function(awardName) {
+  try {
+    const pendingStage1 = pendingNominationVotes.get(`${window.getSeasonPathKey()}\n${awardName}`);
+    if (pendingStage1) await pendingStage1;
+    const savedData = window.ResultStorage ? window.ResultStorage.getResults() : null;
+    if (!savedData) return { ok: false, reason: "missing-results" };
+
+    let winnerData = savedData[awardName];
+    if (!winnerData && ["대상", "최우수상", "우수상"].includes(awardName)) {
+      winnerData = (savedData.TOP3_Awards || savedData["올해의 애니메이션"] || []).find(item => item.rank === awardName);
+    }
+    if (!winnerData) return { ok: false, reason: "missing-winner" };
+
+    const winners = Array.isArray(winnerData) ? winnerData : [winnerData];
+    if (winners.some(winner => winner?.isPersonal || winner?.personalMemeId)) {
+      return { ok: false, reason: "personal-meme-excluded" };
+    }
+    return submitAwardStageToDB(awardName, "stage2", winners.map(window.getWinnerIdentifier));
+  } catch (error) {
+    console.error("Firebase 최종 투표 제출 준비 실패:", error);
     return { ok: false, error };
   }
 };

@@ -178,6 +178,7 @@ body {
 
 /* 5. 개별 애니메이션 카드 UI */
 .anime-item {
+    position:relative;
     display:flex;
     flex-direction:column;
     background:var(--surface);
@@ -186,6 +187,20 @@ body {
     padding:15px;
     gap:12px;
     transition:all 0.2s ease;
+}
+
+.anime-item .card-selection-rate {
+    position:absolute;
+    top:6px;
+    left:6px;
+    z-index:2;
+    padding:2px 8px;
+    border-radius:4px;
+    background:var(--gold);
+    color:var(--bg);
+    font-size:.75rem;
+    font-weight:800;
+    pointer-events:none;
 }
 
 .anime-item:hover {

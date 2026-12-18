@@ -48,6 +48,7 @@ function inSeason(item, year, quarter) {
 
 const sourceFiles = {
   anime: (year) => [`data/${year}/${year}animeData.js`, `AnimeCatalog_${year}`],
+  episodes: (year) => [`data/${year}/${year}animeEPData.js`, `animeEPData_${year}`],
   characters: (year) => [`data/${year}/${year}animeCharacterData.js`, `CharacterData_${year}`],
   voices: (year) => [`data/${year}/${year}animeCVData.js`, `CharacterVoiceData_${year}`],
   songs: (year) => [`data/${year}/${year}animeSongsData.js`, `AnimeSongs_${year}`],
@@ -79,6 +80,10 @@ function candidatesFor(theme, data, year, quarter) {
   const characters = characterGroups.flatMap(group => asArray(group.characters));
 
   switch (theme) {
+    case "best_episode":
+      return anime.flatMap(work => asArray(data.episodes?.[String(work.id)])
+        .filter(ep => ep && ep["episode no"] != null)
+        .map(ep => `episode:${work.id}:${ep["episode no"]}`));
     case "meme":
       return asArray(data.memes).filter(item => inSeason(item, year, quarter)).map(item => item.name);
     case "opening":

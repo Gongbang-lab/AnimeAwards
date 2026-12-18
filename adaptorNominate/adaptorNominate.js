@@ -127,7 +127,7 @@ function renderStep1(filterText = "") {
         if (showQuarterAccordion) leftArea.appendChild(qSection);
     });
 
-    NominateCommon.applyVoteBadges();
+    NominateCommon.applyVoteBadges(nominateState.step === 2 ? "stage2" : "stage1");
 }
 
 function createCard(anime) {
@@ -205,6 +205,7 @@ function updatePreview() {
 }
 
 function goStep2() {
+    window.submitNominationStageToDB?.(nominateState.awardName, nominateState.selectedItems);
     nominateState.step = 2;
 
     // ✅ 수정: 표시명 변환 적용
@@ -231,7 +232,7 @@ function goStep2() {
         gridDiv.appendChild(createCard(anime));
     });
 
-    NominateCommon.applyVoteBadges();
+    NominateCommon.applyVoteBadges("stage2");
 }
 
 function goStep1() {

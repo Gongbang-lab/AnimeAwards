@@ -99,6 +99,7 @@ function updatePreview() {
 /** Step 2 (최종 선택) 으로 이동 */
 function goToStep2() {
     if (studioState.nominees.length === 0) return;
+    window.submitNominationStageToDB?.(studioState.awardName, studioState.nominees);
     
     studioState.step = 2;
     studioState.finalWinner = null; 
@@ -153,7 +154,7 @@ function renderFinalNominees() {
     const grid = document.getElementById("final-nominees-grid");
     grid.innerHTML = studioState.nominees.map(item => createStudioCardHTML(item)).join('');
 
-    NominateCommon.applyVoteBadges();
+    NominateCommon.applyVoteBadges(studioState.step === 2 ? "stage2" : "stage1");
 }
 
 /** 아코디언 그룹 렌더링 (Step 1) */
@@ -205,7 +206,7 @@ function renderStudioAccordionGroups() {
         container.appendChild(groupDiv);
     });
 
-    NominateCommon.applyVoteBadges();
+    NominateCommon.applyVoteBadges("stage2");
 }
 
 /** 스튜디오 카드 HTML 공통 생성 함수 */

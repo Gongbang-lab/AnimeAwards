@@ -444,7 +444,7 @@ function renderCVStep1(searchTerm = "") {
     if (!mainContent) return;
 
     if (cvState.step !== 1) {
-        window.NominateCommon.applyVoteBadges();
+        window.NominateCommon.applyVoteBadges("stage2");
         return;
     }
 
@@ -498,7 +498,7 @@ function renderCVStep1(searchTerm = "") {
         `;
 
         updatePreview();
-        window.NominateCommon.applyVoteBadges();
+        window.NominateCommon.applyVoteBadges("stage1");
 
         return;
     }
@@ -568,7 +568,7 @@ function renderCVStep1(searchTerm = "") {
     });
 
     updatePreview();
-    window.NominateCommon.applyVoteBadges();
+    window.NominateCommon.applyVoteBadges("stage1");
 }
 
 function getSeasonLabel() {
@@ -756,6 +756,7 @@ function goStep2() {
             return;
         }
 
+        window.submitNominationStageToDB?.(cvState.awardName, cvState.selectedCVs);
         cvState.step = 2;
 
         const searchContainer =
@@ -821,7 +822,7 @@ function goStep2() {
             );
         });
 
-        window.NominateCommon.applyVoteBadges();
+        window.NominateCommon.applyVoteBadges("stage2");
     } else {
         openWinnerModal();
     }

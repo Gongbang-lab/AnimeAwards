@@ -146,8 +146,15 @@ body, html {
 .sidebar .anime-title-card { min-height:58px; padding:10px; font-size:.82rem; }
 
 .couple-card {
+    position:relative;
     background:var(--gray); border:2px solid transparent; border-radius:12px;
     overflow:hidden; cursor:pointer; transition:0.3s;
+}
+.couple-card .card-selection-rate {
+    position:absolute; top:8px; right:8px; z-index:2;
+    padding:3px 8px; border-radius:4px;
+    background:var(--gold); color:var(--bg);
+    font-size:.75rem; font-weight:800; pointer-events:none;
 }
 .couple-card.selected { border-color:var(--gold); transform:scale(1.02); }
 

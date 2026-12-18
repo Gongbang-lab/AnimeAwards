@@ -68,7 +68,7 @@ function renderRookieGrid() {
     const cardList = [...top20].sort((a, b) => a.name.localeCompare(b.name));
     cardList.forEach(cv => grid.appendChild(createRookieCard(cv)));
 
-    window.NominateCommon.applyVoteBadges();
+    window.NominateCommon.applyVoteBadges("stage2");
 }
 
 /**
@@ -213,7 +213,7 @@ function handleCandidatePoolAdd() {
     poolSelectedNames.clear();
 
     renderCandidatePoolTable();
-    window.NominateCommon.applyVoteBadges();
+    window.NominateCommon.applyVoteBadges("stage2");
 }
 
 /**

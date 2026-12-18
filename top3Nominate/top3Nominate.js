@@ -17,6 +17,7 @@ AwardPage.onReady(() => {
     }
 
     renderStep1(); 
+    NominateCommon.waitForFirebaseAndListen(() => top3State.awardName);
     
     const searchInput = document.getElementById('search-input');
     if (searchInput) {
@@ -160,6 +161,7 @@ function renderStep1(searchTerm = "") {
     });
     
     updatePreview();
+    NominateCommon.applyVoteBadges(top3State.step === 2 ? "stage2" : "stage1");
 }
 
 // 공통 카드 생성 함수
@@ -167,6 +169,7 @@ function createCard(anime, isStep2, searchTerm = "") {
     const isSelected = top3State.selectedCandidates.some(c => c.id === anime.id);
     const div = document.createElement('div');
     div.dataset.animeId = String(anime.id);
+    div.dataset.voteId = anime.title;
     if (!isStep2) div.dataset.selectionId = String(anime.id);
     div.className = `card ${!isStep2 && isSelected ? 'selected' : ''}`;
     
@@ -178,6 +181,7 @@ function createCard(anime, isStep2, searchTerm = "") {
     }
 
     div.innerHTML = `
+        <div class="card-selection-rate" style="display:none;">0/0</div>
         <div class="card-badge">${anime.quarter}</div>
         <div class="rank-overlay"></div> 
         <img src="../${anime.thumbnail}" onerror="this.onerror=null;this.src='../image/no-image.svg'" alt="${anime.title}">
@@ -251,6 +255,7 @@ function goStep2() {
         updatePreview();
         return;
     }
+    window.submitNominationStageToDB?.(top3State.awardName, top3State.selectedCandidates);
     top3State.step = 2;
     top3State.finalTop3 = [];
     document.getElementById('step-title').textContent = "최종 후보 순위 결정";
@@ -274,6 +279,7 @@ function goStep2() {
         const card = createCard(anime, true);
         grid.appendChild(card);
     });
+    NominateCommon.applyVoteBadges("stage2");
     updateStep2UI();
 }
 

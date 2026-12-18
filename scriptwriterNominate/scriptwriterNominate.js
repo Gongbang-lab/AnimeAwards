@@ -85,7 +85,7 @@ function renderCards(searchTerm = "") {
     }
 
     dataList.forEach(anime => grid.appendChild(createCard(anime)));
-    NominateCommon.applyVoteBadges();
+    NominateCommon.applyVoteBadges(scriptwriterState.step === 2 ? "stage2" : "stage1");
 }
 
 function createCard(anime) {
@@ -185,6 +185,7 @@ function proceedToStep2() {
         return;
     }
 
+    window.submitNominationStageToDB?.(scriptwriterState.awardName, scriptwriterState.selectedItems);
     scriptwriterState.step1Selected = [...scriptwriterState.selectedItems];
     scriptwriterState.selectedItems = [];
     scriptwriterState.step = 2;

@@ -42,11 +42,16 @@ function getAllowedCandidates(seasonKey, awardName) {
   return candidates.length ? [...new Set(candidates)] : null;
 }
 
-exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, async request => {
+async function handleSubmitVote(request) {
   const uid = request.auth && request.auth.uid;
   if (!uid) throw new HttpsError("unauthenticated", "익명 사용자 인증이 필요합니다.");
 
   const { seasonKey, awardName, candidateIds } = request.data || {};
+  const requestedStage = request.data?.stage;
+  if (requestedStage !== undefined && !["stage1", "stage2"].includes(requestedStage)) {
+    throw new HttpsError("invalid-argument", "투표 단계 값이 올바르지 않습니다.");
+  }
+  const stage = requestedStage || "stage2";
   if (typeof seasonKey !== "string" || typeof awardName !== "string" || !Array.isArray(candidateIds)) {
     throw new HttpsError("invalid-argument", "투표 정보 형식이 올바르지 않습니다.");
   }
@@ -56,7 +61,8 @@ exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, asy
     throw new HttpsError("invalid-argument", "선택한 시즌 또는 시상 부문이 유효하지 않습니다.");
   }
 
-  if (candidateIds.length < 1 || candidateIds.length > 3 || candidateIds.some(id => typeof id !== "string" || !id.trim())) {
+  const maxCandidates = stage === "stage1" ? 2000 : 3;
+  if (candidateIds.length < 1 || candidateIds.length > maxCandidates || candidateIds.some(id => typeof id !== "string" || !id.trim())) {
     throw new HttpsError("invalid-argument", "후보 수 또는 후보 ID가 올바르지 않습니다.");
   }
 
@@ -68,9 +74,9 @@ exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, asy
   }
 
   const voterKey = crypto.createHash("sha256")
-    .update(`${seasonKey}\n${awardName}\n${uid}`)
+    .update(`${seasonKey}\n${awardName}\n${stage}\n${uid}`)
     .digest("hex");
-  const categoryRef = database.ref(`votes/categories/${seasonKey}/${firebaseKey(awardName)}`);
+  const categoryRef = database.ref(`votes/categories/${seasonKey}/${firebaseKey(awardName)}/stages/${stage}`);
   let alreadyVoted = false;
 
   const result = await categoryRef.transaction(current => {
@@ -79,9 +85,28 @@ exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, asy
       ? category._voters
       : {};
 
-    if (voters[voterKey]) {
-      alreadyVoted = true;
-      return;
+    const previous = voters[voterKey];
+    if (previous) {
+      if (stage !== "stage1" || !Array.isArray(previous)) {
+        alreadyVoted = true;
+        return;
+      }
+      if (previous.length === candidateKeys.length && previous.every(id => candidateKeys.includes(id))) {
+        alreadyVoted = true;
+        return;
+      }
+      for (const id of previous) {
+        if (!candidateKeys.includes(id) && Number.isSafeInteger(category[id]) && category[id] > 0) category[id]--;
+      }
+      for (const id of candidateKeys) {
+        if (!previous.includes(id)) {
+          const count = category[id];
+          category[id] = Number.isSafeInteger(count) && count >= 0 ? count + 1 : 1;
+        }
+      }
+      voters[voterKey] = candidateKeys;
+      category._voters = voters;
+      return category;
     }
 
     for (const id of candidateKeys) {
@@ -90,10 +115,14 @@ exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, asy
     }
     const participants = category._participants;
     category._participants = Number.isSafeInteger(participants) && participants >= 0 ? participants + 1 : 1;
-    voters[voterKey] = true;
+    voters[voterKey] = stage === "stage1" ? candidateKeys : true;
     category._voters = voters;
     return category;
   });
 
   return { accepted: result.committed, alreadyVoted: alreadyVoted || !result.committed };
-});
+}
+
+// Both nomination phases share validation but use distinct counters and voter locks.
+exports.submitVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, handleSubmitVote);
+exports.submitAwardStageVote = onCall({ region: "asia-southeast1", maxInstances: 20 }, handleSubmitVote);

@@ -33,6 +33,7 @@ AwardPage.onReady(() => {
     if (stepTitle) stepTitle.textContent = `${SeasonFilter.toDisplayAwardName(memeState.awardName)} 부문`;
 
     renderMemeGrid();
+    NominateCommon.waitForFirebaseAndListen(() => memeState.awardName);
 
     const popup = document.getElementById("winner-popup");
     if (popup) {
@@ -128,6 +129,14 @@ function createMemeCard(meme) {
     const card = document.createElement("div");
     card.className = "card meme-card";
     card.id = `card-${meme.id}`;
+    if (!meme.isPersonal) {
+        card.dataset.animeId = meme.name;
+        card.dataset.category = memeState.awardName;
+        const rate = document.createElement('div');
+        rate.className = 'card-selection-rate';
+        rate.style.display = 'none';
+        card.appendChild(rate);
+    }
     card.classList.toggle("selected", memeState.step === 1 ? memeState.candidateIds.has(String(meme.id)) : String(memeState.selectedMeme?.id) === String(meme.id));
 
     const zoomBtn = document.createElement("button");
@@ -237,6 +246,8 @@ function updateMemeStepUI() {
 
 function goMemeStep2() {
     if (!memeState.candidateIds.size) return;
+    const official = [...memeState.candidateIds].map(findMeme).filter(meme => meme && !meme.isPersonal);
+    if (official.length) window.submitNominationStageToDB?.(memeState.awardName, official);
     closePopup();
     memeState.step = 2;
     memeState.selectedMeme = null;
@@ -359,6 +370,7 @@ function saveMemeWinner() {
         ...(winner.isPersonal ? { isPersonal: true, personalMemeId: winner.id } : {}),
         origin: winner.origin
     });
+    if (!winner.isPersonal) window.submitSingleAwardToDB?.(memeState.awardName);
     
 
     showWinnerCelebration(winner, savedSrc);

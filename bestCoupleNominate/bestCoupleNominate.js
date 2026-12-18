@@ -3,7 +3,8 @@ const coupleState = {
     nominees: [],
     selectedIndex: null,
     currentPopupCharacters: [],
-    selectedPopupChars: []
+    selectedPopupChars: [],
+    stage1VotePromise: null
 };
 
 const SeasonFilteredAnimeList = SeasonFilter.filterAnimeList(AnimeList);
@@ -44,6 +45,7 @@ AwardPage.onReady(() => {
     const stepTitleEl = document.getElementById("step-title");
     if (stepTitleEl) stepTitleEl.textContent = `${SeasonFilter.toDisplayAwardName(awardName)} 부문`;
     renderAnimeCards();
+    NominateCommon.waitForFirebaseAndListen(() => awardName);
 
     // ✅ 중복 제거: closeCharModal.onclick 한 번만 정의
     if (closeCharModal) {
@@ -265,7 +267,10 @@ function renderNominees() {
     coupleState.nominees.forEach((couple, index) => {
         const card = document.createElement('div');
         card.className = `couple-card ${index === coupleState.selectedIndex ? 'selected' : ''}`;
+        card.dataset.category = awardName;
+        card.dataset.animeId = `${couple.char1.name}_${couple.char2.name}`;
         card.innerHTML = `
+            <div class="card-selection-rate" style="display:none;">0/0</div>
             <div class="couple-imgs">
                 <div class="couple-img-wrap"><img src="../${couple.char1.img}"></div>
                 <div class="couple-img-wrap"><img src="../${couple.char2.img}"></div>
@@ -282,12 +287,14 @@ function renderNominees() {
         };
         nomineeList.appendChild(card);
     });
+    NominateCommon.applyVoteBadges("stage1");
 }
 
 // --- 3. 수상 및 폭죽 로직 ---
 
 function showAwardModal() {
     if (coupleState.selectedIndex === null) return;
+    coupleState.stage1VotePromise = window.submitNominationStageToDB?.(awardName, coupleState.nominees);
     const winner = coupleState.nominees[coupleState.selectedIndex];
 
     awardAnimeTitle.textContent = winner.animeTitle;
@@ -312,6 +319,7 @@ async function saveAndGoMain() {
     confirmBtn.disabled = true;
 
     try {
+        if (coupleState.stage1VotePromise) await coupleState.stage1VotePromise;
         const winner = coupleState.nominees[coupleState.selectedIndex];
         const path1 = winner.char1.img.startsWith('../') ? winner.char1.img : `../${winner.char1.img}`;
         const path2 = winner.char2.img.startsWith('../') ? winner.char2.img : `../${winner.char2.img}`;

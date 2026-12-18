@@ -242,7 +242,7 @@
         : "현재 선택한 시즌에 표시할 애니메이션이 없습니다.";
       left.appendChild(empty);
     }
-    window.NominateCommon.applyVoteBadges();
+    window.NominateCommon.applyVoteBadges(state.step === 2 ? "stage2" : "stage1");
   }
 
   function selectCard(anime, card) {
@@ -288,6 +288,7 @@
   }
 
   function goStep2() {
+    window.submitNominationStageToDB?.(state.awardName, state.selectedItems);
     state.step = 2;
     ["nav-home-btn", "step1-next-btn"].forEach(id => setVisible(id, false));
     ["step2-back-btn", "step2-award-btn"].forEach(id => setVisible(id, true));
@@ -300,7 +301,7 @@
     grid.id = "step2-grid";
     state.selectedItems.forEach(anime => grid.appendChild(createCard(anime)));
     left.append(heading, grid);
-    window.NominateCommon.applyVoteBadges();
+    window.NominateCommon.applyVoteBadges("stage2");
   }
 
   function goStep1() {

@@ -1,5 +1,6 @@
 (function (global) {
-    let cachedVoteData = null;
+    const cachedVoteData = { stage1: null, stage2: null };
+    let activeVoteStage = 'stage1';
     let firebaseRetryTimer = null;
     let showVoteCounts = false;
     let voteBadgeTimer = null;
@@ -53,8 +54,9 @@
         }
     }
 
-    function applyVoteBadges() {
-        if (!cachedVoteData) return;
+    function applyVoteBadges(stage = activeVoteStage) {
+        activeVoteStage = stage === 'stage2' ? 'stage2' : 'stage1';
+        const voteData = cachedVoteData[activeVoteStage] || {};
 
         if (!voteBadgeTimer) {
             voteBadgeTimer = global.setInterval(() => {
@@ -62,10 +64,10 @@
                 applyVoteBadges();
             }, 2200);
         }
-        const participantCount = Number(cachedVoteData._participants) || 0;
+        const participantCount = Number(voteData._participants) || 0;
         // Both steps expose the vote identifier, independently of their card design.
         document.querySelectorAll('[data-anime-id]').forEach(card => {
-            const rawIdentifier = card.getAttribute('data-anime-id');
+            const rawIdentifier = card.getAttribute('data-vote-id') || card.getAttribute('data-anime-id');
             const identifier = typeof global.getVoteCandidateKey === "function"
                 ? global.getVoteCandidateKey(rawIdentifier)
                 : rawIdentifier;
@@ -76,7 +78,7 @@
                 return;
             }
 
-            const count = Number(cachedVoteData[identifier]) || 0;
+            const count = Number(voteData[identifier]) || 0;
             const percent = participantCount > 0 ? Math.round((count / participantCount) * 100) : 0;
             rateBadge.innerText = showVoteCounts
                 ? `${count} / ${participantCount}`
@@ -87,10 +89,12 @@
 
     function listenToVoteRates(awardName) {
         if (!global.fbOnValue || !global.fbDB || !global.fbRef || !global.getVotesCategoryPath) return;
-        const categoryRef = global.fbRef(global.fbDB, global.getVotesCategoryPath(awardName));
-        global.fbOnValue(categoryRef, (snapshot) => {
-            cachedVoteData = snapshot.val() || {};
-            applyVoteBadges();
+        ['stage1', 'stage2'].forEach(stage => {
+            const categoryRef = global.fbRef(global.fbDB, global.getVotesCategoryPath(awardName, stage));
+            global.fbOnValue(categoryRef, snapshot => {
+                cachedVoteData[stage] = snapshot.val() || {};
+                applyVoteBadges(activeVoteStage);
+            });
         });
     }
 
